@@ -24,7 +24,7 @@ Two things the tools guard against:
 ## Add it to Claude Code
 
 ```sh
-claude mcp add crier -- npx tsx /Users/rohitpurkait/Work/hackathons/gnome/mcp/src/server.ts
+claude mcp add crier -- npx tsx /path/to/crier/mcp/src/server.ts
 ```
 
 Or in any MCP client config:
@@ -34,7 +34,7 @@ Or in any MCP client config:
   "mcpServers": {
     "crier": {
       "command": "npx",
-      "args": ["tsx", "/Users/rohitpurkait/Work/hackathons/gnome/mcp/src/server.ts"]
+      "args": ["tsx", "/path/to/crier/mcp/src/server.ts"]
     }
   }
 }
