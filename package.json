@@ -1,0 +1,11 @@
+{
+  "name": "crier",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "pnpm -r test",
+    "build": "pnpm -r build",
+    "dev": "pnpm --filter web dev"
+  },
+  "packageManager": "pnpm@11.13.0"
+}

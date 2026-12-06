@@ -1,0 +1,28 @@
+crier-deployer questboard/v3.Post Write a Crier integration guide -> TX HASH: JDTZDdTHdKeMVxLFjUAf8l0GHIUyEKylNCx5/fGfIAo= (manual)
+crier-deployer questboard/v3.Post Review the Circle realm for bugs -> GAS USED:   4041035 HEIGHT:     1671336 STORAGE DELTA:  1331 bytes STORAGE FEE:    133100ugnot TX HASH:    p9irAnt8usRVd99fFp0g828
+crier-deployer questboard/v3.Post Translate the inbox page to Indonesian -> GAS USED:   4218400 HEIGHT:     1671339 STORAGE DELTA:  1337 bytes STORAGE FEE:    133700ugnot TX HASH:    3BhskiJNEM2g34uAm
+crier-reader questboard/v3.Post Test the Crier dashboard on a phone -> GAS USED:   4375571 HEIGHT:     1671342 STORAGE DELTA:  1334 bytes STORAGE FEE:    133400ugnot TX HASH:    LF7KJKt/uG5Ir+5GLtH1Wi
+crier-reader questboard/v3.Claim 1 -> GAS USED:   14050796 HEIGHT:     1671344 STORAGE DELTA:  5159 bytes STORAGE FEE:    515900ugnot TX HASH:    gwAxKJ96VbfADnUQV1swWvkA74f1hPFj6aHegbOd4E4= 
+FAIL crier-reader Claim 2: 
+
+Stack Trace:
+--= /Error =--
+crier-reader questboard/v3.Claim 3 -> GAS USED:   15628298 HEIGHT:     1671350 STORAGE DELTA:  469 bytes STORAGE FEE:    46900ugnot TX HASH:    XCaKZRZEiVARKx3zD4Khdry6E927p+LCEgyhYEefUHE= 
+crier-deployer questboard/v3.Claim 4 -> GAS USED:   15141507 HEIGHT:     1671353 STORAGE DELTA:  4184 bytes STORAGE FEE:    418400ugnot TX HASH:    v38iQ9yvXczEBbhu7bRcSp/HmFkqLP7lRym1iNt+Dpc= 
+crier-deployer questboard/v3.Approve 1 g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p -> GAS USED:   15595216 HEIGHT:     1671356 STORAGE DELTA:  332 bytes STORAGE FEE:    33200ugnot TX HASH:    lggZNMFdj3U
+crier-deployer questboard/v3.Reject 3 g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p -> GAS USED:   14597035 HEIGHT:     1671359 STORAGE DELTA:  267 bytes STORAGE FEE:    26700ugnot TX HASH:    tsc+y8Twpzya
+crier-deployer circle/v3.Create Weekend circle 250000 g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p,g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn -> GAS USED:   21562290 HEIGHT:     1671362 STORAGE DELTA:  6223
+crier-reader circle/v3.Contribute 1 -> GAS USED:   3918928 HEIGHT:     1671364 STORAGE DELTA:  25 bytes STORAGE FEE:    2500ugnot TX HASH:    WAXzON7bgoT3STQCu9uaagwvrCdXIUGsdYwBm7Kr0zU= 
+crier-deployer circle/v3.Contribute 1 -> GAS USED:   27156707 HEIGHT:     1671367 STORAGE DELTA:  1004 bytes STORAGE FEE:    100400ugnot TX HASH:    GCJwdLyFIEn2NYDVciOUG2RsJfamglHInF9iBBIzx2A= 
+crier-deployer circle/v3.Create Tavern circle 1000000 g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn,g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p -> GAS USED:   23959499 HEIGHT:     1671370 STORAGE DELTA:  2890
+crier-deployer circle/v3.Contribute 2 -> GAS USED:   3622727 HEIGHT:     1671371 STORAGE DELTA:  20 bytes STORAGE FEE:    2000ugnot TX HASH:    PiLBM4iIbSe7L+e+3rcPYpUnkCnOu66HydG5cF4/rHE= 
+FAIL crier-reader Claim 2: 
+
+Stack Trace:
+--= /Error =--
+OK!
+GAS USED:   7067497
+STORAGE DELTA:  -309 bytes
+STORAGE REFUND: 30900ugnot
+TOTAL TX COST:  -20900ugnot
+TX HASH:    hmrHRE56bK8EXiwknSxbi4HIKhY+4oEyAOhLDAg4UCs=

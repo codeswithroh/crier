@@ -1,0 +1,7 @@
+packages:
+  - packages/*
+  - web
+  - mcp
+  - bridge
+allowBuilds:
+  esbuild: true

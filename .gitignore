@@ -1,0 +1,9 @@
+*.key
+.DS_Store
+.env
+.env.*
+.gnokey/
+.gstack/
+dist/
+node_modules/
+bridge/.data/

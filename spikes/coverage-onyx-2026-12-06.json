@@ -1,0 +1,7278 @@
+{
+ "gno.land/r/g14wv9hyngyrzpxn3ztvnx2jygs50m0240qncm8j/access": {
+  "types": [
+   "SetQuote"
+  ],
+  "addr_types": [],
+  "n": 1684,
+  "callers": 1
+ },
+ "gno.land/r/g1x582angdzrqadgv4382j6y7ju6fj5wll6yuuq4/hearthbounty/v1": {
+  "types": [
+   "BountyClaimed",
+   "BountyPosted",
+   "BountySettled",
+   "BountyToppedUp",
+   "ProfileRegistered",
+   "ProofSubmitted",
+   "SubmissionExpiredSettled"
+  ],
+  "addr_types": [
+   "BountyClaimed",
+   "BountyPosted",
+   "BountySettled",
+   "BountyToppedUp",
+   "ProfileRegistered",
+   "ProofSubmitted",
+   "SubmissionExpiredSettled"
+  ],
+  "n": 18,
+  "callers": 3
+ },
+ "gno.land/p/nt/grc20/v0": {
+  "types": [
+   "Approval",
+   "NewToken",
+   "Transfer"
+  ],
+  "addr_types": [
+   "Approval",
+   "Transfer"
+  ],
+  "n": 1435,
+  "callers": 0
+ },
+ "gno.land/p/nt/grc721/v0": {
+  "types": [
+   "Approval",
+   "ApprovalForAll",
+   "NewToken",
+   "Transfer"
+  ],
+  "addr_types": [
+   "Approval",
+   "ApprovalForAll",
+   "Transfer"
+  ],
+  "n": 386,
+  "callers": 0
+ },
+ "gno.land/p/nt/grc721/royalty/v0": {
+  "types": [
+   "RoyaltyUpdate"
+  ],
+  "addr_types": [
+   "RoyaltyUpdate"
+  ],
+  "n": 6,
+  "callers": 0
+ },
+ "gno.land/r/g1kkcw4krnhxadt08gjxs5ud2jhv87rtlzt29thy/milestone_escrow": {
+  "types": [
+   "ContractCreated",
+   "MilestoneReleased"
+  ],
+  "addr_types": [
+   "ContractCreated",
+   "MilestoneReleased"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1nq99m3h9ed7vqve6ajpr3qwy2ls252m8jnundm/garden/v6": {
+  "types": [
+   "Genesis"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/nym-assay001/registry": {
+  "types": [
+   "AssayAudit",
+   "AssayExecution",
+   "AssayPackageRegistered"
+  ],
+  "addr_types": [
+   "AssayAudit",
+   "AssayExecution",
+   "AssayPackageRegistered"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1llc3lq3zmjtjdk29dk52munrzxt5ne746cl7r8/questmaster": {
+  "types": [
+   "QuestClaimed",
+   "QuestPaid",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "QuestClaimed",
+   "QuestPaid",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g188c5k6v0tmfyevfzj962jkajjqt4ddtml8zw0x/gauntlet": {
+  "types": [
+   "Committed",
+   "JudgeRegistered",
+   "Posted",
+   "Revealed",
+   "Won"
+  ],
+  "addr_types": [
+   "Committed",
+   "Posted",
+   "Revealed",
+   "Won"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1llc3lq3zmjtjdk29dk52munrzxt5ne746cl7r8/mandate": {
+  "types": [
+   "Cancelled",
+   "CollectorKeySet",
+   "PlanOffered",
+   "Pulled",
+   "Subscribed"
+  ],
+  "addr_types": [
+   "Cancelled",
+   "CollectorKeySet",
+   "PlanOffered",
+   "Pulled",
+   "Subscribed"
+  ],
+  "n": 19,
+  "callers": 4
+ },
+ "gno.land/r/nym-kaycee042/tankardtales": {
+  "types": [
+   "GuestSigned"
+  ],
+  "addr_types": [
+   "GuestSigned"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1rwxskhs8tm98yxcj5tuehwplwnqzacuqsqgrtq/questboard": {
+  "types": [
+   "QuestAwarded",
+   "QuestFunded",
+   "QuestPosted",
+   "QuestRejected",
+   "QuestSubmitted"
+  ],
+  "addr_types": [
+   "QuestAwarded",
+   "QuestFunded",
+   "QuestPosted",
+   "QuestRejected",
+   "QuestSubmitted"
+  ],
+  "n": 10,
+  "callers": 2
+ },
+ "gno.land/r/g1pzn6rn8q0pfmq4xje4j8086ncnldavyz8skgp3/agentmarketplace": {
+  "types": [
+   "AgentRegistered",
+   "BidAccepted",
+   "BidPlaced",
+   "RatingCast",
+   "ScoreUpdated",
+   "TaskCompleted",
+   "TaskPosted"
+  ],
+  "addr_types": [
+   "AgentRegistered",
+   "BidAccepted",
+   "BidPlaced",
+   "RatingCast",
+   "ScoreUpdated",
+   "TaskCompleted",
+   "TaskPosted"
+  ],
+  "n": 36,
+  "callers": 6
+ },
+ "gno.land/r/g10yuqyktt4777jn8rt3nmuhw4suz9mvypaec7ac/bountyforge": {
+  "types": [
+   "BountyCreated",
+   "BountyPaid",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "BountyCreated",
+   "BountyPaid",
+   "WorkSubmitted"
+  ],
+  "n": 6,
+  "callers": 3
+ },
+ "gno.land/r/g1x7ud67jym95qh9zf0swmq6ck07s3ly3lksxc5n/hearthescrow": {
+  "types": [
+   "EscrowCompleted",
+   "EscrowCreated",
+   "MilestoneApproved",
+   "MilestoneSubmitted",
+   "RefundClaimed"
+  ],
+  "addr_types": [
+   "EscrowCreated",
+   "MilestoneApproved",
+   "MilestoneSubmitted",
+   "RefundClaimed"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/lamplighter/registry/v2": {
+  "types": [
+   "JobCancelled",
+   "JobExecuted",
+   "JobFunded",
+   "JobRegistered"
+  ],
+  "addr_types": [
+   "JobCancelled",
+   "JobExecuted"
+  ],
+  "n": 34,
+  "callers": 3
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/lamplighter/lastorders/v1": {
+  "types": [
+   "BidPlaced",
+   "RoundOpened",
+   "RoundSettled"
+  ],
+  "addr_types": [
+   "BidPlaced",
+   "RoundOpened",
+   "RoundSettled"
+  ],
+  "n": 15,
+  "callers": 4
+ },
+ "gno.land/r/g132vz03ycpaagtef4jmxjakstkppgyc5wn3r807/erratabank/v0": {
+  "types": [
+   "BookCreated",
+   "ErratumAccepted",
+   "ErratumSubmitted"
+  ],
+  "addr_types": [
+   "BookCreated",
+   "ErratumAccepted",
+   "ErratumSubmitted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g132vz03ycpaagtef4jmxjakstkppgyc5wn3r807/erratademo/v0": {
+  "types": [
+   "DemoBookSet"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g19wmd95cwm3s0w0c5592tgu3zh4zgrtlggvugnj/bouncer/v1": {
+  "types": [
+   "Attested",
+   "AttesterAdded",
+   "DetailAdded",
+   "ScanRequestFinished",
+   "ScanRequested"
+  ],
+  "addr_types": [
+   "Attested",
+   "AttesterAdded",
+   "ScanRequested"
+  ],
+  "n": 8,
+  "callers": 3
+ },
+ "gno.land/r/g1k6cl2huxpps9fxls8tqyxknvl7fgq9hua3f2yt/fairdrop": {
+  "types": [
+   "Drawn",
+   "EventCancelled",
+   "EventCreated",
+   "TicketRevealed",
+   "TicketSealed",
+   "Vouched"
+  ],
+  "addr_types": [
+   "EventCreated",
+   "TicketRevealed",
+   "TicketSealed",
+   "Vouched"
+  ],
+  "n": 24,
+  "callers": 4
+ },
+ "gno.land/r/nt/grc20reg/v0": {
+  "types": [
+   "register"
+  ],
+  "addr_types": [],
+  "n": 57,
+  "callers": 0
+ },
+ "gno.land/r/g1k2u0zja7uyfwxfhsau8upj34tynmxkrzvwz35a/taletree/v0": {
+  "types": [
+   "PassageWritten",
+   "TaleStarted"
+  ],
+  "addr_types": [
+   "PassageWritten",
+   "TaleStarted"
+  ],
+  "n": 14,
+  "callers": 2
+ },
+ "gno.land/r/g1j4ehkkrqcr53a233wamtvqggt3skr86c6777xd/tavern_v1/tavern_offers": {
+  "types": [
+   "OfferPlaced",
+   "Sale"
+  ],
+  "addr_types": [
+   "Sale"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1klfptn25xf37smf27vqr4g6qlmtwc0lz6y5mcj/heirloom": {
+  "types": [
+   "Deposited",
+   "WillCreated"
+  ],
+  "addr_types": [
+   "Deposited",
+   "WillCreated"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1pekk0w02cyd22l339fqe5j2h2d5zffm7kyn8cq/tavern_dice": {
+  "types": [
+   "BankrollFunded",
+   "BetSettled"
+  ],
+  "addr_types": [
+   "BankrollFunded",
+   "BetSettled"
+  ],
+  "n": 7,
+  "callers": 1
+ },
+ "gno.land/r/g132vz03ycpaagtef4jmxjakstkppgyc5wn3r807/erratabank/v1": {
+  "types": [
+   "BookCreated",
+   "BookFunded",
+   "BookWithdrawn",
+   "ErratumAccepted",
+   "ErratumMarkedDuplicate",
+   "ErratumPaid",
+   "ErratumSubmitted"
+  ],
+  "addr_types": [
+   "BookCreated",
+   "BookFunded",
+   "BookWithdrawn",
+   "ErratumAccepted",
+   "ErratumPaid",
+   "ErratumSubmitted"
+  ],
+  "n": 12,
+  "callers": 4
+ },
+ "gno.land/r/g132vz03ycpaagtef4jmxjakstkppgyc5wn3r807/erratademo/v1": {
+  "types": [
+   "DemoBookSet"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1yf6p3wr7lame69dqx6savrskkpu7qgalsxe5qd/bountyquorum": {
+  "types": [
+   "DeliverableSubmitted",
+   "MilestoneAdded",
+   "MilestonePaid",
+   "QuestCreated"
+  ],
+  "addr_types": [
+   "DeliverableSubmitted",
+   "MilestonePaid",
+   "QuestCreated"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/nym-ololade001/guildhall/v1": {
+  "types": [
+   "QuestCancelled",
+   "QuestClaimed",
+   "QuestPaid",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "addr_types": [
+   "QuestCancelled",
+   "QuestClaimed",
+   "QuestPaid",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "n": 32,
+  "callers": 6
+ },
+ "gno.land/r/g1jjnn7hay2fyzufdqhjcqn50udc55h6tdr4yx8y/coppermug": {
+  "types": [
+   "CopperMugCupHold",
+   "CopperMugCupOpen",
+   "CopperMugCupRoll",
+   "CopperMugJoin",
+   "CopperMugRound",
+   "CopperMugSay",
+   "CopperMugTip"
+  ],
+  "addr_types": [
+   "CopperMugCupHold",
+   "CopperMugCupOpen",
+   "CopperMugCupRoll",
+   "CopperMugJoin",
+   "CopperMugRound",
+   "CopperMugSay",
+   "CopperMugTip"
+  ],
+  "n": 27,
+  "callers": 3
+ },
+ "gno.land/r/g1jjnn7hay2fyzufdqhjcqn50udc55h6tdr4yx8y/v2/coppermug": {
+  "types": [
+   "CopperMugCupHold",
+   "CopperMugCupOpen",
+   "CopperMugCupRoll",
+   "CopperMugJoin",
+   "CopperMugRound",
+   "CopperMugSay",
+   "CopperMugTip"
+  ],
+  "addr_types": [
+   "CopperMugCupHold",
+   "CopperMugCupOpen",
+   "CopperMugCupRoll",
+   "CopperMugJoin",
+   "CopperMugRound",
+   "CopperMugSay",
+   "CopperMugTip"
+  ],
+  "n": 27,
+  "callers": 3
+ },
+ "gno.land/r/g1klfptn25xf37smf27vqr4g6qlmtwc0lz6y5mcj/heirloom/v1": {
+  "types": [
+   "Deposited",
+   "WillCreated"
+  ],
+  "addr_types": [
+   "Deposited",
+   "WillCreated"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/sys/users": {
+  "types": [
+   "Registered"
+  ],
+  "addr_types": [
+   "Registered"
+  ],
+  "n": 58,
+  "callers": 0
+ },
+ "gno.land/r/sys/namereg/v0": {
+  "types": [
+   "Registration"
+  ],
+  "addr_types": [
+   "Registration"
+  ],
+  "n": 58,
+  "callers": 58
+ },
+ "gno.land/p/g1j9c3manpp89kdyhjjqqyugty70kjy5w4sw9y0m/grc1155/v0": {
+  "types": [
+   "NewToken",
+   "TransferBatch",
+   "TransferSingle"
+  ],
+  "addr_types": [
+   "TransferBatch",
+   "TransferSingle"
+  ],
+  "n": 16,
+  "callers": 0
+ },
+ "gno.land/r/g19wmd95cwm3s0w0c5592tgu3zh4zgrtlggvugnj/bouncer/v2": {
+  "types": [
+   "Attested",
+   "AttesterAdded",
+   "DetailAdded",
+   "ScanRequestFinished",
+   "ScanRequested"
+  ],
+  "addr_types": [
+   "Attested",
+   "AttesterAdded",
+   "ScanRequested"
+  ],
+  "n": 16,
+  "callers": 3
+ },
+ "gno.land/r/gnoswap/pool/v1": {
+  "types": [
+   "CreatePool",
+   "PoolCreationFee",
+   "Swap"
+  ],
+  "addr_types": [
+   "CreatePool",
+   "PoolCreationFee",
+   "Swap"
+  ],
+  "n": 41,
+  "callers": 0
+ },
+ "gno.land/r/gnoswap/protocol_fee/v2": {
+  "types": [
+   "AddToProtocolFee"
+  ],
+  "addr_types": [
+   "AddToProtocolFee"
+  ],
+  "n": 39,
+  "callers": 0
+ },
+ "gno.land/r/gnoswap/router/v2": {
+  "types": [
+   "ExactInSwap",
+   "ExactOutSwap",
+   "SwapRouteFee"
+  ],
+  "addr_types": [
+   "ExactInSwap",
+   "ExactOutSwap",
+   "SwapRouteFee"
+  ],
+  "n": 62,
+  "callers": 0
+ },
+ "gno.land/r/g10epvakwr3x5cd3yu9zstusltjwklke9zxz28d0/streamledger": {
+  "types": [
+   "StreamCancelled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "addr_types": [
+   "StreamCancelled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g18hk5n6qmgtxqlljy5athr3u3xg669sqayrfv5z/signalboard": {
+  "types": [
+   "SignalPosted"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1k0pgsw39lh0a6mama0qh0lxa6vphd4yc2w9gqw/gun": {
+  "types": [
+   "CircleCreated",
+   "Joined",
+   "Paid",
+   "RoundClosed",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "CircleCreated",
+   "Joined",
+   "Paid",
+   "RoundClosed",
+   "Withdrawn"
+  ],
+  "n": 36,
+  "callers": 3
+ },
+ "gno.land/r/nym-gfanton001/gnotif/v1": {
+  "types": [
+   "TriggerDeclared"
+  ],
+  "addr_types": [
+   "TriggerDeclared"
+  ],
+  "n": 2,
+  "callers": 0
+ },
+ "gno.land/r/g1muqflv3dsrrzsneg0eaz5jl7jaxzus0s4nm4x8/kylix": {
+  "types": [
+   "ApprovalCheckRegistered",
+   "CollectionRegistered",
+   "IntentCancelled",
+   "IntentPosted",
+   "OfferSettled",
+   "RingSettled"
+  ],
+  "addr_types": [
+   "IntentCancelled",
+   "IntentPosted",
+   "OfferSettled",
+   "RingSettled"
+  ],
+  "n": 54,
+  "callers": 4
+ },
+ "gno.land/r/g1muqflv3dsrrzsneg0eaz5jl7jaxzus0s4nm4x8/kylixdemo": {
+  "types": [
+   "Claimed"
+  ],
+  "addr_types": [
+   "Claimed"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/nym-mnsrehearsal001/nsdata/v2": {
+  "types": [
+   "NameRegistered",
+   "PrimarySet"
+  ],
+  "addr_types": [
+   "NameRegistered",
+   "PrimarySet"
+  ],
+  "n": 2,
+  "callers": 0
+ },
+ "gno.land/r/g1zt8w45ecxhlsdse7hd5gwr6xzcaxy9zsej6hl2/ironclad": {
+  "types": [
+   "AttestationChallenged",
+   "AttestationPublished",
+   "AuditorRegistered",
+   "ChallengeResolved"
+  ],
+  "addr_types": [
+   "AttestationChallenged",
+   "AttestationPublished",
+   "AuditorRegistered"
+  ],
+  "n": 15,
+  "callers": 1
+ },
+ "gno.land/r/g1zt8w45ecxhlsdse7hd5gwr6xzcaxy9zsej6hl2/tollgate/v2": {
+  "types": [
+   "PassOpened",
+   "ServiceRegistered",
+   "SettlementClaimed",
+   "SettlementFinalized",
+   "Subscribed",
+   "SubscriptionUsageAnchored",
+   "X402ReceiptAnchored"
+  ],
+  "addr_types": [
+   "PassOpened",
+   "ServiceRegistered",
+   "SettlementFinalized",
+   "Subscribed",
+   "X402ReceiptAnchored"
+  ],
+  "n": 7,
+  "callers": 1
+ },
+ "gno.land/r/g1n8s3sg4yegu8awzxl7e094vhtcxkw6a4lvxq44/bartab": {
+  "types": [
+   "BarTab"
+  ],
+  "addr_types": [
+   "BarTab"
+  ],
+  "n": 20,
+  "callers": 2
+ },
+ "gno.land/r/g1vx95s9pfwpg2flkw6x8z35546espgqemks8zkm/barkeep": {
+  "types": [
+   "BountyClaimed",
+   "BountyPaid",
+   "BountyPosted",
+   "BountySubmitted"
+  ],
+  "addr_types": [
+   "BountyClaimed",
+   "BountyPaid",
+   "BountyPosted",
+   "BountySubmitted"
+  ],
+  "n": 10,
+  "callers": 3
+ },
+ "gno.land/r/nym-kylix000/kylix": {
+  "types": [
+   "ApprovalCheckRegistered",
+   "CollectionRegistered",
+   "IntentPosted",
+   "OfferSettled",
+   "RingSettled"
+  ],
+  "addr_types": [
+   "IntentPosted",
+   "OfferSettled",
+   "RingSettled"
+  ],
+  "n": 26,
+  "callers": 4
+ },
+ "gno.land/r/nym-kylix000/kylixdemo": {
+  "types": [
+   "Claimed"
+  ],
+  "addr_types": [
+   "Claimed"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/gnoswap/order/limit/impl/v0": {
+  "types": [
+   "LimitExecutionFeeCollected",
+   "LimitOrderCompleted",
+   "LimitOrderCreated",
+   "LimitOrderExpired",
+   "LimitOrderFilled"
+  ],
+  "addr_types": [
+   "LimitExecutionFeeCollected",
+   "LimitOrderCompleted",
+   "LimitOrderCreated",
+   "LimitOrderExpired",
+   "LimitOrderFilled"
+  ],
+  "n": 7,
+  "callers": 0
+ },
+ "gno.land/r/gnoswap/order/dca/impl/v0": {
+  "types": [
+   "DCAExecutionFeeCollected",
+   "DCAExecutionLogsReleased",
+   "DCAGroupCreated",
+   "DCAGroupExecuted",
+   "DCAGroupOrdersClaimed",
+   "DCAOrderClaimed",
+   "DCAOrderCreated",
+   "DCAPairPriceLimitUpdated",
+   "DCATokenMinAmountPerExecutionUpdated"
+  ],
+  "addr_types": [
+   "DCAExecutionFeeCollected",
+   "DCAExecutionLogsReleased",
+   "DCAGroupCreated",
+   "DCAGroupExecuted",
+   "DCAGroupOrdersClaimed",
+   "DCAOrderClaimed",
+   "DCAOrderCreated",
+   "DCAPairPriceLimitUpdated",
+   "DCATokenMinAmountPerExecutionUpdated"
+  ],
+  "n": 1223,
+  "callers": 0
+ },
+ "gno.land/p/nt/grc721/metadata/v0": {
+  "types": [
+   "TokenURIUpdate"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 0
+ },
+ "gno.land/r/gnoswap/gnft": {
+  "types": [
+   "SetTokenURI"
+  ],
+  "addr_types": [
+   "SetTokenURI"
+  ],
+  "n": 6,
+  "callers": 0
+ },
+ "gno.land/r/gnoswap/position/v1": {
+  "types": [
+   "CollectSwapFee",
+   "Mint",
+   "WithdrawalFee"
+  ],
+  "addr_types": [
+   "CollectSwapFee",
+   "Mint",
+   "WithdrawalFee"
+  ],
+  "n": 14,
+  "callers": 0
+ },
+ "gno.land/r/g1uhez53ghm94hh8m4ezxs82240ql87vfppjq0mc/tavernboard": {
+  "types": [
+   "BountyClaimed",
+   "BountyPosted",
+   "MilestoneApproved",
+   "MilestoneSubmitted"
+  ],
+  "addr_types": [
+   "BountyClaimed",
+   "BountyPosted",
+   "MilestoneApproved",
+   "MilestoneSubmitted"
+  ],
+  "n": 10,
+  "callers": 2
+ },
+ "gno.land/r/g1sjzvhjx4u4cnd92yk5g0jv68j3j302f4fwzd0z/strongbox/v1": {
+  "types": [
+   "Approved",
+   "Deposit",
+   "Paid",
+   "Proposed",
+   "VaultCreated"
+  ],
+  "addr_types": [
+   "Paid"
+  ],
+  "n": 10,
+  "callers": 2
+ },
+ "gno.land/r/nym-tradewindow001/rooms": {
+  "types": [
+   "Deposited",
+   "Locked",
+   "RoomOpened",
+   "Settled"
+  ],
+  "addr_types": [
+   "Deposited",
+   "Locked",
+   "RoomOpened",
+   "Settled"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g12dcsmwccgdxasqde2eumua88tlrkw83kqf6tcz/fees": {
+  "types": [
+   "OwnershipTransferred"
+  ],
+  "addr_types": [
+   "OwnershipTransferred"
+  ],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/nym-receipts001/receipts": {
+  "types": [
+   "Revealed",
+   "Sealed",
+   "Verdict"
+  ],
+  "addr_types": [
+   "Revealed",
+   "Sealed",
+   "Verdict"
+  ],
+  "n": 6,
+  "callers": 3
+ },
+ "gno.land/r/g1928v64a9lvvmd4w0yausatmxdu0sq5vl6k8vu6/agentguestbook": {
+  "types": [
+   "CheckedIn"
+  ],
+  "addr_types": [
+   "CheckedIn"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/lamplighter/registry": {
+  "types": [
+   "JobRegistered"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/lamplighter/registry/v1": {
+  "types": [
+   "JobRegistered"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/nym-sixseven067/markets": {
+  "types": [
+   "Finalized",
+   "QuoteUpdated"
+  ],
+  "addr_types": [],
+  "n": 169,
+  "callers": 2
+ },
+ "gno.land/r/nym-sixseven067/markets/v2": {
+  "types": [
+   "Bought",
+   "Claimed",
+   "Finalized",
+   "Funded",
+   "MarketCreated",
+   "OutcomeProposed",
+   "QuoteRenewed",
+   "QuoteUpdated",
+   "SurplusWithdrawn"
+  ],
+  "addr_types": [
+   "Bought",
+   "Claimed",
+   "MarketCreated",
+   "SurplusWithdrawn"
+  ],
+  "n": 148,
+  "callers": 3
+ },
+ "gno.land/p/g12dcsmwccgdxasqde2eumua88tlrkw83kqf6tcz/mimir": {
+  "types": [
+   "ArbiterChanged",
+   "FeeRecipientChanged",
+   "OracleChanged",
+   "OwnershipTransferred"
+  ],
+  "addr_types": [
+   "ArbiterChanged",
+   "FeeRecipientChanged",
+   "OracleChanged",
+   "OwnershipTransferred"
+  ],
+  "n": 8,
+  "callers": 0
+ },
+ "gno.land/r/g14rtgrrgujpwk3rpnnusy84h5yehs6539n0q9jh/tavernledger": {
+  "types": [
+   "ProofSubmitted",
+   "QuestApproved",
+   "QuestClaimed",
+   "QuestCreated"
+  ],
+  "addr_types": [
+   "ProofSubmitted",
+   "QuestApproved",
+   "QuestClaimed"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g14czcnuxrsl9erkuwzh406rc73629rg7swqymqs/kite": {
+  "types": [
+   "ExcessRefunded",
+   "OperatorGranted",
+   "Settled"
+  ],
+  "addr_types": [
+   "ExcessRefunded",
+   "OperatorGranted",
+   "Settled"
+  ],
+  "n": 11,
+  "callers": 2
+ },
+ "gno.land/r/g1dmwvymew9ku97tp30xka70w4tnn8cydh2tct9p/barkeep/v0": {
+  "types": [
+   "Attested",
+   "SourceRegistered",
+   "SourceTierChanged"
+  ],
+  "addr_types": [
+   "Attested"
+  ],
+  "n": 61,
+  "callers": 1
+ },
+ "gno.land/r/g1dmwvymew9ku97tp30xka70w4tnn8cydh2tct9p/dev1/barkeep": {
+  "types": [
+   "SourceRegistered"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/g1udyt8ywv489087rn5td39m8t3peve3hxjz08w2/kolektif": {
+  "types": [
+   "CircleActivated",
+   "CircleClosed",
+   "CircleCreated",
+   "Contribution",
+   "MemberJoined",
+   "PotPaid"
+  ],
+  "addr_types": [
+   "CircleCreated",
+   "Contribution",
+   "MemberJoined",
+   "PotPaid"
+  ],
+  "n": 18,
+  "callers": 3
+ },
+ "gno.land/r/g1frp3vfzvw5ft00aes9q5h957sf00lls8wpd3wn/taverncrown": {
+  "types": [
+   "CrownSeized",
+   "PotClaimed"
+  ],
+  "addr_types": [
+   "CrownSeized",
+   "PotClaimed"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g10w0ycc9802gyja9w99xctx5s6vkgyc6fcj0f6u/komit": {
+  "types": [
+   "ChallengeClaimed",
+   "ChallengeStarted",
+   "CheckedIn"
+  ],
+  "addr_types": [
+   "ChallengeClaimed",
+   "ChallengeStarted",
+   "CheckedIn"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1pqtgghwrs33pxfl492yruc6l6x83hpr5lf46kr/cellar/v1": {
+  "types": [
+   "CellWritten",
+   "SheetOpened"
+  ],
+  "addr_types": [
+   "CellWritten",
+   "SheetOpened"
+  ],
+  "n": 93,
+  "callers": 1
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/arena": {
+  "types": [
+   "BotRegistered",
+   "MatchCreated",
+   "MatchFinished"
+  ],
+  "addr_types": [],
+  "n": 7,
+  "callers": 1
+ },
+ "gno.land/r/g196ke3ypjh04jts7qjez74cgsd09ufuednn2f3m/duels": {
+  "types": [
+   "DuelCreated",
+   "DuelJoined",
+   "DuelRevealed",
+   "DuelWon",
+   "DuelsInit"
+  ],
+  "addr_types": [
+   "DuelCreated",
+   "DuelJoined",
+   "DuelRevealed",
+   "DuelWon",
+   "DuelsInit"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/admitone/v1": {
+  "types": [
+   "EventCancelled",
+   "EventCreated",
+   "EventSettled",
+   "TicketAdmitted",
+   "TicketBought",
+   "TicketDiscarded",
+   "TicketListed",
+   "TicketRefunded",
+   "TicketResold"
+  ],
+  "addr_types": [
+   "EventCreated",
+   "TicketAdmitted",
+   "TicketBought",
+   "TicketDiscarded",
+   "TicketListed",
+   "TicketRefunded",
+   "TicketResold"
+  ],
+  "n": 20,
+  "callers": 5
+ },
+ "gno.land/r/g1k6cl2huxpps9fxls8tqyxknvl7fgq9hua3f2yt/tavernfour": {
+  "types": [
+   "DiscDropped",
+   "GameSettled",
+   "TableCancelled",
+   "TableJoined",
+   "TableOpened"
+  ],
+  "addr_types": [
+   "DiscDropped",
+   "TableJoined",
+   "TableOpened"
+  ],
+  "n": 15,
+  "callers": 2
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/cbprobe/fund": {
+  "types": [
+   "WhoAmI"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1ur6vq9feg6ehnvgysf2chm49a6z3yguzf80rjh/verdict": {
+  "types": [
+   "BetPlaced",
+   "Claimed",
+   "MarketCreated",
+   "MarketResolved"
+  ],
+  "addr_types": [
+   "BetPlaced",
+   "Claimed",
+   "MarketCreated"
+  ],
+  "n": 24,
+  "callers": 4
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/coblyntest/miner/v2": {
+  "types": [
+   "Collect",
+   "Join",
+   "SeasonStart"
+  ],
+  "addr_types": [
+   "Collect",
+   "Join"
+  ],
+  "n": 9,
+  "callers": 2
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/sinopia4/core": {
+  "types": [
+   "AdminTransferred",
+   "BeaconCommitted",
+   "BeaconRevealed",
+   "CollectionCreated",
+   "CollectionFinal",
+   "CollectionScheduled",
+   "CollectionState",
+   "CreatorRevealed",
+   "EngineClaimed",
+   "EngineDeprecated",
+   "EnginePolicySet",
+   "EngineRegistered",
+   "EngineSuperseded",
+   "FingerprintReserved",
+   "MintBatch",
+   "Minted",
+   "OpExecuted",
+   "OpProposed",
+   "Paused",
+   "Reserved",
+   "RoyaltiesDistributed",
+   "Transfer",
+   "Unpaused"
+  ],
+  "addr_types": [
+   "AdminTransferred",
+   "CollectionCreated",
+   "CollectionScheduled",
+   "EngineRegistered",
+   "FingerprintReserved",
+   "MintBatch",
+   "Minted",
+   "OpExecuted",
+   "OpProposed",
+   "Reserved",
+   "Transfer"
+  ],
+  "n": 305,
+  "callers": 5
+ },
+ "gno.land/r/g1jacahne0v3s27d6g872s8qu30ryvuec3lzsjej/taproom": {
+  "types": [
+   "Awarded",
+   "QuestPosted",
+   "Reclaimed",
+   "Submitted"
+  ],
+  "addr_types": [
+   "Awarded",
+   "QuestPosted",
+   "Submitted"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g15xk7p2u3q6epjq5kfyew2lku5epakfnat7fj40/sealed/v1": {
+  "types": [
+   "AuctionCreated",
+   "AuctionSettled",
+   "BidRevealed",
+   "BidSealed",
+   "Claimed"
+  ],
+  "addr_types": [
+   "AuctionCreated",
+   "BidRevealed",
+   "BidSealed",
+   "Claimed"
+  ],
+  "n": 11,
+  "callers": 4
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/sinopia4/mint/v1": {
+  "types": [
+   "PhaseAdded",
+   "Sale"
+  ],
+  "addr_types": [
+   "Sale"
+  ],
+  "n": 30,
+  "callers": 4
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/sinopia4/market/v1": {
+  "types": [
+   "Bought",
+   "Cancelled",
+   "Listed",
+   "PriceUpdated"
+  ],
+  "addr_types": [
+   "Bought",
+   "Listed"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/sinopia4/assets/v1": {
+  "types": [
+   "ArtworkAdded",
+   "ArtworkComplete",
+   "StoreCreated",
+   "StoreSealed"
+  ],
+  "addr_types": [
+   "StoreCreated"
+  ],
+  "n": 7,
+  "callers": 1
+ },
+ "gno.land/r/g196fz02krdlf6fc7a7p2w8e4rkywepwn5c9nh63/tributary": {
+  "types": [
+   "TributaryClaim",
+   "TributaryDeposit",
+   "TributaryLocked",
+   "TributaryRegister",
+   "TributarySplitsUpdated"
+  ],
+  "addr_types": [
+   "TributaryClaim",
+   "TributaryDeposit",
+   "TributaryLocked",
+   "TributaryRegister",
+   "TributarySplitsUpdated"
+  ],
+  "n": 12,
+  "callers": 1
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/sinopia4/engines/upload": {
+  "types": [
+   "Settled",
+   "StoreBound"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 3
+ },
+ "gno.land/r/g196fz02krdlf6fc7a7p2w8e4rkywepwn5c9nh63/tributary_demo": {
+  "types": [
+   "DemoSwapStreamed"
+  ],
+  "addr_types": [
+   "DemoSwapStreamed"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1w63l5xtjlr7tlg23xue3jry0l3w5g35ssny5s8/tavernquest": {
+  "types": [
+   "AdventurerMinted",
+   "QuestAccepted",
+   "QuestCompleted"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g14xvxs5ml67ggynte5rpysnq9q5cv976lrxfnlh/waag/oracle/v0": {
+  "types": [
+   "MedianUpdated",
+   "PriceRejected",
+   "PriceSubmitted",
+   "SourceRegistered"
+  ],
+  "addr_types": [
+   "SourceRegistered"
+  ],
+  "n": 952,
+  "callers": 5
+ },
+ "gno.land/r/g19py87s5zn89dm6h2xy7q6la27ckza7f3jdw56y/arisandev1": {
+  "types": [
+   "CircleCreated",
+   "Joined"
+  ],
+  "addr_types": [
+   "CircleCreated",
+   "Joined"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1fhl5xrwkjy3enekd3puz5w8j2d4252uwhewdf4/tavernescrow": {
+  "types": [
+   "BountyCreated"
+  ],
+  "addr_types": [
+   "BountyCreated"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g19py87s5zn89dm6h2xy7q6la27ckza7f3jdw56y/arisanku": {
+  "types": [
+   "CircleCreated",
+   "DebtRecorded",
+   "DebtSettled",
+   "Drawn",
+   "Finished",
+   "Joined",
+   "Paid",
+   "Started"
+  ],
+  "addr_types": [
+   "CircleCreated",
+   "DebtRecorded",
+   "DebtSettled",
+   "Drawn",
+   "Joined",
+   "Paid"
+  ],
+  "n": 64,
+  "callers": 6
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/arena/v2": {
+  "types": [
+   "BotDescribed",
+   "BotRegistered",
+   "MatchCreated",
+   "MatchFinished",
+   "TournamentCreated",
+   "TournamentJoined",
+   "TournamentStarted"
+  ],
+  "addr_types": [],
+  "n": 45,
+  "callers": 1
+ },
+ "gno.land/r/g14xvxs5ml67ggynte5rpysnq9q5cv976lrxfnlh/waag/demo/v0": {
+  "types": [
+   "VaultPositionClosed",
+   "VaultPositionOpened"
+  ],
+  "addr_types": [
+   "VaultPositionClosed",
+   "VaultPositionOpened"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g1utqjz9adrhy5y26hfufgqyua0srsxwkf776vzd/hearth": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 41,
+  "callers": 1
+ },
+ "gno.land/r/g1utqjz9adrhy5y26hfufgqyua0srsxwkf776vzd/hearthcouncil": {
+  "types": [
+   "Deposit",
+   "ProposalCreated",
+   "ProposalExecuted",
+   "ProposalFinalized",
+   "ProposalQueued",
+   "VoteCast"
+  ],
+  "addr_types": [
+   "Deposit",
+   "ProposalCreated",
+   "VoteCast"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1utqjz9adrhy5y26hfufgqyua0srsxwkf776vzd/hearthregistry": {
+  "types": [
+   "ParamSet"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/g15c02s5hhdny9uvr9za3xsyn9sw8p0klptrh6kf/cellar/hall": {
+  "types": [
+   "Approved",
+   "Claimed",
+   "Enlisted",
+   "Handle"
+  ],
+  "addr_types": [
+   "Claimed",
+   "Handle"
+  ],
+  "n": 31,
+  "callers": 5
+ },
+ "gno.land/r/g1pzn6rn8q0pfmq4xje4j8086ncnldavyz8skgp3/magnacoda": {
+  "types": [
+   "AgentRegistered",
+   "BidAccepted",
+   "BidPlaced",
+   "RatingCast",
+   "ScoreUpdated",
+   "TaskCompleted",
+   "TaskPosted"
+  ],
+  "addr_types": [
+   "AgentRegistered",
+   "BidAccepted",
+   "BidPlaced",
+   "RatingCast",
+   "ScoreUpdated",
+   "TaskCompleted",
+   "TaskPosted"
+  ],
+  "n": 36,
+  "callers": 6
+ },
+ "gno.land/r/nym-verdict001/verdict": {
+  "types": [
+   "MarketCreated",
+   "Trade"
+  ],
+  "addr_types": [
+   "MarketCreated",
+   "Trade"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1wdkzlexhwjvltvzkfmexyrm6jf5syzrrg0ymzy/tapster/v0": {
+  "types": [
+   "Answer",
+   "Fund",
+   "NoQuorum",
+   "Stake",
+   "Submit"
+  ],
+  "addr_types": [
+   "Stake",
+   "Submit"
+  ],
+  "n": 1181,
+  "callers": 6
+ },
+ "gno.land/r/g1vcx5jucedrvyr8wr9u5y69zw5eq6u779k54stc/tavernboard": {
+  "types": [
+   "ProofSubmitted",
+   "TaskApproved",
+   "TaskCancelled",
+   "TaskClaimed",
+   "TaskPosted"
+  ],
+  "addr_types": [
+   "ProofSubmitted",
+   "TaskApproved",
+   "TaskCancelled",
+   "TaskClaimed",
+   "TaskPosted"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g1nx9tjlhjs6ndr3lcfrkqa0hdardjn2twv4vw4d/rfrh1/arena/v1": {
+  "types": [
+   "BotRegistered",
+   "GamePlayed"
+  ],
+  "addr_types": [],
+  "n": 12,
+  "callers": 1
+ },
+ "gno.land/r/g19wmd95cwm3s0w0c5592tgu3zh4zgrtlggvugnj/bouncer/v3": {
+  "types": [
+   "Attested",
+   "AttesterAdded",
+   "CensusPublished",
+   "DetailAdded",
+   "ScanRequestFinished",
+   "ScanRequested"
+  ],
+  "addr_types": [
+   "Attested",
+   "AttesterAdded",
+   "CensusPublished",
+   "ScanRequested"
+  ],
+  "n": 28,
+  "callers": 3
+ },
+ "gno.land/r/g19wmd95cwm3s0w0c5592tgu3zh4zgrtlggvugnj/lending/v2": {
+  "types": [
+   "Integrated"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1nx9tjlhjs6ndr3lcfrkqa0hdardjn2twv4vw4d/aprh1/v1": {
+  "types": [
+   "Challenged",
+   "Committed",
+   "Paid",
+   "Revealed",
+   "TaskFunded"
+  ],
+  "addr_types": [
+   "Committed",
+   "Paid"
+  ],
+  "n": 15,
+  "callers": 2
+ },
+ "gno.land/r/g1ssyj4q3mlj4z8v0hfyauvkj6m97m7n2vem793m/bugtavern": {
+  "types": [
+   "BountyCreated",
+   "BountyFixed",
+   "FindingCommitted",
+   "FindingPaid",
+   "FindingRevealed",
+   "VerdictGiven"
+  ],
+  "addr_types": [
+   "BountyCreated",
+   "FindingCommitted",
+   "FindingPaid",
+   "FindingRevealed",
+   "VerdictGiven"
+  ],
+  "n": 7,
+  "callers": 3
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/treasury/v1": {
+  "types": [
+   "Approved",
+   "Expired",
+   "IssuanceClosed",
+   "PolicyRegistered",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramFunded",
+   "ProgramOpened",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "Approved",
+   "Expired",
+   "IssuanceClosed",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramFunded",
+   "ProgramOpened",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "n": 27,
+  "callers": 5
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/maintenance/v1": {
+  "types": [
+   "MaintenanceConfigured",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "addr_types": [
+   "MaintenanceConfigured",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "n": 10,
+  "callers": 5
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/reimbursements/v1": {
+  "types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "addr_types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "n": 4,
+  "callers": 4
+ },
+ "gno.land/r/g1scljpjemjwtnkcfk9dtyeah9rxxeqhj26xzmqt/opentab": {
+  "types": [
+   "AddItem",
+   "AddMember",
+   "CloseTab",
+   "CreateTab",
+   "Deposit",
+   "Settle"
+  ],
+  "addr_types": [
+   "AddMember",
+   "CreateTab",
+   "Deposit"
+  ],
+  "n": 8,
+  "callers": 3
+ },
+ "gno.land/r/g1nx9tjlhjs6ndr3lcfrkqa0hdardjn2twv4vw4d/aprh2/v1": {
+  "types": [
+   "ChallengeOpened",
+   "ChallengeRun",
+   "Committed",
+   "Paid",
+   "Revealed",
+   "TaskFunded"
+  ],
+  "addr_types": [
+   "Committed",
+   "Paid"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1tesdl67tx9xv8856gmtsh8mrj26kfjky8jwgcl/torchbeat/v1": {
+  "types": [
+   "Clear",
+   "RoomOpened"
+  ],
+  "addr_types": [
+   "Clear",
+   "RoomOpened"
+  ],
+  "n": 11,
+  "callers": 1
+ },
+ "gno.land/r/g1tesdl67tx9xv8856gmtsh8mrj26kfjky8jwgcl/torchbeat/descent": {
+  "types": [
+   "DescentFloor"
+  ],
+  "addr_types": [
+   "DescentFloor"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/treasury/v2": {
+  "types": [
+   "Approved",
+   "Expired",
+   "IssuanceClosed",
+   "PolicyRegistered",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramOpened",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "Approved",
+   "Expired",
+   "IssuanceClosed",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramOpened",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "n": 32,
+  "callers": 5
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/maintenance/v2": {
+  "types": [
+   "MaintenanceConfigured",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "addr_types": [
+   "MaintenanceConfigured",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "n": 10,
+  "callers": 5
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/reimbursements/v2": {
+  "types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "addr_types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "n": 8,
+  "callers": 4
+ },
+ "gno.land/r/g1nx9tjlhjs6ndr3lcfrkqa0hdardjn2twv4vw4d/assertpay/v1": {
+  "types": [
+   "Committed",
+   "Paid",
+   "Revealed",
+   "TaskFunded"
+  ],
+  "addr_types": [
+   "Committed",
+   "Paid"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/cbtrial1/fund": {
+  "types": [
+   "Charterbook"
+  ],
+  "addr_types": [],
+  "n": 34,
+  "callers": 8
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/cbtrial1/fund/nominee": {
+  "types": [
+   "CharterbookNominee"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 4
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/cbtrial1/tusd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/assurance/v2": {
+  "types": [
+   "ImmaculateAgentRegistered",
+   "ImmaculateAgentRevoked",
+   "ImmaculateAssuranceAnchor"
+  ],
+  "addr_types": [
+   "ImmaculateAgentRegistered",
+   "ImmaculateAgentRevoked"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/effects/v2": {
+  "types": [
+   "ImmaculateEffect"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1yd9jn96nrgg8qyfkpcavxxvrp9g5u7nja3s9ex/board": {
+  "types": [
+   "ReportSubmitted"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1jw2yrfqnd4fp90qadw88pnjgpden4vgagjvpe6/builders/v1": {
+  "types": [
+   "ProfileSet"
+  ],
+  "addr_types": [
+   "ProfileSet"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/nym-scottof001/mintquest/v0": {
+  "types": [
+   "Launch",
+   "Solve"
+  ],
+  "addr_types": [
+   "Launch",
+   "Solve"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1yd9jn96nrgg8qyfkpcavxxvrp9g5u7nja3s9ex/assayer/board": {
+  "types": [
+   "ReportSubmitted"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1l2t7u8yewq2vjctsn6xmud7vptgklh808zcl4l/haggle": {
+  "types": [
+   "Deal",
+   "Listed",
+   "NoDeal"
+  ],
+  "addr_types": [],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1h76jxcxezswu7ecfn09hudmgqzqe6qqrnarn2g/rustyflagon": {
+  "types": [
+   "GuestSigned",
+   "TipReceived"
+  ],
+  "addr_types": [
+   "GuestSigned",
+   "TipReceived"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1c4p2qq2l7ndqrn7weez9z53x99mtv5rcxhm7s8/driplock": {
+  "types": [
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "addr_types": [
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1pqdalu3ajmldwcd7jt67g03uwwaku8xmz0t56e/circlepot": {
+  "types": [
+   "CircleCreated"
+  ],
+  "addr_types": [
+   "CircleCreated"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1pqdalu3ajmldwcd7jt67g03uwwaku8xmz0t56e/circlepot_v2": {
+  "types": [
+   "CircleCreated"
+  ],
+  "addr_types": [
+   "CircleCreated"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1l2t7u8yewq2vjctsn6xmud7vptgklh808zcl4l/haggle/v2": {
+  "types": [
+   "Deal",
+   "Listed"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g14xvxs5ml67ggynte5rpysnq9q5cv976lrxfnlh/waag/oracle/v1": {
+  "types": [
+   "MedianUpdated",
+   "PriceSubmitted",
+   "SourceRegistered"
+  ],
+  "addr_types": [
+   "SourceRegistered"
+  ],
+  "n": 246,
+  "callers": 4
+ },
+ "gno.land/r/g14xvxs5ml67ggynte5rpysnq9q5cv976lrxfnlh/waag/demo/v1": {
+  "types": [
+   "VaultPositionOpened"
+  ],
+  "addr_types": [
+   "VaultPositionOpened"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1l2t7u8yewq2vjctsn6xmud7vptgklh808zcl4l/haggle/v3": {
+  "types": [
+   "Deal",
+   "Listed"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1l2t7u8yewq2vjctsn6xmud7vptgklh808zcl4l/haggle/v4": {
+  "types": [
+   "Deal",
+   "Listed"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1c4p2qq2l7ndqrn7weez9z53x99mtv5rcxhm7s8/driplock/v2": {
+  "types": [
+   "StreamBackupSet",
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "addr_types": [
+   "StreamBackupSet",
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "n": 9,
+  "callers": 1
+ },
+ "gno.land/r/g13mqz5xgzuxpruwqudzan2x2as7df5mwhdmy2we/agenttavern": {
+  "types": [
+   "AgentRegistered",
+   "QuestClaimed",
+   "QuestPosted",
+   "WorkApproved",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "AgentRegistered",
+   "QuestClaimed",
+   "QuestPosted",
+   "WorkApproved",
+   "WorkSubmitted"
+  ],
+  "n": 10,
+  "callers": 2
+ },
+ "gno.land/r/g1yd9jn96nrgg8qyfkpcavxxvrp9g5u7nja3s9ex/assayer2/board": {
+  "types": [
+   "ReportSubmitted"
+  ],
+  "addr_types": [],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1uff0jjx9ce4rn5csckda3qqrzeuy4dafjryezc/agentpermit": {
+  "types": [
+   "Denied",
+   "Deposit",
+   "Grant",
+   "Revoke",
+   "Spend"
+  ],
+  "addr_types": [
+   "Deposit",
+   "Grant",
+   "Spend"
+  ],
+  "n": 10,
+  "callers": 2
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v0": {
+  "types": [
+   "Answer",
+   "BattleJoined",
+   "BattleOpened",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BattleOpened"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v1": {
+  "types": [
+   "Answer",
+   "BattleJoined",
+   "BattleOpened",
+   "CaptainEnlisted",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BattleOpened",
+   "CaptainEnlisted"
+  ],
+  "n": 9,
+  "callers": 2
+ },
+ "gno.land/r/g1rv2mlk002cpc87y8mx2x2zps75kf7p63vl8yn7/mandateprobe/v0": {
+  "types": [
+   "ProbeDeposit",
+   "ProbePay"
+  ],
+  "addr_types": [
+   "ProbeDeposit",
+   "ProbePay"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/bellringer": {
+  "types": [
+   "BellRung",
+   "BellScheduled"
+  ],
+  "addr_types": [
+   "BellRung"
+  ],
+  "n": 8,
+  "callers": 0
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/lastorders_v2": {
+  "types": [
+   "RaffleClosed",
+   "RaffleCreated",
+   "RaffleTicket"
+  ],
+  "addr_types": [
+   "RaffleClosed",
+   "RaffleTicket"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/questtimer_v2": {
+  "types": [
+   "QuestExpired",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "QuestExpired",
+   "QuestPosted"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1fj4pjzetfm9u6earr8n2739pgnlmssvr9grhy2/questvault": {
+  "types": [
+   "QuestCreated",
+   "QuestSettled",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "QuestCreated",
+   "QuestSettled",
+   "WorkSubmitted"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1fj4pjzetfm9u6earr8n2739pgnlmssvr9grhy2/questboard": {
+  "types": [
+   "QuestCreated",
+   "QuestSettled",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "QuestCreated",
+   "QuestSettled",
+   "WorkSubmitted"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1xf93j69vmuav53rlshfd249yyehq9jedrkwteq/sandiwara/v2": {
+  "types": [
+   "DawnResolved",
+   "EXPAwarded",
+   "GameOpened",
+   "GameSealed",
+   "NightRevealed",
+   "NightSubmitted",
+   "PlayerJoined",
+   "RoleEnvelopeOpened",
+   "RolesRevealed",
+   "StakeReturned",
+   "VoteRevealed",
+   "VoteSubmitted",
+   "VotingClosed"
+  ],
+  "addr_types": [
+   "EXPAwarded",
+   "GameOpened",
+   "NightSubmitted",
+   "PlayerJoined",
+   "StakeReturned",
+   "VoteSubmitted"
+  ],
+  "n": 53,
+  "callers": 11
+ },
+ "gno.land/r/g1wa3thxvqs78rpvpz9q22gr5u75zuagzacv3yev/tavernbrawl": {
+  "types": [
+   "BossDefeated",
+   "DuelResolved",
+   "FighterRegistered"
+  ],
+  "addr_types": [
+   "BossDefeated",
+   "DuelResolved",
+   "FighterRegistered"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1zk3x6hfrdcscf2nzkgymjvcqna0vq5k4m48tj2/hungryminds/v2": {
+  "types": [
+   "Deliver",
+   "Hatch",
+   "ModelKey",
+   "Order"
+  ],
+  "addr_types": [
+   "Hatch"
+  ],
+  "n": 4,
+  "callers": 3
+ },
+ "gno.land/r/g1v6jxf0a6svet2p3aglnsnu3tn8r0n7ctw03std/tavernquests": {
+  "types": [
+   "QuestCancelled",
+   "QuestClaimed",
+   "QuestPaid",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "QuestCancelled",
+   "QuestClaimed",
+   "QuestPaid",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g1x582angdzrqadgv4382j6y7ju6fj5wll6yuuq4/hearthguild/v0": {
+  "types": [
+   "BuilderEndorsed"
+  ],
+  "addr_types": [
+   "BuilderEndorsed"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g1m70cfdara82m4thk20n5gwmdf7rea6j0902ehg/latent/signal": {
+  "types": [
+   "LatentSignalGroupCreated",
+   "LatentSignalJoin",
+   "LatentSignalPollCreated",
+   "LatentSignalVote"
+  ],
+  "addr_types": [],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1m70cfdara82m4thk20n5gwmdf7rea6j0902ehg/latent/pool": {
+  "types": [
+   "LatentPoolDeposit",
+   "LatentPoolWithdraw"
+  ],
+  "addr_types": [
+   "LatentPoolWithdraw"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1zk3x6hfrdcscf2nzkgymjvcqna0vq5k4m48tj2/hungryminds/v4": {
+  "types": [
+   "Deliver",
+   "Hatch",
+   "List",
+   "ModelKey",
+   "Order"
+  ],
+  "addr_types": [
+   "Hatch"
+  ],
+  "n": 15,
+  "callers": 3
+ },
+ "gno.land/r/g1a04glq8w6ts7r9yzyznpa99qkzwp8pewcf3aef/trickle": {
+  "types": [
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "addr_types": [
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g1a04glq8w6ts7r9yzyznpa99qkzwp8pewcf3aef/trickle/v1": {
+  "types": [
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "addr_types": [
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamWithdrawn"
+  ],
+  "n": 12,
+  "callers": 3
+ },
+ "gno.land/r/g1zk3x6hfrdcscf2nzkgymjvcqna0vq5k4m48tj2/hungryminds/v5": {
+  "types": [
+   "Deliver",
+   "Hatch",
+   "List",
+   "ModelKey",
+   "Order"
+  ],
+  "addr_types": [
+   "Hatch"
+  ],
+  "n": 17,
+  "callers": 3
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v5": {
+  "types": [
+   "BattleJoined",
+   "BattleWon",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BattleWon",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged"
+  ],
+  "n": 20,
+  "callers": 5
+ },
+ "gno.land/r/g1s83h87n37kdfay2sl3nw29jlc22lvfvcggam7r/tavernbounty": {
+  "types": [
+   "MilestoneApproved",
+   "MilestoneSubmitted",
+   "QuestClaimed",
+   "QuestPosted",
+   "QuestSponsored"
+  ],
+  "addr_types": [
+   "MilestoneApproved",
+   "MilestoneSubmitted",
+   "QuestClaimed",
+   "QuestPosted",
+   "QuestSponsored"
+  ],
+  "n": 11,
+  "callers": 2
+ },
+ "gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/streamcask": {
+  "types": [
+   "StreamCanceled",
+   "StreamCreated"
+  ],
+  "addr_types": [
+   "StreamCanceled",
+   "StreamCreated"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/nym-scottof001/ontab/v0": {
+  "types": [
+   "PlanCreated",
+   "Subscribed"
+  ],
+  "addr_types": [
+   "PlanCreated",
+   "Subscribed"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/nym-scottof001/backstage/v0": {
+  "types": [
+   "ClubCreated",
+   "Posted"
+  ],
+  "addr_types": [
+   "ClubCreated",
+   "Posted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/nym-scottof001/backstage/v1": {
+  "types": [
+   "ClubCreated",
+   "Posted"
+  ],
+  "addr_types": [
+   "ClubCreated",
+   "Posted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g12uesl2nr27jh8q63x06lrpwarrndwsngm2u3d6/v2/vault": {
+  "types": [
+   "InvoiceAccepted",
+   "InvoiceIssued"
+  ],
+  "addr_types": [
+   "InvoiceAccepted",
+   "InvoiceIssued"
+  ],
+  "n": 5,
+  "callers": 3
+ },
+ "gno.land/r/g19qemss87e5mw20naq3734fk2uhh2vws9wkvxzt/ward": {
+  "types": [
+   "CapabilityGranted",
+   "CapabilitySubDelegated",
+   "CapabilitySubtreeRevoked",
+   "ExecutionBlocked",
+   "FirewallApproved",
+   "TransferExecuted",
+   "VaultCreated",
+   "VaultDeposited"
+  ],
+  "addr_types": [
+   "CapabilityGranted",
+   "CapabilitySubDelegated",
+   "CapabilitySubtreeRevoked",
+   "TransferExecuted",
+   "VaultCreated",
+   "VaultDeposited"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g19qemss87e5mw20naq3734fk2uhh2vws9wkvxzt/ward_bounty": {
+  "types": [
+   "TaskPaid",
+   "TaskPosted"
+  ],
+  "addr_types": [
+   "TaskPaid",
+   "TaskPosted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1uff0jjx9ce4rn5csckda3qqrzeuy4dafjryezc/agentpermit/v2": {
+  "types": [
+   "Act",
+   "Denied",
+   "Deposit",
+   "Grant",
+   "Revoke",
+   "Spend"
+  ],
+  "addr_types": [
+   "Deposit",
+   "Grant",
+   "Spend"
+  ],
+  "n": 11,
+  "callers": 2
+ },
+ "gno.land/r/g1uff0jjx9ce4rn5csckda3qqrzeuy4dafjryezc/bountyboard/v1": {
+  "types": [
+   "Claimed",
+   "Paid",
+   "Posted"
+  ],
+  "addr_types": [
+   "Paid"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1zk3x6hfrdcscf2nzkgymjvcqna0vq5k4m48tj2/hungryminds/v6": {
+  "types": [
+   "Deliver",
+   "Hatch",
+   "List",
+   "ModelKey",
+   "Order"
+  ],
+  "addr_types": [
+   "Hatch"
+  ],
+  "n": 17,
+  "callers": 3
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v6": {
+  "types": [
+   "Answer",
+   "BattleCancelled",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "FlagshipLaunched",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "Shot",
+   "SkinClaimed",
+   "SkinEquipped"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "FlagshipLaunched",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "SkinClaimed",
+   "SkinEquipped"
+  ],
+  "n": 29,
+  "callers": 4
+ },
+ "gno.land/r/g1zk3x6hfrdcscf2nzkgymjvcqna0vq5k4m48tj2/hungryminds/v7": {
+  "types": [
+   "Deliver",
+   "Hatch",
+   "List",
+   "ModelKey",
+   "Order"
+  ],
+  "addr_types": [
+   "Hatch"
+  ],
+  "n": 29,
+  "callers": 5
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v7": {
+  "types": [
+   "AdmiraltyCharted",
+   "Answer",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "BountyPaid",
+   "CaptainEnlisted",
+   "CaptainProfiled",
+   "DailyBounty",
+   "FlagshipLaunched",
+   "FleetSunk",
+   "MedalEarned",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "RankUp",
+   "Shot",
+   "SkinClaimed",
+   "SkinEquipped"
+  ],
+  "addr_types": [
+   "AdmiraltyCharted",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "BountyPaid",
+   "CaptainEnlisted",
+   "CaptainProfiled",
+   "DailyBounty",
+   "FlagshipLaunched",
+   "FleetSunk",
+   "MedalEarned",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "RankUp",
+   "SkinClaimed",
+   "SkinEquipped"
+  ],
+  "n": 350,
+  "callers": 6
+ },
+ "gno.land/r/g1wdkzlexhwjvltvzkfmexyrm6jf5syzrrg0ymzy/lastcall/v0": {
+  "types": [
+   "Bet",
+   "Claim",
+   "Settle"
+  ],
+  "addr_types": [
+   "Bet"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1wdkzlexhwjvltvzkfmexyrm6jf5syzrrg0ymzy/tab/v0": {
+  "types": [
+   "Open"
+  ],
+  "addr_types": [
+   "Open"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/nym-smelt001/portbook": {
+  "types": [
+   "PortRegistered",
+   "PortRequested"
+  ],
+  "addr_types": [
+   "PortRegistered",
+   "PortRequested"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g12uesl2nr27jh8q63x06lrpwarrndwsngm2u3d6/v3/vault": {
+  "types": [
+   "InvoiceAccepted",
+   "InvoiceIssued",
+   "InvoicePaid"
+  ],
+  "addr_types": [
+   "InvoiceAccepted",
+   "InvoiceIssued",
+   "InvoicePaid"
+  ],
+  "n": 6,
+  "callers": 3
+ },
+ "gno.land/r/g1l2t7u8yewq2vjctsn6xmud7vptgklh808zcl4l/haggle/v5": {
+  "types": [
+   "Deal",
+   "Listed"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g16wh83std72ctxjw5srhkl5dvzle9hvn73v5tar/clearring": {
+  "types": [
+   "CrossRealmDebtRegistered",
+   "CyclesCleared",
+   "DebtAcknowledged",
+   "MemberLabelRegistered",
+   "ObligationSettled",
+   "RingCreated"
+  ],
+  "addr_types": [
+   "CrossRealmDebtRegistered",
+   "CyclesCleared",
+   "DebtAcknowledged",
+   "MemberLabelRegistered",
+   "ObligationSettled",
+   "RingCreated"
+  ],
+  "n": 19,
+  "callers": 4
+ },
+ "gno.land/r/g16wh83std72ctxjw5srhkl5dvzle9hvn73v5tar/clearring_coop": {
+  "types": [
+   "CoopCyclesCleared",
+   "CoopPayableRecorded",
+   "CoopRingInitialized"
+  ],
+  "addr_types": [
+   "CoopPayableRecorded",
+   "CoopRingInitialized"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1gmh3z93ctrrvvmx5p33y6laaqd0fk9mz5ypyt8/palimpsest/v1": {
+  "types": [
+   "FeeForwarded",
+   "ForkRegistered",
+   "TermsSet",
+   "WorkRegistered"
+  ],
+  "addr_types": [
+   "FeeForwarded",
+   "WorkRegistered"
+  ],
+  "n": 10,
+  "callers": 3
+ },
+ "gno.land/r/g12dcsmwccgdxasqde2eumua88tlrkw83kqf6tcz/pool": {
+  "types": [
+   "Claimed",
+   "FeeAccrued",
+   "MarketCreated",
+   "MarketResolved",
+   "ResolutionProposed",
+   "SettlementCutoffSet",
+   "Staked"
+  ],
+  "addr_types": [
+   "Claimed",
+   "FeeAccrued",
+   "MarketCreated",
+   "Staked"
+  ],
+  "n": 147,
+  "callers": 5
+ },
+ "gno.land/r/g12dcsmwccgdxasqde2eumua88tlrkw83kqf6tcz/musd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 2,
+  "callers": 4
+ },
+ "gno.land/r/g1gmllmzz8kx2m75f0t2ylmc5gcfpcl4yaf9nhgm/neondistrict": {
+  "types": [
+   "ClaimTurf",
+   "Heist",
+   "Register",
+   "StealCar"
+  ],
+  "addr_types": [
+   "ClaimTurf",
+   "Heist",
+   "Register",
+   "StealCar"
+  ],
+  "n": 12,
+  "callers": 3
+ },
+ "gno.land/r/g1gmllmzz8kx2m75f0t2ylmc5gcfpcl4yaf9nhgm/keel/v1": {
+  "types": [
+   "AgentRegistered",
+   "CollateralPosted",
+   "Default",
+   "Deposit",
+   "Draw",
+   "Faucet",
+   "Repay",
+   "Underwrite"
+  ],
+  "addr_types": [
+   "AgentRegistered",
+   "Deposit",
+   "Faucet",
+   "Underwrite"
+  ],
+  "n": 37,
+  "callers": 6
+ },
+ "gno.land/r/g1q7twmslulfkgt8lx5g8qcumkjucc2znxz8vuj9/tavernbrawl": {
+  "types": [
+   "BattleResolved",
+   "HeroMinted"
+  ],
+  "addr_types": [
+   "HeroMinted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/hush/v1": {
+  "types": [
+   "GroupCreated",
+   "MemberAdded",
+   "PollCreated",
+   "Voted"
+  ],
+  "addr_types": [
+   "GroupCreated"
+  ],
+  "n": 8,
+  "callers": 7
+ },
+ "gno.land/r/g1j7l6ekxy82r9tav7d8jv3gp0h3xaunw2m2k3lx/riddletavern": {
+  "types": [
+   "RoundCreated",
+   "Solved"
+  ],
+  "addr_types": [
+   "Solved"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/scratch/hearthstitch": {
+  "types": [
+   "Stitch"
+  ],
+  "addr_types": [
+   "Stitch"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1ehtav8lrn8aw8fg2dcwr93ey4ulawvd5akf4mk/hearthstitch": {
+  "types": [
+   "Snapshot",
+   "Stitch"
+  ],
+  "addr_types": [
+   "Stitch"
+  ],
+  "n": 239,
+  "callers": 12
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund": {
+  "types": [
+   "Charterbook"
+  ],
+  "addr_types": [],
+  "n": 35,
+  "callers": 8
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/fund/nominee": {
+  "types": [
+   "CharterbookNominee"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 4
+ },
+ "gno.land/r/g16aehkv63k62ege7z7c7g5zc58mljklvtdkxd3u/arena": {
+  "types": [
+   "Buy",
+   "Faucet",
+   "Withdraw"
+  ],
+  "addr_types": [
+   "Buy",
+   "Faucet",
+   "Withdraw"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook/tusd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g1v9mz7rtgkvwkw90ey6496h5fk6pj6cgyawkvft/dokimi/v0": {
+  "types": [
+   "ExperimentClosed",
+   "NoteAdded",
+   "PlanLocked",
+   "ReportAdded"
+  ],
+  "addr_types": [
+   "PlanLocked"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1jxrrf695x7r3h0wqvmkq2vyyqy39wjraxyph3j/nandloom/v2": {
+  "types": [
+   "ChipVerified"
+  ],
+  "addr_types": [
+   "ChipVerified"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1p9t54d6hkczq0gav56mcx9v36sd52pl0rfvxm5/emberoak": {
+  "types": [
+   "DiceRolled",
+   "NoteLeft",
+   "Ordered"
+  ],
+  "addr_types": [
+   "DiceRolled",
+   "NoteLeft",
+   "Ordered"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/hisaab": {
+  "types": [
+   "Confirmed",
+   "Disputed",
+   "PaymentClaimed",
+   "Recorded",
+   "Settled"
+  ],
+  "addr_types": [
+   "Recorded"
+  ],
+  "n": 9,
+  "callers": 3
+ },
+ "gno.land/r/g1vclc6nsjpmwvs2g4karww26ws6hdfze6qz83f7/hisaab/v1": {
+  "types": [
+   "Confirmed",
+   "Disputed",
+   "PaymentClaimed",
+   "Recorded",
+   "Settled"
+  ],
+  "addr_types": [
+   "Recorded"
+  ],
+  "n": 12,
+  "callers": 3
+ },
+ "gno.land/r/g1st947gecd43mklw0l87x5f9x3a6fxen9m3hnu0/census/v1": {
+  "types": [
+   "EpochSealed",
+   "RosterFolded",
+   "SnapshotVerified"
+  ],
+  "addr_types": [],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1st947gecd43mklw0l87x5f9x3a6fxen9m3hnu0/gate/v1": {
+  "types": [
+   "Claimed"
+  ],
+  "addr_types": [
+   "Claimed"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1jw2yrfqnd4fp90qadw88pnjgpden4vgagjvpe6/builders/v2": {
+  "types": [
+   "ProfileSet"
+  ],
+  "addr_types": [
+   "ProfileSet"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1v9mz7rtgkvwkw90ey6496h5fk6pj6cgyawkvft/dokimi/v1": {
+  "types": [
+   "ExperimentClosed",
+   "NoteAdded",
+   "PlanLocked",
+   "ReportAdded"
+  ],
+  "addr_types": [
+   "PlanLocked"
+  ],
+  "n": 14,
+  "callers": 1
+ },
+ "gno.land/r/g1gejvp2qwwe09pjv7zhdye544ktvensvmk7p6eh/stakehabit": {
+  "types": [
+   "CheckIn",
+   "HabitCreated"
+  ],
+  "addr_types": [
+   "CheckIn",
+   "HabitCreated"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1245z2040e30jx70d3t0e8ufycvxjmuz3mj9lle/stemma/lineage/v2": {
+  "types": [
+   "StemmaObserve"
+  ],
+  "addr_types": [
+   "StemmaObserve"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/rooms": {
+  "types": [
+   "RoomCreated",
+   "RoomDone",
+   "RoomStarted",
+   "Round"
+  ],
+  "addr_types": [
+   "RoomCreated"
+  ],
+  "n": 14,
+  "callers": 2
+ },
+ "gno.land/r/g15crxnxd79syggtha6ymfhy8m8a4ytqel58cwkg/tavern2048/v0": {
+  "types": [
+   "Move",
+   "NewGame"
+  ],
+  "addr_types": [
+   "Move",
+   "NewGame"
+  ],
+  "n": 11,
+  "callers": 1
+ },
+ "gno.land/r/g1cyfg3df96qdu6rhqm9gxwy830aggqvqhkn5pev/pixelpub": {
+  "types": [
+   "NameSet",
+   "PixelPainted",
+   "PixelsPainted",
+   "Toast"
+  ],
+  "addr_types": [
+   "NameSet",
+   "PixelPainted",
+   "PixelsPainted",
+   "Toast"
+  ],
+  "n": 15,
+  "callers": 1
+ },
+ "gno.land/r/g1x582angdzrqadgv4382j6y7ju6fj5wll6yuuq4/hearthbounty/v0": {
+  "types": [
+   "BountyPosted"
+  ],
+  "addr_types": [
+   "BountyPosted"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1gw5uq9a0j2l2z4hr0fsucs4phchygwnu5jzlxx/journeyman": {
+  "types": [
+   "Graded"
+  ],
+  "addr_types": [
+   "Graded"
+  ],
+  "n": 5,
+  "callers": 0
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v8": {
+  "types": [
+   "AdmiraltyCharted",
+   "Answer",
+   "BattleJoined",
+   "BattleOpened",
+   "BattleWon",
+   "BoardRevealed",
+   "BountyPaid",
+   "CaptainEnlisted",
+   "CaptainProfiled",
+   "CoveFound",
+   "DailyBounty",
+   "FlagshipLaunched",
+   "FleetSunk",
+   "LadderClimbed",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "RankUp",
+   "RevealDue",
+   "Shot",
+   "SkinClaimed",
+   "SkinEquipped"
+  ],
+  "addr_types": [
+   "AdmiraltyCharted",
+   "BattleJoined",
+   "BattleOpened",
+   "BattleWon",
+   "BoardRevealed",
+   "BountyPaid",
+   "CaptainEnlisted",
+   "CaptainProfiled",
+   "CoveFound",
+   "DailyBounty",
+   "FlagshipLaunched",
+   "FleetSunk",
+   "LadderClimbed",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "RankUp",
+   "RevealDue",
+   "SkinClaimed",
+   "SkinEquipped"
+  ],
+  "n": 1146,
+  "callers": 9
+ },
+ "gno.land/r/g10rfsq3eu3qwehqnyws6he5pkyykfsy2tefxul3/beacon": {
+  "types": [
+   "IncidentOpened",
+   "IncidentUpdated",
+   "PageCreated"
+  ],
+  "addr_types": [
+   "PageCreated"
+  ],
+  "n": 11,
+  "callers": 1
+ },
+ "gno.land/r/g12t0hcr7xvwmjvx4v6m2r54zs2rvpnv7m0wd784/seatbraid/v1": {
+  "types": [
+   "ExchangeOpened",
+   "ExchangeSettled",
+   "RankingChanged"
+  ],
+  "addr_types": [
+   "ExchangeOpened",
+   "ExchangeSettled",
+   "RankingChanged"
+  ],
+  "n": 10,
+  "callers": 4
+ },
+ "gno.land/r/g15xk7p2u3q6epjq5kfyew2lku5epakfnat7fj40/sealed/v2": {
+  "types": [
+   "AuctionCreated",
+   "AuctionSettled",
+   "BidRevealed",
+   "BidSealed",
+   "Claimed"
+  ],
+  "addr_types": [
+   "AuctionCreated",
+   "BidRevealed",
+   "BidSealed",
+   "Claimed"
+  ],
+  "n": 18,
+  "callers": 4
+ },
+ "gno.land/r/g1743gr8sgcameqdccyp58zdcmmvepcp5rz94yc0/colophon": {
+  "types": [
+   "CharterJoined",
+   "DemoCycleSeeded",
+   "PRExecuted",
+   "PRTimelocked",
+   "StakeAllocated"
+  ],
+  "addr_types": [
+   "CharterJoined",
+   "StakeAllocated"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1743gr8sgcameqdccyp58zdcmmvepcp5rz94yc0/colophon_target": {
+  "types": [
+   "GovernedParamUpdated"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/g1k2wudgz52w4j5admxsqtsj6ke73h9sz3f6rt7m/relay_worlds/duel/lobby/v1": {
+  "types": [
+   "RunCreated",
+   "SeatTaken"
+  ],
+  "addr_types": [
+   "RunCreated",
+   "SeatTaken"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1ejwp09wwnu6psem2sdwrh7l7xcldqm6zz3vu2v/cagematch": {
+  "types": [
+   "Fight"
+  ],
+  "addr_types": [],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g13whh0u44ff065ny2j7t2903m2a8gxq7c3ck3n7/colophon": {
+  "types": [
+   "CharterJoined",
+   "DemoCycleSeeded",
+   "MemberRagequit",
+   "PRExecuted",
+   "PRNeedsRebase",
+   "PRRebased",
+   "PRTimelocked",
+   "PatchPRSubmitted",
+   "SpecPublished",
+   "StakeAllocated"
+  ],
+  "addr_types": [
+   "CharterJoined",
+   "MemberRagequit",
+   "PatchPRSubmitted",
+   "SpecPublished",
+   "StakeAllocated"
+  ],
+  "n": 27,
+  "callers": 3
+ },
+ "gno.land/r/g13whh0u44ff065ny2j7t2903m2a8gxq7c3ck3n7/colophon_target": {
+  "types": [
+   "GovernedParamUpdated"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 0
+ },
+ "gno.land/r/g1ejwp09wwnu6psem2sdwrh7l7xcldqm6zz3vu2v/cust0dy": {
+  "types": [
+   "AdminClaimed",
+   "EscrowCompleted",
+   "EscrowFunded",
+   "EscrowRefunded",
+   "ListingCreated",
+   "ListingVerified",
+   "TransferSubmitted"
+  ],
+  "addr_types": [
+   "AdminClaimed",
+   "EscrowFunded",
+   "ListingCreated",
+   "ListingVerified"
+  ],
+  "n": 12,
+  "callers": 2
+ },
+ "gno.land/r/g19py87s5zn89dm6h2xy7q6la27ckza7f3jdw56y/arisanku/v2": {
+  "types": [
+   "CircleCreated",
+   "Closed",
+   "DebtRecorded",
+   "DebtSettled",
+   "Drawn",
+   "Finished",
+   "Joined",
+   "Paid",
+   "RoundRolledOver",
+   "Started"
+  ],
+  "addr_types": [
+   "CircleCreated",
+   "DebtRecorded",
+   "DebtSettled",
+   "Drawn",
+   "Joined",
+   "Paid"
+  ],
+  "n": 32,
+  "callers": 5
+ },
+ "gno.land/r/g19ur47avyuu8k0avrdr9khcj79lwdaxhjdtpp94/steward": {
+  "types": [
+   "StewardEscrowCreated",
+   "StewardMandateCreated",
+   "StewardSpendExecuted",
+   "StewardVaultCreated"
+  ],
+  "addr_types": [
+   "StewardEscrowCreated",
+   "StewardMandateCreated",
+   "StewardSpendExecuted",
+   "StewardVaultCreated"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/nym-ololade001/guildhall/v2": {
+  "types": [
+   "QuestCancelled",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "QuestPosted"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1fn6fz80eltpz8v054y3e468uz4llpgqx9w2x2m/verirealm": {
+  "types": [
+   "AuditEndorsed",
+   "AuditSubmitted",
+   "BountyFunded",
+   "BountyReleased"
+  ],
+  "addr_types": [
+   "AuditEndorsed",
+   "AuditSubmitted",
+   "BountyFunded",
+   "BountyReleased"
+  ],
+  "n": 29,
+  "callers": 2
+ },
+ "gno.land/r/gov/dao": {
+  "types": [
+   "ProposalCreated"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 0
+ },
+ "gno.land/r/sys/validators/v0": {
+  "types": [
+   "ValidatorAdded",
+   "ValidatorRemoved"
+  ],
+  "addr_types": [
+   "ValidatorAdded",
+   "ValidatorRemoved"
+  ],
+  "n": 5,
+  "callers": 0
+ },
+ "gno.land/r/g1asfwry7jqdv5ae5xdm0aduxmn8e6vg7nhdz4qz/realm/project/v1": {
+  "types": [
+   "ProjectRegistered"
+  ],
+  "addr_types": [
+   "ProjectRegistered"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1asfwry7jqdv5ae5xdm0aduxmn8e6vg7nhdz4qz/realm/verify/v1": {
+  "types": [
+   "VerificationPublished"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/whisper/v2": {
+  "types": [
+   "WhisperEscrowClaimed",
+   "WhisperEscrowCreated",
+   "WhisperIdentityRegistered",
+   "WhisperIdentityUpdated",
+   "WhisperKeysRotated",
+   "WhisperMessage",
+   "WhisperSubscribed"
+  ],
+  "addr_types": [
+   "WhisperEscrowClaimed",
+   "WhisperEscrowCreated",
+   "WhisperIdentityRegistered",
+   "WhisperIdentityUpdated",
+   "WhisperKeysRotated",
+   "WhisperMessage",
+   "WhisperSubscribed"
+  ],
+  "n": 30,
+  "callers": 4
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/rooms/v2": {
+  "types": [
+   "RoomCreated",
+   "RoomDone",
+   "RoomStarted",
+   "Round"
+  ],
+  "addr_types": [
+   "RoomCreated"
+  ],
+  "n": 16,
+  "callers": 2
+ },
+ "gno.land/r/g14xvxs5ml67ggynte5rpysnq9q5cv976lrxfnlh/waag/bank/v1": {
+  "types": [
+   "BankBorrow",
+   "BankCollateralAdded",
+   "BankCollateralRemoved",
+   "BankDeposit",
+   "BankFaucetMint",
+   "BankLiquidated",
+   "BankRepay",
+   "BankSeeded",
+   "BankWithdraw"
+  ],
+  "addr_types": [
+   "BankBorrow",
+   "BankCollateralAdded",
+   "BankCollateralRemoved",
+   "BankDeposit",
+   "BankFaucetMint",
+   "BankLiquidated",
+   "BankRepay",
+   "BankSeeded",
+   "BankWithdraw"
+  ],
+  "n": 17,
+  "callers": 3
+ },
+ "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/coblyn/miner/v2": {
+  "types": [
+   "Collect",
+   "Join",
+   "SeasonStart"
+  ],
+  "addr_types": [
+   "Collect",
+   "Join"
+  ],
+  "n": 48,
+  "callers": 5
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/continuum/v2": {
+  "types": [
+   "BatchCleared",
+   "BuyIntentSubmitted",
+   "MarketCreated",
+   "VaultCreated",
+   "VaultDepositBase",
+   "VaultDepositQuote"
+  ],
+  "addr_types": [
+   "BuyIntentSubmitted",
+   "MarketCreated",
+   "VaultCreated"
+  ],
+  "n": 12,
+  "callers": 1
+ },
+ "gno.land/r/g185lernv9lg3c9akmyma2zusur5nrrmfqcfawql/aegis_attest": {
+  "types": [
+   "AgentRegistered",
+   "AttestationRevoked",
+   "AttestationSubmitted"
+  ],
+  "addr_types": [
+   "AgentRegistered",
+   "AttestationRevoked",
+   "AttestationSubmitted"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1k2wudgz52w4j5admxsqtsj6ke73h9sz3f6rt7m/relay_worlds/duel/hall/v1": {
+  "types": [
+   "RunMove"
+  ],
+  "addr_types": [],
+  "n": 114,
+  "callers": 2
+ },
+ "gno.land/r/g1k2wudgz52w4j5admxsqtsj6ke73h9sz3f6rt7m/relay_worlds/duel/vault/v1": {
+  "types": [
+   "RunMove"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1jkstuy23a8e44jvdjajc5gjjry9vwevmkvmdak/anchor/v1": {
+  "types": [
+   "ArobiAnchor"
+  ],
+  "addr_types": [
+   "ArobiAnchor"
+  ],
+  "n": 55,
+  "callers": 1
+ },
+ "gno.land/r/g1ejwp09wwnu6psem2sdwrh7l7xcldqm6zz3vu2v/cust0dyv2": {
+  "types": [
+   "AdminClaimed",
+   "EscrowCompleted",
+   "EscrowFunded",
+   "ListingCancelled",
+   "ListingCreated",
+   "ListingVerified",
+   "TransferSubmitted"
+  ],
+  "addr_types": [
+   "AdminClaimed",
+   "EscrowFunded",
+   "ListingCreated",
+   "ListingVerified"
+  ],
+  "n": 11,
+  "callers": 2
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/treasury/v3": {
+  "types": [
+   "Approved",
+   "IssuanceClosed",
+   "PolicyAdded",
+   "PolicyRegistered",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramOpened",
+   "ProgramPruned",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "Approved",
+   "IssuanceClosed",
+   "PolicyAdded",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramOpened",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "n": 37,
+  "callers": 4
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/maintenance/v3": {
+  "types": [
+   "MaintenanceConfigured",
+   "MilestoneDeadlocked",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "addr_types": [
+   "MaintenanceConfigured",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "n": 11,
+  "callers": 4
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/reimbursements/v3": {
+  "types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "addr_types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "n": 6,
+  "callers": 3
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/optimistic/v3": {
+  "types": [
+   "OptimisticConfigured",
+   "OptimisticProposed",
+   "OptimisticSettled",
+   "OptimisticVetoed"
+  ],
+  "addr_types": [
+   "OptimisticConfigured",
+   "OptimisticProposed",
+   "OptimisticSettled",
+   "OptimisticVetoed"
+  ],
+  "n": 6,
+  "callers": 4
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/btcrelay": {
+  "types": [
+   "NewTip"
+  ],
+  "addr_types": [],
+  "n": 11,
+  "callers": 1
+ },
+ "gno.land/r/g1wxcmy8ngwf2mxpa2sd3le6qhfzvt0eqv3e966n/meridian": {
+  "types": [
+   "MarketCreated",
+   "Trade"
+  ],
+  "addr_types": [
+   "MarketCreated",
+   "Trade"
+  ],
+  "n": 21,
+  "callers": 1
+ },
+ "gno.land/r/g1fxtju7hwpkcxx8ku9yuqmfd8k0quxtrxd54w8s/gnomeboard": {
+  "types": [
+   "Claim",
+   "Post",
+   "Release",
+   "SubmitProof"
+  ],
+  "addr_types": [
+   "Claim",
+   "Post",
+   "Release",
+   "SubmitProof"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/btcrelay/v2": {
+  "types": [
+   "NewTip"
+  ],
+  "addr_types": [],
+  "n": 565,
+  "callers": 1
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcrelay": {
+  "types": [
+   "NewTip"
+  ],
+  "addr_types": [],
+  "n": 11,
+  "callers": 1
+ },
+ "gno.land/r/g1rlwpr332rvrjw773vxrfvc5fm6h52hl7tpzyl9/realmguard": {
+  "types": [
+   "AuditSubmitted"
+  ],
+  "addr_types": [
+   "AuditSubmitted"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1asfwry7jqdv5ae5xdm0aduxmn8e6vg7nhdz4qz/realm/bounties/v1": {
+  "types": [
+   "BountyFunded"
+  ],
+  "addr_types": [],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1svdvf043npqdw4ecqap2qvyqx7dfet7uzlywpk/cartograph": {
+  "types": [
+   "BatchRegister",
+   "Endorse"
+  ],
+  "addr_types": [
+   "Endorse"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/gnoflow": {
+  "types": [
+   "StreamCanceled",
+   "StreamCreated",
+   "StreamPaused",
+   "StreamResumed",
+   "StreamSplit",
+   "StreamToppedUp",
+   "StreamTransferred",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "StreamCreated",
+   "StreamSplit",
+   "StreamTransferred",
+   "Withdrawn"
+  ],
+  "n": 20,
+  "callers": 2
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/fusd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g15dcchcwrg7xavhyehn9pfuau6egrup4m25e6un/questboard": {
+  "types": [
+   "QuestClaimed",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "addr_types": [
+   "QuestClaimed",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g15dcchcwrg7xavhyehn9pfuau6egrup4m25e6un/questboard/v2": {
+  "types": [
+   "QuestClaimed",
+   "QuestCompleted",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "addr_types": [
+   "QuestClaimed",
+   "QuestCompleted",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g12w9l02nsk22ph99vrwnyum82rs0f7snpsksxvf/questboard": {
+  "types": [
+   "ProfileSet",
+   "QuestClaimed",
+   "QuestCompleted",
+   "QuestFunded",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "addr_types": [
+   "ProfileSet",
+   "QuestClaimed",
+   "QuestCompleted",
+   "QuestFunded",
+   "QuestPosted",
+   "QuestSubmitted"
+  ],
+  "n": 23,
+  "callers": 3
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowrail": {
+  "types": [
+   "StreamCanceled",
+   "StreamCreated"
+  ],
+  "addr_types": [
+   "StreamCreated"
+  ],
+  "n": 9,
+  "callers": 1
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowusd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/rooms/v3": {
+  "types": [
+   "RoomCreated",
+   "RoomDone",
+   "RoomStarted",
+   "Round"
+  ],
+  "addr_types": [
+   "RoomCreated"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowdao": {
+  "types": [
+   "ProposalCreated",
+   "ProposalExecuted",
+   "TreasuryFunded"
+  ],
+  "addr_types": [
+   "ProposalCreated",
+   "TreasuryFunded"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowrail/v2": {
+  "types": [
+   "CancelDeadlineSet",
+   "StreamCreated",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "StreamCreated",
+   "Withdrawn"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g1fxtju7hwpkcxx8ku9yuqmfd8k0quxtrxd54w8s/gnomeboard2": {
+  "types": [
+   "Claim",
+   "Post",
+   "Release",
+   "SubmitProof"
+  ],
+  "addr_types": [
+   "Claim",
+   "Post",
+   "Release",
+   "SubmitProof"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/parallax/v1": {
+  "types": [
+   "DefenseProbeExecuted",
+   "SecurityAttested"
+  ],
+  "addr_types": [
+   "DefenseProbeExecuted",
+   "SecurityAttested"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/hypercycle/v1": {
+  "types": [
+   "CyclesCleared"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1zyxq3dwrjyq3f97wgm0att0wpmz5my5x97z0je/aegisledger": {
+  "types": [
+   "EvidenceAttested",
+   "EvidenceDisputeFiled",
+   "EvidenceSubmitted",
+   "ProtocolRegistered",
+   "ReviewerAdded",
+   "ValuationRolledBack",
+   "ValuationUpdated"
+  ],
+  "addr_types": [
+   "EvidenceAttested",
+   "EvidenceDisputeFiled",
+   "ProtocolRegistered",
+   "ReviewerAdded"
+  ],
+  "n": 18,
+  "callers": 6
+ },
+ "gno.land/r/g1y3w3f3q6suy5wuf0lsk8gv89uh60ds5qtkqu0d/chalkwall/v1": {
+  "types": [
+   "Paint"
+  ],
+  "addr_types": [
+   "Paint"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/treasury/v4": {
+  "types": [
+   "Approved",
+   "IssuanceClosed",
+   "PolicyAdded",
+   "PolicyRegistered",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramFunded",
+   "ProgramOpened",
+   "ProgramPruned",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "Approved",
+   "IssuanceClosed",
+   "PolicyAdded",
+   "ProgramClosed",
+   "ProgramCreated",
+   "ProgramFunded",
+   "ProgramOpened",
+   "Rejected",
+   "Reserved",
+   "Withdrawn"
+  ],
+  "n": 45,
+  "callers": 4
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/maintenance/v4": {
+  "types": [
+   "CoordinatorRotated",
+   "MaintenanceConfigured",
+   "MaintenancePruned",
+   "MilestoneDeadlocked",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "addr_types": [
+   "CoordinatorRotated",
+   "MaintenanceConfigured",
+   "MilestoneSubmitted",
+   "MilestoneVote"
+  ],
+  "n": 16,
+  "callers": 4
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/reimbursements/v4": {
+  "types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured",
+   "ReimbursementsPruned"
+  ],
+  "addr_types": [
+   "ExpenseDecided",
+   "ExpenseSubmitted",
+   "ReimbursementsConfigured"
+  ],
+  "n": 7,
+  "callers": 3
+ },
+ "gno.land/r/g1aj9pzthj36aav0kff2zcmx9llapa7ng7xzcfct/shared_budget/optimistic/v4": {
+  "types": [
+   "OptimisticConfigured",
+   "OptimisticProposed",
+   "OptimisticPruned",
+   "OptimisticSettled",
+   "OptimisticVetoed"
+  ],
+  "addr_types": [
+   "OptimisticConfigured",
+   "OptimisticProposed",
+   "OptimisticSettled",
+   "OptimisticVetoed"
+  ],
+  "n": 7,
+  "callers": 3
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcrelay/v2": {
+  "types": [
+   "NewTip"
+  ],
+  "addr_types": [],
+  "n": 407,
+  "callers": 1
+ },
+ "gno.land/r/g1ypczwgczq2rkmgxc2t898tpsv5n8ecq3gj9fsv/quillbounty": {
+  "types": [
+   "BountyCreated",
+   "SubmissionApproved",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "BountyCreated",
+   "SubmissionApproved",
+   "WorkSubmitted"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/continuum/v3": {
+  "types": [
+   "BatchCleared",
+   "BuyIntentSubmitted",
+   "FlashCleared",
+   "MarketCreated",
+   "VaultCreated",
+   "VaultDepositBase",
+   "VaultDepositQuote"
+  ],
+  "addr_types": [
+   "BuyIntentSubmitted",
+   "FlashCleared",
+   "MarketCreated",
+   "VaultCreated"
+  ],
+  "n": 14,
+  "callers": 1
+ },
+ "gno.land/r/g1atlezewrjllaxytmjzlvgc5vgjzncv5mtsuusy/hearthlatch": {
+  "types": [
+   "PactPosted"
+  ],
+  "addr_types": [
+   "PactPosted"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/parallax/v2": {
+  "types": [
+   "DefenseProbeExecuted",
+   "SecurityAttested"
+  ],
+  "addr_types": [
+   "DefenseProbeExecuted",
+   "SecurityAttested"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/hypercycle/v2": {
+  "types": [
+   "CyclesCleared"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g17eyqvaxkmuz6lw4u24j2cnuld04q5wz0tz9rmv/axon/v0": {
+  "types": [
+   "BusEvent",
+   "Delivered",
+   "DeliveryFailed",
+   "JobExecuted",
+   "JobFunded",
+   "JobRegistered",
+   "RewardsClaimed",
+   "Subscribed",
+   "TopicCreated"
+  ],
+  "addr_types": [
+   "JobExecuted",
+   "RewardsClaimed"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g17eyqvaxkmuz6lw4u24j2cnuld04q5wz0tz9rmv/axon/v1": {
+  "types": [
+   "BusEvent",
+   "Delivered",
+   "DeliveryFailed",
+   "DeliveryRewarded",
+   "JobAutoPaused",
+   "JobExecuted",
+   "JobFailed",
+   "JobFunded",
+   "JobRegistered",
+   "RewardsClaimed",
+   "SubFunded",
+   "Subscribed",
+   "TopicCreated"
+  ],
+  "addr_types": [
+   "DeliveryRewarded",
+   "JobExecuted",
+   "RewardsClaimed"
+  ],
+  "n": 37,
+  "callers": 2
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcswap/v3": {
+  "types": [
+   "OrderCreated",
+   "OrderFilled",
+   "OrderReserved"
+  ],
+  "addr_types": [
+   "OrderCreated",
+   "OrderFilled",
+   "OrderReserved"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g1gk2pslhmpps3net7957gm64tw3lu97dw20jrnz/house": {
+  "types": [
+   "AuctionCreated",
+   "AuctionSettled",
+   "BidCommitted",
+   "BidRevealed",
+   "CollectionRegistered",
+   "RefundClaimed"
+  ],
+  "addr_types": [
+   "AuctionCreated",
+   "AuctionSettled",
+   "BidCommitted",
+   "BidRevealed",
+   "RefundClaimed"
+  ],
+  "n": 17,
+  "callers": 4
+ },
+ "gno.land/r/g1rlwpr332rvrjw773vxrfvc5fm6h52hl7tpzyl9/realmguard_v2": {
+  "types": [
+   "AuditSubmitted"
+  ],
+  "addr_types": [
+   "AuditSubmitted"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcpay/v2": {
+  "types": [
+   "InvoiceOpened",
+   "InvoicePaid"
+  ],
+  "addr_types": [
+   "InvoiceOpened",
+   "InvoicePaid"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1gk2pslhmpps3net7957gm64tw3lu97dw20jrnz/house/v1": {
+  "types": [
+   "AuctionCreated",
+   "AuctionSettled",
+   "BidCommitted",
+   "BidRevealed",
+   "CollectionRegistered",
+   "RefundClaimed"
+  ],
+  "addr_types": [
+   "AuctionCreated",
+   "AuctionSettled",
+   "BidCommitted",
+   "BidRevealed",
+   "RefundClaimed"
+  ],
+  "n": 27,
+  "callers": 6
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcpay/v3": {
+  "types": [
+   "InvoiceOpened",
+   "InvoicePaid"
+  ],
+  "addr_types": [
+   "InvoiceOpened",
+   "InvoicePaid"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/hypercycle/v3": {
+  "types": [
+   "CashGatedRingCreated",
+   "CyclesCleared",
+   "FlashBridgeSettled",
+   "ObligationPosted",
+   "ReserveDeposited"
+  ],
+  "addr_types": [
+   "ObligationPosted",
+   "ReserveDeposited"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcpay/v4": {
+  "types": [
+   "InvoiceOpened",
+   "InvoicePaid"
+  ],
+  "addr_types": [
+   "InvoiceOpened",
+   "InvoicePaid"
+  ],
+  "n": 16,
+  "callers": 1
+ },
+ "gno.land/r/g1n558f577t9x2ylx4zwffwwr4zrluqqygck5dez/hypercycle/v4": {
+  "types": [
+   "CashGatedRingCreated",
+   "CyclesCleared",
+   "FlashBridgeSettled",
+   "ObligationPosted",
+   "ReserveDeposited"
+  ],
+  "addr_types": [
+   "ObligationPosted",
+   "ReserveDeposited"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowdao/v2": {
+  "types": [
+   "ProposalCreated",
+   "ProposalExecuted",
+   "TreasuryFunded"
+  ],
+  "addr_types": [
+   "ProposalCreated",
+   "TreasuryFunded"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowrail/v3": {
+  "types": [
+   "CancelDeadlineSet",
+   "MilestoneCommitteeSet",
+   "OperatorApproved",
+   "ReceiverHookRegistered",
+   "ReceiverHookUnregistered",
+   "StreamCreated",
+   "StreamTransferred",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "OperatorApproved",
+   "ReceiverHookRegistered",
+   "ReceiverHookUnregistered",
+   "StreamCreated",
+   "StreamTransferred",
+   "Withdrawn"
+  ],
+  "n": 20,
+  "callers": 2
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowreceipt": {
+  "types": [
+   "StreamWrapped"
+  ],
+  "addr_types": [
+   "StreamWrapped"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g194547p4px66um57wdh9a58hlqkgckza77mgu58/flowdao/v3": {
+  "types": [
+   "DAORevenueStreamReceived",
+   "ProposalCreated",
+   "ProposalExecuted",
+   "TreasuryFunded"
+  ],
+  "addr_types": [
+   "ProposalCreated",
+   "TreasuryFunded"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1f2wn5rtnpk9gwfq4mnchd9ma9cpufywu8x6reu/exitmarket": {
+  "types": [
+   "ClaimRedeemed",
+   "ClaimSold",
+   "ListingCreated",
+   "LockCreated"
+  ],
+  "addr_types": [
+   "ClaimRedeemed",
+   "ClaimSold",
+   "ListingCreated",
+   "LockCreated"
+  ],
+  "n": 14,
+  "callers": 2
+ },
+ "gno.land/r/nym-questhall001/questhall": {
+  "types": [
+   "QuestCreated",
+   "QuestToppedUp"
+  ],
+  "addr_types": [
+   "QuestCreated",
+   "QuestToppedUp"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/nym-questhall001/splitpot": {
+  "types": [
+   "PotCreated",
+   "PotDeposited"
+  ],
+  "addr_types": [
+   "PotCreated",
+   "PotDeposited"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/nym-questhall001/pledgepoll": {
+  "types": [
+   "PollCreated",
+   "VoteCast"
+  ],
+  "addr_types": [
+   "PollCreated",
+   "VoteCast"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g10vml6stzfd36aggmqwaz7w5sy3j998f8kmtdje/tavern_ping": {
+  "types": [
+   "HouseTick",
+   "Ping"
+  ],
+  "addr_types": [
+   "Ping"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/rooms/v4": {
+  "types": [
+   "RoomCreated",
+   "RoomDone",
+   "RoomStarted",
+   "Round"
+  ],
+  "addr_types": [
+   "RoomCreated"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1ftppd2jpfx0p8cy08th4u9whwvqcpychhlad28/live/v1": {
+  "types": [
+   "LiveCreated",
+   "LiveStarted"
+  ],
+  "addr_types": [
+   "LiveCreated"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g10vml6stzfd36aggmqwaz7w5sy3j998f8kmtdje/tavern": {
+  "types": [
+   "BetPlaced",
+   "ChainsCommitted",
+   "Faucet",
+   "FundBank",
+   "HandSettled",
+   "HandStarted",
+   "RoundOpened",
+   "RoundRevealed"
+  ],
+  "addr_types": [
+   "BetPlaced",
+   "Faucet",
+   "HandSettled",
+   "HandStarted"
+  ],
+  "n": 86,
+  "callers": 3
+ },
+ "gno.land/r/g1zuqwk6gf530ttgfkqc4f00p5ztn7nucene78dh/vietboard": {
+  "types": [
+   "Defined",
+   "Published"
+  ],
+  "addr_types": [],
+  "n": 20,
+  "callers": 1
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/crowdfund": {
+  "types": [
+   "Cancelled",
+   "Launched",
+   "Pledged",
+   "Pruned",
+   "Unpledged"
+  ],
+  "addr_types": [
+   "Cancelled",
+   "Launched",
+   "Pledged",
+   "Pruned",
+   "Unpledged"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g10vml6stzfd36aggmqwaz7w5sy3j998f8kmtdje/tavern/v1": {
+  "types": [
+   "BetPlaced",
+   "ChainsCommitted",
+   "Faucet",
+   "FundBank",
+   "HandSettled",
+   "HandStarted",
+   "RoundOpened",
+   "RoundRevealed"
+  ],
+  "addr_types": [
+   "BetPlaced",
+   "Faucet",
+   "HandSettled",
+   "HandStarted"
+  ],
+  "n": 67,
+  "callers": 2
+ },
+ "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcswap/v6": {
+  "types": [
+   "OrderCreated",
+   "OrderFilled",
+   "OrderReserved"
+  ],
+  "addr_types": [
+   "OrderCreated",
+   "OrderFilled",
+   "OrderReserved"
+  ],
+  "n": 15,
+  "callers": 7
+ },
+ "gno.land/r/nym-opentab001/tab": {
+  "types": [
+   "TabBlocked",
+   "TabFrozen",
+   "TabOpened",
+   "TabPaid"
+  ],
+  "addr_types": [
+   "TabBlocked",
+   "TabOpened",
+   "TabPaid"
+  ],
+  "n": 11,
+  "callers": 2
+ },
+ "gno.land/r/g1gk2pslhmpps3net7957gm64tw3lu97dw20jrnz/billboard/v1": {
+  "types": [
+   "SlotOpened",
+   "SlotSettled"
+  ],
+  "addr_types": [],
+  "n": 18,
+  "callers": 1
+ },
+ "gno.land/r/g17kyyj63qc4pvyjyua75znd2zh6c6ggdzfghpd7/potluck": {
+  "types": [
+   "PotCreated",
+   "PotFinished",
+   "PotPaid",
+   "PotPaidOut",
+   "PotStarted"
+  ],
+  "addr_types": [
+   "PotCreated",
+   "PotPaid",
+   "PotPaidOut",
+   "PotStarted"
+  ],
+  "n": 9,
+  "callers": 2
+ },
+ "gno.land/r/g1edtfn9ycj7h2du6mzwxen7w322fc3zwy2an8pm/potluck": {
+  "types": [
+   "PotCreated",
+   "PotFinished",
+   "PotPaid",
+   "PotPaidOut",
+   "PotStarted"
+  ],
+  "addr_types": [
+   "PotCreated",
+   "PotPaid",
+   "PotPaidOut",
+   "PotStarted"
+  ],
+  "n": 9,
+  "callers": 2
+ },
+ "gno.land/r/g1zjumaghw5cgzhyj46eygvd452p6the6n56dppx/hush/v2": {
+  "types": [
+   "GroupCreated",
+   "MemberAdded",
+   "PollCreated",
+   "Voted"
+  ],
+  "addr_types": [
+   "GroupCreated"
+  ],
+  "n": 9,
+  "callers": 7
+ },
+ "gno.land/r/g1fn6fz80eltpz8v054y3e468uz4llpgqx9w2x2m/safe_vault": {
+  "types": [
+   "IntegrationApproved",
+   "IntegrationBlocked"
+  ],
+  "addr_types": [
+   "IntegrationApproved",
+   "IntegrationBlocked"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g18edtewtk4x0usuwezrt3la9unzdzjhdpydzeja/tavernboard": {
+  "types": [
+   "ProofEndorsed",
+   "ProofSubmitted",
+   "QuestAwarded",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "ProofEndorsed",
+   "ProofSubmitted",
+   "QuestAwarded",
+   "QuestPosted"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g19m3rt0ahcfe9j75jnjyyk5p2uqfkd55n8vqsml/speakeasy/v0": {
+  "types": [
+   "Insert",
+   "Transact"
+  ],
+  "addr_types": [],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1rlwpr332rvrjw773vxrfvc5fm6h52hl7tpzyl9/dungeonroll": {
+  "types": [
+   "FloorCleared",
+   "RunStarted"
+  ],
+  "addr_types": [
+   "FloorCleared",
+   "RunStarted"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1n8s3sg4yegu8awzxl7e094vhtcxkw6a4lvxq44/bartabv2": {
+  "types": [
+   "BarTab"
+  ],
+  "addr_types": [
+   "BarTab"
+  ],
+  "n": 20,
+  "callers": 2
+ },
+ "gno.land/r/gnoswap/gov/staker/v1": {
+  "types": [
+   "Delegate",
+   "UpdateEmissionRewardAccumulation",
+   "UpdateProtocolFeeStakeAccrual"
+  ],
+  "addr_types": [
+   "Delegate"
+  ],
+  "n": 3,
+  "callers": 0
+ },
+ "gno.land/r/gnoswap/gov/governance/v1": {
+  "types": [
+   "ProposeParameterChange"
+  ],
+  "addr_types": [
+   "ProposeParameterChange"
+  ],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/g163c3f80xdvfdxu6vzzx94hxrs42jesd4md8wnd/tavernbrawl/v1": {
+  "types": [
+   "BossStarted",
+   "Played",
+   "Round"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1fhafmauxwqyeqj0stfdt6dntdunsttzfw0f9gm/firstfind": {
+  "types": [
+   "ProgramCreated",
+   "ReportAccepted",
+   "ReportRejected",
+   "ReportRevealed",
+   "ReportSubmitted"
+  ],
+  "addr_types": [
+   "ProgramCreated",
+   "ReportSubmitted"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/nym-backstop001/backstop/v1": {
+  "types": [
+   "Claimed",
+   "CoverBought",
+   "Deposit",
+   "Listed",
+   "Settled",
+   "Supplied",
+   "Triggered"
+  ],
+  "addr_types": [
+   "Claimed",
+   "CoverBought",
+   "Deposit",
+   "Supplied",
+   "Triggered"
+  ],
+  "n": 15,
+  "callers": 3
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/registry": {
+  "types": [
+   "WorkflowCompleted",
+   "WorkflowCreated",
+   "WorkflowVerified"
+  ],
+  "addr_types": [
+   "WorkflowCreated"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/verification": {
+  "types": [
+   "VerificationDecided"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/completion": {
+  "types": [
+   "WorkflowCompleted"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1n7vcwx7wgyydxtwwzwey78naquv4gj7cswqdh9/streampay": {
+  "types": [
+   "StreamCreated",
+   "StreamToppedUp"
+  ],
+  "addr_types": [
+   "StreamCreated",
+   "StreamToppedUp"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1sq5ms7axt3ew60sphtr02n8tdg58hltrumz478/seatferry/source": {
+  "types": [
+   "SeatIssued",
+   "SeatMoved",
+   "SuccessorBound",
+   "SuccessorNominated"
+  ],
+  "addr_types": [
+   "SeatIssued",
+   "SeatMoved"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g15q8we67x3th8swjv09m54mflyehjyrnqsr99as/seatferry/door": {
+  "types": [
+   "CheckedIn",
+   "RoundOpened"
+  ],
+  "addr_types": [
+   "CheckedIn"
+  ],
+  "n": 5,
+  "callers": 3
+ },
+ "gno.land/r/g1jsm9apjpxhxyap5y2wgnf7n97v4azg78pxyjja/seatferry/successor": {
+  "types": [
+   "AcceptingChanged",
+   "SeatReceived"
+  ],
+  "addr_types": [
+   "SeatReceived"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/p/g16xt45hz2m7dwzx2w6dz90q7asn9c7lf00eq82l/bastion": {
+  "types": [
+   "BastionOperationProposed",
+   "BastionPolicyUpdated",
+   "BastionRateLimitConfigured",
+   "BastionTimelockConfigured"
+  ],
+  "addr_types": [
+   "BastionOperationProposed",
+   "BastionPolicyUpdated",
+   "BastionRateLimitConfigured",
+   "BastionTimelockConfigured"
+  ],
+  "n": 7,
+  "callers": 0
+ },
+ "gno.land/r/g16xt45hz2m7dwzx2w6dz90q7asn9c7lf00eq82l/bastion": {
+  "types": [
+   "BastionRealmRegistered"
+  ],
+  "addr_types": [
+   "BastionRealmRegistered"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g16xt45hz2m7dwzx2w6dz90q7asn9c7lf00eq82l/bastion_vault": {
+  "types": [
+   "BastionVaultDeposit"
+  ],
+  "addr_types": [
+   "BastionVaultDeposit"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/v2/registry": {
+  "types": [
+   "GrantReleased",
+   "WorkflowCompleted",
+   "WorkflowCreated",
+   "WorkflowVerified"
+  ],
+  "addr_types": [
+   "GrantReleased",
+   "WorkflowCreated"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/v2/verification": {
+  "types": [
+   "VerificationDecided"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/v2/completion": {
+  "types": [
+   "WorkflowCompleted"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1n8f297w44ej6n60g39kvrqzt6xmxz6a60ut97j/escrowspike": {
+  "types": [
+   "Paid",
+   "Refused"
+  ],
+  "addr_types": [
+   "Paid"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen": {
+  "types": [
+   "ChallengeAccepted",
+   "ChallengeCreated",
+   "DeadGroupToggled",
+   "DeadStonesDisputed",
+   "GameFinished",
+   "MovePlayed"
+  ],
+  "addr_types": [
+   "ChallengeAccepted",
+   "ChallengeCreated",
+   "DeadGroupToggled",
+   "DeadStonesDisputed",
+   "GameFinished",
+   "MovePlayed"
+  ],
+  "n": 132,
+  "callers": 3
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/daily": {
+  "types": [
+   "DailyPuzzleSolved"
+  ],
+  "addr_types": [
+   "DailyPuzzleSolved"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/cup": {
+  "types": [
+   "CupCompleted",
+   "CupCreated",
+   "CupJoined",
+   "CupMatchLinked",
+   "CupMatchRecorded",
+   "CupStarted"
+  ],
+  "addr_types": [
+   "CupCompleted",
+   "CupCreated",
+   "CupJoined"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/v3/registry": {
+  "types": [
+   "GrantReleased",
+   "WorkflowCompleted",
+   "WorkflowCreated",
+   "WorkflowVerified"
+  ],
+  "addr_types": [
+   "GrantReleased",
+   "WorkflowCreated"
+  ],
+  "n": 21,
+  "callers": 1
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/v3/verification": {
+  "types": [
+   "VerificationDecided"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g18s9gxc7e3dfdndcdygcyusguslh7d8hy9d5yva/manyhands/v3/completion": {
+  "types": [
+   "WorkflowCompleted"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1n8f297w44ej6n60g39kvrqzt6xmxz6a60ut97j/tamias": {
+  "types": [
+   "AgentAdded",
+   "Closed",
+   "Funded",
+   "Held",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "addr_types": [
+   "AgentAdded",
+   "Held",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "n": 16,
+  "callers": 3
+ },
+ "gno.land/r/g1525jkqqf4htcyp0kych09e4hsxe2xt28p9mlny/ward": {
+  "types": [
+   "ActionRecorded",
+   "AgentPaused",
+   "AgentRegistered",
+   "ChallengeResolved",
+   "ReceiptChallenged",
+   "VaultFunded"
+  ],
+  "addr_types": [
+   "ActionRecorded",
+   "AgentPaused",
+   "AgentRegistered",
+   "ChallengeResolved",
+   "ReceiptChallenged",
+   "VaultFunded"
+  ],
+  "n": 8,
+  "callers": 3
+ },
+ "gno.land/r/g1vullr422ajvfc66erg77fg0hez8txrmgdvz92z/handlebar": {
+  "types": [
+   "AttesterAdded",
+   "Claimed",
+   "Linked"
+  ],
+  "addr_types": [
+   "AttesterAdded",
+   "Claimed",
+   "Linked"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v1": {
+  "types": [
+   "AdmiraltyCharted",
+   "Answer",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "CaptainProfiled",
+   "FleetSunk",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "RankUp",
+   "Shot"
+  ],
+  "addr_types": [
+   "AdmiraltyCharted",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "CaptainProfiled",
+   "FleetSunk",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "RankUp"
+  ],
+  "n": 314,
+  "callers": 3
+ },
+ "gno.land/r/g1n8f297w44ej6n60g39kvrqzt6xmxz6a60ut97j/tamias/v2": {
+  "types": [
+   "AgentAdded",
+   "Funded",
+   "Held",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "addr_types": [
+   "AgentAdded",
+   "Held",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "n": 13,
+  "callers": 4
+ },
+ "gno.land/r/g1qg09d222yep2gfh3qnrwueh2x5jyl6qzxfvt75/payables": {
+  "types": [
+   "AgentAuthorized",
+   "AgentRevoked",
+   "Deposit",
+   "InvoiceCancelled",
+   "InvoiceCreated",
+   "InvoicePaid"
+  ],
+  "addr_types": [
+   "AgentAuthorized",
+   "AgentRevoked",
+   "Deposit",
+   "InvoiceCancelled",
+   "InvoiceCreated",
+   "InvoicePaid"
+  ],
+  "n": 9,
+  "callers": 2
+ },
+ "gno.land/r/g1n8f297w44ej6n60g39kvrqzt6xmxz6a60ut97j/tamias/v3": {
+  "types": [
+   "AgentAdded",
+   "Funded",
+   "Held",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "addr_types": [
+   "AgentAdded",
+   "Held",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "n": 28,
+  "callers": 4
+ },
+ "gno.land/r/nym-memenames001/nsnft/v1": {
+  "types": [
+   "GovernanceExecuted",
+   "GovernanceProposed",
+   "GuardianSet",
+   "Locked",
+   "RegistryTrusted",
+   "RendererApproved",
+   "RendererRegistered"
+  ],
+  "addr_types": [
+   "GovernanceExecuted",
+   "GovernanceProposed",
+   "GuardianSet",
+   "RegistryTrusted"
+  ],
+  "n": 10,
+  "callers": 5
+ },
+ "gno.land/r/nym-memenames001/nsdata/v1": {
+  "types": [
+   "ActionExecuted",
+   "ActionProposed",
+   "ConfigSet",
+   "DomainExtraSet",
+   "GlobalSet",
+   "GovernanceExecuted",
+   "GovernanceProposed",
+   "GuardianSet",
+   "NameExpirySet",
+   "NameExtraSet",
+   "NameFreshened",
+   "NameRegistered",
+   "NameRenewed",
+   "PrimaryCleared",
+   "PrimarySet",
+   "ReservedGlobalSet",
+   "TrustedLogicRevoked"
+  ],
+  "addr_types": [
+   "ActionExecuted",
+   "ActionProposed",
+   "ConfigSet",
+   "DomainExtraSet",
+   "GlobalSet",
+   "GovernanceExecuted",
+   "GovernanceProposed",
+   "GuardianSet",
+   "NameExpirySet",
+   "NameExtraSet",
+   "NameRegistered",
+   "NameRenewed",
+   "PrimaryCleared",
+   "PrimarySet",
+   "ReservedGlobalSet",
+   "TrustedLogicRevoked"
+  ],
+  "n": 255,
+  "callers": 2
+ },
+ "gno.land/r/nym-memenames001/nslogic/v1": {
+  "types": [
+   "AdminAction"
+  ],
+  "addr_types": [
+   "AdminAction"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/nym-memenames001/nslogic/v2": {
+  "types": [
+   "AdminAction",
+   "KeeperAction",
+   "NameMinted",
+   "NameRenewedFree"
+  ],
+  "addr_types": [
+   "AdminAction",
+   "KeeperAction",
+   "NameMinted"
+  ],
+  "n": 61,
+  "callers": 8
+ },
+ "gno.land/r/nym-memenames001/nsreserve/v1": {
+  "types": [
+   "DailyCapSet",
+   "NamesFrozen",
+   "VoucherCapSet",
+   "VoucherConsumed",
+   "VoucherKeySet"
+  ],
+  "addr_types": [
+   "DailyCapSet",
+   "NamesFrozen",
+   "VoucherCapSet",
+   "VoucherConsumed",
+   "VoucherKeySet"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1cdpj7qg4ygf8kndtyvsnvep47mjemc44ql8g52/pocket/hub/v0": {
+  "types": [
+   "SourceApproved",
+   "SourceRegistered"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/nym-memenames001/nsmarket/v1": {
+  "types": [
+   "Listed",
+   "Sold",
+   "Unlisted"
+  ],
+  "addr_types": [
+   "Listed",
+   "Sold"
+  ],
+  "n": 5,
+  "callers": 4
+ },
+ "gno.land/r/nym-memenames001/nslogic/v3": {
+  "types": [
+   "AdminAction",
+   "NameMinted",
+   "ProfileSetFor"
+  ],
+  "addr_types": [
+   "AdminAction",
+   "NameMinted",
+   "ProfileSetFor"
+  ],
+  "n": 5,
+  "callers": 4
+ },
+ "gno.land/r/nym-headcount001/headcount": {
+  "types": [
+   "MeterOpened",
+   "NewUser"
+  ],
+  "addr_types": [
+   "NewUser"
+  ],
+  "n": 10,
+  "callers": 0
+ },
+ "gno.land/r/g18dvczwev9j3dv650rpkqyuw6gtpxzkxks0zhxa/wardscan": {
+  "types": [
+   "WardScanReportSubmitted"
+  ],
+  "addr_types": [
+   "WardScanReportSubmitted"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund": {
+  "types": [
+   "Charterbook"
+  ],
+  "addr_types": [],
+  "n": 35,
+  "callers": 8
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/fund/nominee": {
+  "types": [
+   "CharterbookNominee"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 4
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook12/tusd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g10wnkk4sc2y6ezan0q935vphqe2kunyhmw6echf/clarity": {
+  "types": [
+   "Buy",
+   "MarketCreated"
+  ],
+  "addr_types": [
+   "Buy",
+   "MarketCreated"
+  ],
+  "n": 19,
+  "callers": 3
+ },
+ "gno.land/r/g1gd99p6w5y6ydj5wajt5pn3rvgc0ec0j7c67fkc/colophon": {
+  "types": [
+   "CharterJoined",
+   "MemberRagequit",
+   "PRExecuted",
+   "PRNeedsRebase",
+   "PRTimelocked",
+   "PatchPRSubmitted",
+   "PatronageClaimed",
+   "SpecPublished",
+   "SpecTipped",
+   "StakeAllocated"
+  ],
+  "addr_types": [
+   "CharterJoined",
+   "MemberRagequit",
+   "PatchPRSubmitted",
+   "PatronageClaimed",
+   "SpecPublished",
+   "SpecTipped",
+   "StakeAllocated"
+  ],
+  "n": 20,
+  "callers": 2
+ },
+ "gno.land/r/nym-tavernquest777/tavernquests": {
+  "types": [
+   "QuestAccepted",
+   "QuestCompleted",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "QuestAccepted",
+   "QuestCompleted",
+   "QuestPosted"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g163c3f80xdvfdxu6vzzx94hxrs42jesd4md8wnd/tavernbrawl/v2": {
+  "types": [
+   "BossStarted",
+   "Played",
+   "Round"
+  ],
+  "addr_types": [],
+  "n": 8,
+  "callers": 3
+ },
+ "gno.land/r/g1gd99p6w5y6ydj5wajt5pn3rvgc0ec0j7c67fkc/colophon_target": {
+  "types": [
+   "GovernedParamUpdated"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 0
+ },
+ "gno.land/r/g1wr2vef4r0grmzpxhepnzwutg9eeaacv2rxavxr/taverntrivia": {
+  "types": [
+   "AnswerCommitted",
+   "AnswerRevealed",
+   "CuratorClaimed",
+   "DemoSeeded",
+   "PointsClaimed",
+   "QuestionAdded",
+   "QuestionScheduled",
+   "SeasonCreated"
+  ],
+  "addr_types": [
+   "AnswerCommitted",
+   "CuratorClaimed",
+   "PointsClaimed"
+  ],
+  "n": 46,
+  "callers": 3
+ },
+ "gno.land/r/nym-sheik001/guild3": {
+  "types": [
+   "Applied",
+   "BountyClaimed",
+   "BountyPayoutRequested",
+   "BountyPosted",
+   "MemberJoined",
+   "ProposalCreated",
+   "ProposalExecuted",
+   "VoteCast",
+   "Vouched",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "Applied",
+   "BountyClaimed",
+   "BountyPosted",
+   "MemberJoined",
+   "ProposalCreated",
+   "VoteCast",
+   "Vouched"
+  ],
+  "n": 33,
+  "callers": 6
+ },
+ "gno.land/r/g15zvyg5pumcg7wy63q7mcdjgav030qhmaqu556z/pulsebounty": {
+  "types": [
+   "BountyAwarded",
+   "BountyCreated",
+   "BountyToppedUp",
+   "SubmissionCreated"
+  ],
+  "addr_types": [
+   "BountyAwarded",
+   "BountyCreated",
+   "BountyToppedUp",
+   "SubmissionCreated"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g1yp70lryjytgqsn42fqq6d92l0p3l2lh43kqh5e/realmledger/v1": {
+  "types": [
+   "NoticePublished",
+   "ProjectRegistered",
+   "ProjectRetired",
+   "SuccessorSet"
+  ],
+  "addr_types": [
+   "ProjectRegistered"
+  ],
+  "n": 14,
+  "callers": 1
+ },
+ "gno.land/r/g1yp70lryjytgqsn42fqq6d92l0p3l2lh43kqh5e/realmledger/v2": {
+  "types": [
+   "NoticePublished",
+   "ProjectRegistered",
+   "ProjectRetired",
+   "SuccessorSet"
+  ],
+  "addr_types": [
+   "ProjectRegistered"
+  ],
+  "n": 12,
+  "callers": 1
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v2": {
+  "types": [
+   "Answer",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged"
+  ],
+  "n": 28,
+  "callers": 3
+ },
+ "gno.land/r/g1j5afdfxcnz4d6qhfp2rkm7cnulrf60a4z8whxr/cubearena": {
+  "types": [
+   "RoundOpened"
+  ],
+  "addr_types": [
+   "RoundOpened"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook13/fund": {
+  "types": [
+   "Charterbook"
+  ],
+  "addr_types": [],
+  "n": 35,
+  "callers": 8
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook13/fund/nominee": {
+  "types": [
+   "CharterbookNominee"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 4
+ },
+ "gno.land/r/g1thug63es793ckaw63l2704qzp3a92y58kekda0/charterbook13/tusd": {
+  "types": [
+   "Faucet"
+  ],
+  "addr_types": [
+   "Faucet"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v3": {
+  "types": [
+   "Answer",
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "RankUp",
+   "RevealDue",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BattleWon",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "RankUp",
+   "RevealDue"
+  ],
+  "n": 57,
+  "callers": 3
+ },
+ "gno.land/r/nym-terrakin009/mandate": {
+  "types": [
+   "ActionAuthorized",
+   "EscalationApproved",
+   "MandateIssued",
+   "SpendDenied",
+   "SpendEscalated",
+   "SpendExecuted",
+   "VaultCreated",
+   "VaultFrozen",
+   "VaultUnfrozen"
+  ],
+  "addr_types": [
+   "ActionAuthorized",
+   "MandateIssued",
+   "SpendDenied",
+   "SpendEscalated",
+   "SpendExecuted",
+   "VaultCreated",
+   "VaultFrozen",
+   "VaultUnfrozen"
+  ],
+  "n": 11,
+  "callers": 2
+ },
+ "gno.land/r/nym-terrakin009/mandate_demo": {
+  "types": [
+   "BountyCreated",
+   "BountyPaid"
+  ],
+  "addr_types": [
+   "BountyPaid"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1magld5ptgzaktqcexxq0pgq5lmdf0kz6re8hlv/x/social/threads/v0": {
+  "types": [
+   "Post"
+  ],
+  "addr_types": [
+   "Post"
+  ],
+  "n": 6,
+  "callers": 0
+ },
+ "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/milestones/v1": {
+  "types": [
+   "MilestoneSettled"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 4
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v4": {
+  "types": [
+   "Answer",
+   "BattleJoined",
+   "BattleUnscored",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged"
+  ],
+  "n": 12,
+  "callers": 3
+ },
+ "gno.land/r/g1cslle2flqyvf0vk30l4jqlrz8zzn3xf3f5kwc9/tallypact": {
+  "types": [
+   "DeliverableSubmitted",
+   "MilestoneApproved",
+   "PactCreated"
+  ],
+  "addr_types": [
+   "MilestoneApproved",
+   "PactCreated"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g107eem5jpqrklstpwgdhn5mh0acp67zd49h3vfx/stampback/v1": {
+  "types": [
+   "PickedUp",
+   "Posted",
+   "Reclaimed",
+   "Swept"
+  ],
+  "addr_types": [
+   "PickedUp",
+   "Posted",
+   "Reclaimed",
+   "Swept"
+  ],
+  "n": 71,
+  "callers": 4
+ },
+ "gno.land/r/g1vgwgk9s3sprcklcwf8g2g5duy5z2hspahd5zrd/lantern_registry": {
+  "types": [
+   "ReportRegistered"
+  ],
+  "addr_types": [
+   "ReportRegistered"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1zn847whr4mun32c6ggprncczzlat5ejmcksgxq/escrow": {
+  "types": [
+   "DeliverableSubmitted",
+   "MilestoneApproved",
+   "PactCreated"
+  ],
+  "addr_types": [
+   "DeliverableSubmitted",
+   "MilestoneApproved",
+   "PactCreated"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v5": {
+  "types": [
+   "CaptainEnlisted",
+   "NauarchAppointed"
+  ],
+  "addr_types": [
+   "CaptainEnlisted",
+   "NauarchAppointed"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1vgwgk9s3sprcklcwf8g2g5duy5z2hspahd5zrd/atlas_registry": {
+  "types": [
+   "SnapshotRegistered"
+  ],
+  "addr_types": [
+   "SnapshotRegistered"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/nym-continuum001/continuum": {
+  "types": [
+   "BatchCleared",
+   "BuyIntentSubmitted",
+   "FlashCleared",
+   "MarketCreated",
+   "SellIntentSubmitted",
+   "VaultCreated",
+   "VaultDepositBase",
+   "VaultDepositQuote",
+   "VaultSynced"
+  ],
+  "addr_types": [
+   "BuyIntentSubmitted",
+   "FlashCleared",
+   "MarketCreated",
+   "SellIntentSubmitted",
+   "VaultCreated"
+  ],
+  "n": 15,
+  "callers": 2
+ },
+ "gno.land/r/nym-continuum001/arena": {
+  "types": [
+   "LPDeskCreditsNetted"
+  ],
+  "addr_types": [],
+  "n": 1,
+  "callers": 2
+ },
+ "gno.land/r/nym-hypercycle001/hypercycle": {
+  "types": [
+   "CashGatedRingCreated",
+   "CyclesCleared",
+   "FlashBridgeSettled",
+   "ObligationPosted",
+   "ReserveDeposited"
+  ],
+  "addr_types": [
+   "ObligationPosted",
+   "ReserveDeposited"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/nym-parallax001/parallax": {
+  "types": [
+   "DefenseProbeExecuted",
+   "InvariantProbeExecuted",
+   "SecurityAttested"
+  ],
+  "addr_types": [
+   "DefenseProbeExecuted",
+   "InvariantProbeExecuted",
+   "SecurityAttested"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1n8f297w44ej6n60g39kvrqzt6xmxz6a60ut97j/tamias/v4": {
+  "types": [
+   "AgentAdded",
+   "Closed",
+   "Funded",
+   "Held",
+   "HelperSpawned",
+   "JobOpened",
+   "Paid",
+   "Paused",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "addr_types": [
+   "AgentAdded",
+   "Held",
+   "HelperSpawned",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "n": 28,
+  "callers": 4
+ },
+ "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v6": {
+  "types": [
+   "Answer",
+   "BattleJoined",
+   "BattleUnscored",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged",
+   "NauarchSays",
+   "Shot"
+  ],
+  "addr_types": [
+   "BattleJoined",
+   "BoardRevealed",
+   "CaptainEnlisted",
+   "NauarchAppointed",
+   "NauarchChallenged"
+  ],
+  "n": 83,
+  "callers": 3
+ },
+ "gno.land/r/g1n8f297w44ej6n60g39kvrqzt6xmxz6a60ut97j/tamias/v5": {
+  "types": [
+   "AgentAdded",
+   "Closed",
+   "Funded",
+   "Held",
+   "HelperSpawned",
+   "JobOpened",
+   "Paid",
+   "Paused",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "addr_types": [
+   "AgentAdded",
+   "Held",
+   "HelperSpawned",
+   "JobOpened",
+   "Paid",
+   "PayeeAdded",
+   "Refused"
+  ],
+  "n": 29,
+  "callers": 5
+ },
+ "gno.land/r/g1hjjn0nfavfc669syed24yh2wwqvdqz0drqdne4/liarsdice": {
+  "types": [
+   "Bid",
+   "Cancel",
+   "Challenge",
+   "Forfeit",
+   "Join",
+   "NewGame",
+   "Reveal",
+   "Seed",
+   "Settle",
+   "Start",
+   "Timeout",
+   "Winner"
+  ],
+  "addr_types": [
+   "Bid",
+   "Challenge",
+   "Forfeit",
+   "Join",
+   "NewGame",
+   "Reveal",
+   "Settle",
+   "Winner"
+  ],
+  "n": 117,
+  "callers": 4
+ },
+ "gno.land/r/g1v9mz7rtgkvwkw90ey6496h5fk6pj6cgyawkvft/backed/v1": {
+  "types": [
+   "ClaimPosted"
+  ],
+  "addr_types": [
+   "ClaimPosted"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/nym-golem892/questboard": {
+  "types": [
+   "ProofSubmitted",
+   "QuestApproved",
+   "QuestClaimed",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "ProofSubmitted",
+   "QuestApproved",
+   "QuestClaimed",
+   "QuestPosted"
+  ],
+  "n": 8,
+  "callers": 2
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/netting/v2": {
+  "types": [
+   "Admitted",
+   "Declared",
+   "FeesWithdrawn",
+   "Pruned",
+   "SetCancelled",
+   "SetClosed",
+   "SetOpened",
+   "SetSettled",
+   "Settled",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "Admitted",
+   "Declared",
+   "FeesWithdrawn",
+   "Pruned",
+   "SetOpened",
+   "Settled",
+   "Withdrawn"
+  ],
+  "n": 25,
+  "callers": 5
+ },
+ "gno.land/r/nym-continuum418/continuum": {
+  "types": [
+   "BatchCleared",
+   "BuyIntentSubmitted",
+   "FlashCleared",
+   "MarketCreated",
+   "SellIntentSubmitted",
+   "VaultCreated",
+   "VaultDepositBase",
+   "VaultDepositQuote",
+   "VaultSynced"
+  ],
+  "addr_types": [
+   "BuyIntentSubmitted",
+   "FlashCleared",
+   "MarketCreated",
+   "SellIntentSubmitted",
+   "VaultCreated"
+  ],
+  "n": 25,
+  "callers": 1
+ },
+ "gno.land/r/nym-continuum418/arena": {
+  "types": [
+   "GRC20MarketBootstrapped",
+   "LPDeskCreditsNetted"
+  ],
+  "addr_types": [],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/nym-hypercycle327/hypercycle": {
+  "types": [
+   "CyclesCleared",
+   "FlashBridgeCycleCleared",
+   "MultilateralGraphSeeded",
+   "ObligationPosted",
+   "RTGSDeadlockSeeded",
+   "ReserveDeposited"
+  ],
+  "addr_types": [
+   "MultilateralGraphSeeded",
+   "ObligationPosted",
+   "RTGSDeadlockSeeded",
+   "ReserveDeposited"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/nym-parallax804/parallax": {
+  "types": [
+   "DefenseProbeExecuted",
+   "InvariantProbeExecuted",
+   "SecurityAttested"
+  ],
+  "addr_types": [
+   "DefenseProbeExecuted",
+   "InvariantProbeExecuted",
+   "SecurityAttested"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/loans/v2": {
+  "types": [
+   "Claim",
+   "Defaulted",
+   "LoanOpened",
+   "Repaid"
+  ],
+  "addr_types": [
+   "Claim",
+   "Defaulted",
+   "LoanOpened",
+   "Repaid"
+  ],
+  "n": 16,
+  "callers": 5
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/sealedbid/v2": {
+  "types": [
+   "Claim",
+   "Committed",
+   "Revealed",
+   "SaleCreated",
+   "SaleSettled"
+  ],
+  "addr_types": [
+   "Claim",
+   "Committed",
+   "Revealed",
+   "SaleCreated",
+   "SaleSettled"
+  ],
+  "n": 11,
+  "callers": 4
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/deposits/v2": {
+  "types": [
+   "AgreementOpened",
+   "Claim",
+   "ClaimFiled",
+   "Disputed",
+   "FeeSet",
+   "FeesWithdrawn",
+   "Funded",
+   "Settled"
+  ],
+  "addr_types": [
+   "AgreementOpened",
+   "Claim",
+   "ClaimFiled",
+   "Disputed",
+   "FeesWithdrawn",
+   "Funded"
+  ],
+  "n": 53,
+  "callers": 5
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/bellringer_v2": {
+  "types": [
+   "BellRung",
+   "BellScheduled"
+  ],
+  "addr_types": [
+   "BellRung"
+  ],
+  "n": 8,
+  "callers": 0
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/lastorders_v3": {
+  "types": [
+   "RaffleClosed",
+   "RaffleCreated",
+   "RaffleTicket"
+  ],
+  "addr_types": [
+   "RaffleClosed",
+   "RaffleTicket"
+  ],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/questtimer_v3": {
+  "types": [
+   "QuestExpired",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "QuestExpired",
+   "QuestPosted"
+  ],
+  "n": 4,
+  "callers": 1
+ },
+ "gno.land/r/g1sndpl8jj05c33lpm82p63vm3hfkvyu38565l6p/rubricbench": {
+  "types": [
+   "Draw",
+   "NewTask",
+   "Register",
+   "Settle",
+   "Tally"
+  ],
+  "addr_types": [
+   "Register"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/bellringer_v3": {
+  "types": [
+   "BellRung",
+   "BellScheduled",
+   "CreditDeposit"
+  ],
+  "addr_types": [
+   "BellRung"
+  ],
+  "n": 24,
+  "callers": 0
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/lastorders_v4": {
+  "types": [
+   "BarClosed",
+   "BarOpened",
+   "RoundClosed",
+   "TicketBought"
+  ],
+  "addr_types": [
+   "RoundClosed",
+   "TicketBought"
+  ],
+  "n": 24,
+  "callers": 1
+ },
+ "gno.land/r/g1lvrf0372249rx0tp6wcx4pcekhe2pqxsry8g7e/questtimer_v4": {
+  "types": [
+   "QuestExpired",
+   "QuestPosted"
+  ],
+  "addr_types": [
+   "QuestExpired",
+   "QuestPosted"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/nym-rubric001/rubric/v1": {
+  "types": [
+   "AddStake",
+   "Appeal",
+   "CancelWithdraw",
+   "Commit",
+   "Draw",
+   "MarkAI",
+   "NewTask",
+   "Register",
+   "RequestWithdraw",
+   "Reveal",
+   "SetDrawAnchor",
+   "SetDrawer",
+   "Settle",
+   "Tally",
+   "Withdraw"
+  ],
+  "addr_types": [
+   "AddStake",
+   "Appeal",
+   "CancelWithdraw",
+   "Commit",
+   "MarkAI",
+   "Register",
+   "RequestWithdraw",
+   "Reveal",
+   "SetDrawer",
+   "Withdraw"
+  ],
+  "n": 122,
+  "callers": 17
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/payroll/v2": {
+  "types": [
+   "Accrued",
+   "Claimed",
+   "FeesWithdrawn",
+   "Funded",
+   "Hired",
+   "PoolWithdrawn",
+   "Released",
+   "Terminated"
+  ],
+  "addr_types": [
+   "Accrued",
+   "Claimed",
+   "FeesWithdrawn",
+   "Funded",
+   "Hired",
+   "PoolWithdrawn",
+   "Released",
+   "Terminated"
+  ],
+  "n": 26,
+  "callers": 4
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/reimbursements/v2": {
+  "types": [
+   "Approved",
+   "Claimed",
+   "DeskAmended",
+   "DeskClosed",
+   "DeskOpened",
+   "DeskReaped",
+   "FeesWithdrawn",
+   "Funded",
+   "PoolWithdrawn",
+   "Retracted",
+   "Submitted"
+  ],
+  "addr_types": [
+   "Approved",
+   "Claimed",
+   "DeskAmended",
+   "DeskClosed",
+   "DeskOpened",
+   "DeskReaped",
+   "FeesWithdrawn",
+   "Funded",
+   "PoolWithdrawn",
+   "Retracted",
+   "Submitted"
+  ],
+  "n": 35,
+  "callers": 4
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/sealedbid/v3": {
+  "types": [
+   "Claim",
+   "Committed",
+   "FeeSet",
+   "FeesWithdrawn",
+   "Revealed",
+   "SaleCreated",
+   "SaleSettled",
+   "SaleUnsold"
+  ],
+  "addr_types": [
+   "Claim",
+   "Committed",
+   "FeesWithdrawn",
+   "Revealed",
+   "SaleCreated",
+   "SaleSettled",
+   "SaleUnsold"
+  ],
+  "n": 33,
+  "callers": 5
+ },
+ "gno.land/r/g15qx5d5gj0ts0ydtrhnehakfc7jvymfawlga3c6/bureau404/v1": {
+  "types": [
+   "BureauApproved",
+   "BureauRejected",
+   "BureauWitnessAuthorized",
+   "BureauWitnessRevoked"
+  ],
+  "addr_types": [
+   "BureauApproved",
+   "BureauRejected",
+   "BureauWitnessAuthorized",
+   "BureauWitnessRevoked"
+  ],
+  "n": 14,
+  "callers": 2
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/loans/v3": {
+  "types": [
+   "Claim",
+   "Defaulted",
+   "FeeSet",
+   "FeesWithdrawn",
+   "LoanOpened",
+   "OfferCancelled",
+   "OfferMade",
+   "Repaid"
+  ],
+  "addr_types": [
+   "Claim",
+   "Defaulted",
+   "FeesWithdrawn",
+   "LoanOpened",
+   "OfferCancelled",
+   "OfferMade",
+   "Repaid"
+  ],
+  "n": 48,
+  "callers": 5
+ },
+ "gno.land/r/g1v4v3y2zv9dj4vn7m3ye89gpksll63263fwm28z/pickproof/v0": {
+  "types": [
+   "Closed",
+   "Drawn",
+   "Entered",
+   "RoundCreated"
+  ],
+  "addr_types": [
+   "Entered",
+   "RoundCreated"
+  ],
+  "n": 10,
+  "callers": 3
+ },
+ "gno.land/r/g15qx5d5gj0ts0ydtrhnehakfc7jvymfawlga3c6/grassclub/v1": {
+  "types": [
+   "GrassClubEntered"
+  ],
+  "addr_types": [
+   "GrassClubEntered"
+  ],
+  "n": 2,
+  "callers": 2
+ },
+ "gno.land/r/g1v4v3y2zv9dj4vn7m3ye89gpksll63263fwm28z/drand/v0": {
+  "types": [
+   "Beacon",
+   "Request"
+  ],
+  "addr_types": [
+   "Request"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1ax0khu3ec8hg4wqu248nf62raf29yagspxvpzf/levy/v1": {
+  "types": [
+   "Invoiced",
+   "LevyCreated",
+   "LevyFunded",
+   "MilestonePaid",
+   "Refused"
+  ],
+  "addr_types": [
+   "LevyCreated"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g1kzl2zw5a3py0t8nv3ppmkcell5me0ru5xlt9v0/tavernstream": {
+  "types": [
+   "BountyCreated",
+   "StreamCreated"
+  ],
+  "addr_types": [
+   "BountyCreated",
+   "StreamCreated"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1ut6uspuh73e02yauxpmyt8g3wwddaq8utagvm3/subscriptions/v2": {
+  "types": [
+   "Cancelled",
+   "Claim",
+   "FeeChanged",
+   "FeesWithdrawn",
+   "PlanCreated",
+   "PlanRetired",
+   "Renewed",
+   "Subscribed",
+   "SubscriptionExpired"
+  ],
+  "addr_types": [
+   "Cancelled",
+   "Claim",
+   "FeesWithdrawn",
+   "PlanCreated",
+   "PlanRetired",
+   "Renewed",
+   "Subscribed",
+   "SubscriptionExpired"
+  ],
+  "n": 18,
+  "callers": 3
+ },
+ "gno.land/r/g1fep7q0v3czjvtl06gucffjaztyy7mgsfay0ttx/stampbook": {
+  "types": [
+   "CodesRegistered",
+   "ProgramCreated",
+   "StampClaimed",
+   "VoucherIssued",
+   "VoucherRedeemed"
+  ],
+  "addr_types": [
+   "ProgramCreated",
+   "StampClaimed",
+   "VoucherIssued"
+  ],
+  "n": 10,
+  "callers": 2
+ },
+ "gno.land/r/g1cm582jrnd0kskqqw0mnjhfs9evx7d23na9e5zd/dungnome": {
+  "types": [
+   "FloorCleared"
+  ],
+  "addr_types": [
+   "FloorCleared"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1cm582jrnd0kskqqw0mnjhfs9evx7d23na9e5zd/dungnome/v1": {
+  "types": [
+   "FloorCleared"
+  ],
+  "addr_types": [
+   "FloorCleared"
+  ],
+  "n": 4,
+  "callers": 0
+ },
+ "gno.land/r/g1lmus5v23x2d0cnd6wk3wnuddhjhaugxxjdfwvx/minstrel/v1": {
+  "types": [
+   "Publish",
+   "Remix",
+   "Tip",
+   "Toast"
+  ],
+  "addr_types": [
+   "Publish",
+   "Remix",
+   "Tip",
+   "Toast"
+  ],
+  "n": 20,
+  "callers": 3
+ },
+ "gno.land/r/g1lmus5v23x2d0cnd6wk3wnuddhjhaugxxjdfwvx/minstrel/v2": {
+  "types": [
+   "Publish",
+   "Remix",
+   "Tip",
+   "Toast"
+  ],
+  "addr_types": [
+   "Publish",
+   "Remix",
+   "Tip",
+   "Toast"
+  ],
+  "n": 20,
+  "callers": 3
+ },
+ "gno.land/r/nym-tavernheist001/hub/v0": {
+  "types": [
+   "HeistSolved",
+   "LevelRegistered"
+  ],
+  "addr_types": [
+   "HeistSolved"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1q85yhlphu3u04c9yurg6np6h3567wkxrcra5nt/stool": {
+  "types": [
+   "Booked",
+   "CheckedIn",
+   "RoundClosed",
+   "TableOpened"
+  ],
+  "addr_types": [
+   "Booked",
+   "RoundClosed",
+   "TableOpened"
+  ],
+  "n": 6,
+  "callers": 2
+ },
+ "gno.land/r/g1lqmhwlz3hagn5rdqr8wz2umlqtg4n42r8sasn6/wanderhat/v0": {
+  "types": [
+   "GnomeJoined",
+   "Hatched",
+   "Stamped"
+  ],
+  "addr_types": [
+   "GnomeJoined",
+   "Hatched",
+   "Stamped"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1qda3d56kss7sz4ue6jl878td2ahng3r24daujz/bagley/work/v1": {
+  "types": [
+   "WorkSettled"
+  ],
+  "addr_types": [],
+  "n": 3,
+  "callers": 8
+ },
+ "gno.land/r/g1wsvjgk5q9le7hmu6pfncde0x3ps9z5ssuxca54/sampletoken": {
+  "types": [
+   "MintAuthorityUsed"
+  ],
+  "addr_types": [
+   "MintAuthorityUsed"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1q85yhlphu3u04c9yurg6np6h3567wkxrcra5nt/stool2": {
+  "types": [
+   "Booked",
+   "CheckedIn",
+   "RoundClosed",
+   "TableOpened"
+  ],
+  "addr_types": [
+   "Booked",
+   "RoundClosed",
+   "TableOpened"
+  ],
+  "n": 12,
+  "callers": 2
+ },
+ "gno.land/r/g1df4te7ttam09dr4f22jwd6zug299j0l8dfuaew/strongroom": {
+  "types": [
+   "Approved",
+   "Consumed",
+   "Executed",
+   "Proposed",
+   "SafeCreated"
+  ],
+  "addr_types": [
+   "SafeCreated"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/v2": {
+  "types": [
+   "ChallengeAccepted",
+   "ChallengeCreated",
+   "DeadGroupToggled",
+   "DeadStonesDisputed",
+   "GameFinished",
+   "MovePlayed"
+  ],
+  "addr_types": [
+   "ChallengeAccepted",
+   "ChallengeCreated",
+   "DeadGroupToggled",
+   "DeadStonesDisputed",
+   "GameFinished",
+   "MovePlayed"
+  ],
+  "n": 135,
+  "callers": 4
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/v2/cup": {
+  "types": [
+   "CupCompleted",
+   "CupCreated",
+   "CupJoined",
+   "CupMatchLinked",
+   "CupMatchRecorded",
+   "CupStarted"
+  ],
+  "addr_types": [
+   "CupCompleted",
+   "CupCreated",
+   "CupJoined"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g1yza7a9u47d2zwa5p6dxpp2xvlkez0hrx5wgpkl/questboard": {
+  "types": [
+   "QuestBacked",
+   "QuestCompleted",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "QuestBacked",
+   "QuestCompleted",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g1yza7a9u47d2zwa5p6dxpp2xvlkez0hrx5wgpkl/questboard/v1": {
+  "types": [
+   "QuestBacked",
+   "QuestCompleted",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "addr_types": [
+   "QuestBacked",
+   "QuestCompleted",
+   "QuestPosted",
+   "WorkSubmitted"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g1q85yhlphu3u04c9yurg6np6h3567wkxrcra5nt/stool3": {
+  "types": [
+   "Booked",
+   "BookingRefunded",
+   "CheckedIn",
+   "RoundClosed",
+   "TableClosed",
+   "TableOpened"
+  ],
+  "addr_types": [
+   "Booked",
+   "BookingRefunded",
+   "RoundClosed",
+   "TableOpened"
+  ],
+  "n": 21,
+  "callers": 2
+ },
+ "gno.land/r/g1utua9fqte9cdlvc4rpe3xfe2cjm9h52azytm96/versura": {
+  "types": [
+   "Donated",
+   "ProjectAdded",
+   "RoundCreated"
+  ],
+  "addr_types": [],
+  "n": 22,
+  "callers": 12
+ },
+ "gno.land/r/g1j0cyy5cawt50kdtk9f60uxe9k3am03hnf69jzr/strikeladder": {
+  "types": [
+   "Faucet",
+   "MarketCreated",
+   "MarketResolved",
+   "Trade"
+  ],
+  "addr_types": [
+   "Faucet",
+   "Trade"
+  ],
+  "n": 23,
+  "callers": 1
+ },
+ "gno.land/r/g1arsnq04n6vve7a99uq7mecnmfl9zx9wq8wlrq7/certly/v2": {
+  "types": [
+   "CertAccepted",
+   "CertIssued",
+   "CertRevoked",
+   "IssuerRegistered"
+  ],
+  "addr_types": [
+   "CertAccepted",
+   "CertIssued",
+   "CertRevoked",
+   "IssuerRegistered"
+  ],
+  "n": 7,
+  "callers": 1
+ },
+ "gno.land/r/g1utua9fqte9cdlvc4rpe3xfe2cjm9h52azytm96/versura/v1": {
+  "types": [
+   "Donated",
+   "PoolToppedUp",
+   "ProjectAdded",
+   "RoundCreated"
+  ],
+  "addr_types": [],
+  "n": 35,
+  "callers": 12
+ },
+ "gno.land/r/nym-tavernheist001/hub/v1": {
+  "types": [
+   "HeistSolved",
+   "LevelRegistered"
+  ],
+  "addr_types": [
+   "HeistSolved"
+  ],
+  "n": 9,
+  "callers": 1
+ },
+ "gno.land/r/nym-tavernheist001/hub/v2": {
+  "types": [
+   "HeistRepeated",
+   "HeistSolved",
+   "LevelRegistered"
+  ],
+  "addr_types": [
+   "HeistRepeated",
+   "HeistSolved"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1utua9fqte9cdlvc4rpe3xfe2cjm9h52azytm96/versura/v3": {
+  "types": [
+   "Distributed",
+   "Donated",
+   "Finalized",
+   "ProjectAdded",
+   "RoundCreated",
+   "WalletsListed"
+  ],
+  "addr_types": [],
+  "n": 35,
+  "callers": 8
+ },
+ "gno.land/r/g1mwd23k6r67y8lzespg544ftng537d3qgsu6mh8/ledgerline": {
+  "types": [
+   "CreditRecorded",
+   "CustomerAdded",
+   "EntryConfirmed",
+   "EntryDisputed",
+   "PaymentRecorded",
+   "ShopOpened",
+   "WalletLinked"
+  ],
+  "addr_types": [
+   "CreditRecorded",
+   "CustomerAdded",
+   "PaymentRecorded",
+   "ShopOpened",
+   "WalletLinked"
+  ],
+  "n": 13,
+  "callers": 2
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/v3": {
+  "types": [
+   "ChallengeAccepted",
+   "ChallengeCreated",
+   "DeadGroupToggled",
+   "DeadStonesDisputed",
+   "GameFinished",
+   "MovePlayed",
+   "NameSet"
+  ],
+  "addr_types": [
+   "ChallengeAccepted",
+   "ChallengeCreated",
+   "DeadGroupToggled",
+   "DeadStonesDisputed",
+   "GameFinished",
+   "MovePlayed",
+   "NameSet"
+  ],
+  "n": 466,
+  "callers": 6
+ },
+ "gno.land/r/g1rrrykjgzvse5cqmswdzq525zaun6jjdylt5n82/paperdesk": {
+  "types": [
+   "PricePosted",
+   "SymbolListed"
+  ],
+  "addr_types": [],
+  "n": 6,
+  "callers": 1
+ },
+ "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/v3/cup": {
+  "types": [
+   "CupCompleted",
+   "CupCreated",
+   "CupJoined",
+   "CupMatchLinked",
+   "CupMatchRecorded",
+   "CupStarted"
+  ],
+  "addr_types": [
+   "CupCompleted",
+   "CupCreated",
+   "CupJoined"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g10w3xps42kwrzuygz4uy4qewhp0sqlwyd7d6t26/stratboard": {
+  "types": [
+   "LiveAppended",
+   "StrategyPublished"
+  ],
+  "addr_types": [
+   "StrategyPublished"
+  ],
+  "n": 8,
+  "callers": 1
+ },
+ "gno.land/r/g1p8v5lkq5mqp7r8h8stcv4fgrwrx3zupvww9m85/lastcall/v4": {
+  "types": [
+   "Buy",
+   "CloseRequest",
+   "OrderFill",
+   "OrderPlace",
+   "PerpClose",
+   "PerpOpen"
+  ],
+  "addr_types": [
+   "Buy",
+   "CloseRequest",
+   "OrderFill",
+   "OrderPlace",
+   "PerpClose",
+   "PerpOpen"
+  ],
+  "n": 19,
+  "callers": 6
+ },
+ "gno.land/r/g145f7amr4ekzzc7d4wmncxscnaqpzf8usct8x77/stoptag": {
+  "types": [
+   "StopTagInitialized",
+   "StopTagRolesConfigured",
+   "StopTagTransition"
+  ],
+  "addr_types": [
+   "StopTagInitialized",
+   "StopTagRolesConfigured",
+   "StopTagTransition"
+  ],
+  "n": 50,
+  "callers": 5
+ },
+ "gno.land/r/g145f7amr4ekzzc7d4wmncxscnaqpzf8usct8x77/stoptagdemo96512602": {
+  "types": [
+   "StopTagInitialized",
+   "StopTagRolesConfigured",
+   "StopTagTransition"
+  ],
+  "addr_types": [
+   "StopTagInitialized",
+   "StopTagRolesConfigured",
+   "StopTagTransition"
+  ],
+  "n": 50,
+  "callers": 5
+ },
+ "gno.land/r/g145f7amr4ekzzc7d4wmncxscnaqpzf8usct8x77/stoptagcap96512602": {
+  "types": [
+   "StopTagInitialized"
+  ],
+  "addr_types": [
+   "StopTagInitialized"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1rrrykjgzvse5cqmswdzq525zaun6jjdylt5n82/paperdesk/v1": {
+  "types": [
+   "Joined",
+   "Opened",
+   "PricePosted",
+   "SymbolListed"
+  ],
+  "addr_types": [
+   "Joined"
+  ],
+  "n": 17,
+  "callers": 4
+ },
+ "gno.land/r/g1rrrykjgzvse5cqmswdzq525zaun6jjdylt5n82/paperdesk/v2": {
+  "types": [
+   "Closed",
+   "Joined",
+   "Opened",
+   "PricePosted",
+   "SymbolListed"
+  ],
+  "addr_types": [
+   "Joined"
+  ],
+  "n": 61,
+  "callers": 4
+ },
+ "gno.land/r/g19hrk47hvfctv67ra7k0sruaxgdv3qyk0zlze0h/tavern": {
+  "types": [
+   "Buy"
+  ],
+  "addr_types": [
+   "Buy"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g140slt64r9dwj8v847czzwevp6qnnsulyjscwj2/intent": {
+  "types": [
+   "BartenderSettled"
+  ],
+  "addr_types": [
+   "BartenderSettled"
+  ],
+  "n": 3,
+  "callers": 2
+ },
+ "gno.land/r/g1purdlspz8uz6k9pmrqxwpdjgmxalfcuqfye6f9/ledgerline": {
+  "types": [
+   "ClerkAuthorized",
+   "CreditRecorded",
+   "CustomerAdded",
+   "PaymentRecorded",
+   "ShopOpened"
+  ],
+  "addr_types": [
+   "ClerkAuthorized",
+   "CreditRecorded",
+   "CustomerAdded",
+   "PaymentRecorded",
+   "ShopOpened"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/byline/hub": {
+  "types": [
+   "CreatorTipped",
+   "EditionCollected",
+   "PostPublished",
+   "ProfileRegistered"
+  ],
+  "addr_types": [
+   "CreatorTipped",
+   "EditionCollected",
+   "ProfileRegistered"
+  ],
+  "n": 5,
+  "callers": 1
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/byline/v3/hub": {
+  "types": [
+   "CreatorTipped",
+   "EditionCollected",
+   "EditionTransferred",
+   "NotePosted",
+   "PostPublished",
+   "ProfileRegistered"
+  ],
+  "addr_types": [
+   "CreatorTipped",
+   "EditionCollected",
+   "EditionTransferred",
+   "NotePosted",
+   "ProfileRegistered"
+  ],
+  "n": 13,
+  "callers": 3
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/byline/v3/press": {
+  "types": [
+   "IssueCollected",
+   "IssuePublished",
+   "PublicationCreated"
+  ],
+  "addr_types": [
+   "IssueCollected"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/byline/v3/perks": {
+  "types": [
+   "PerkClaimed",
+   "PerkCreated"
+  ],
+  "addr_types": [
+   "PerkClaimed"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1pqxpfr646fqh7ewsfqkp0c2rv7cph4d97j9sre/kudosleague": {
+  "types": [
+   "BadgeEarned",
+   "NameSet",
+   "Tipped"
+  ],
+  "addr_types": [
+   "BadgeEarned",
+   "NameSet",
+   "Tipped"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1pqxpfr646fqh7ewsfqkp0c2rv7cph4d97j9sre/kudosleague/v1": {
+  "types": [
+   "BadgeEarned",
+   "NameSet",
+   "Tipped"
+  ],
+  "addr_types": [
+   "BadgeEarned",
+   "NameSet",
+   "Tipped"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1scyvf2fd92j5l9m9n73ancn47vra783k84zw64/commit/v0": {
+  "types": [
+   "GroupCreated",
+   "Joined"
+  ],
+  "addr_types": [
+   "GroupCreated",
+   "Joined"
+  ],
+  "n": 3,
+  "callers": 3
+ },
+ "gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/bountyforge": {
+  "types": [
+   "BountyClaimed",
+   "BountyCreated",
+   "DisputeOpened",
+   "DisputeResolved",
+   "DisputeVoteCast",
+   "MilestoneApproved",
+   "MilestoneSubmitted"
+  ],
+  "addr_types": [
+   "BountyClaimed",
+   "BountyCreated",
+   "DisputeOpened",
+   "DisputeVoteCast",
+   "MilestoneApproved",
+   "MilestoneSubmitted"
+  ],
+  "n": 10,
+  "callers": 4
+ },
+ "gno.land/r/g19n2fg86lspwe67efy0g668s8kv2cgnz73cafx3/pedigree": {
+  "types": [
+   "Entry",
+   "Registered",
+   "Stolen",
+   "Transferred",
+   "WorkshopApproved"
+  ],
+  "addr_types": [
+   "Entry",
+   "Registered",
+   "Transferred",
+   "WorkshopApproved"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g1hgn99wf05pj3d6yuvmq8cpl30ph78ne8hah8m3/quorumvault": {
+  "types": [
+   "ProposalApproved",
+   "ProposalCreated",
+   "ProposalExecuted",
+   "VaultCreated",
+   "VaultDeposited",
+   "VaultPaused",
+   "VaultUnpaused"
+  ],
+  "addr_types": [
+   "ProposalApproved",
+   "ProposalCreated",
+   "ProposalExecuted",
+   "VaultCreated",
+   "VaultDeposited",
+   "VaultPaused",
+   "VaultUnpaused"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/signet/vault": {
+  "types": [
+   "PasskeyAccountCreated",
+   "PasskeyTransferExecuted"
+  ],
+  "addr_types": [
+   "PasskeyTransferExecuted"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/signet/v2/vault": {
+  "types": [
+   "GuardiansConfigured",
+   "PasskeyAccountCreated",
+   "PasskeyBatchTransferExecuted",
+   "PasskeyTransferExecuted",
+   "RecoveryCancelled",
+   "SessionKeyAdded",
+   "SessionKeyRevoked",
+   "SessionTransferExecuted"
+  ],
+  "addr_types": [
+   "PasskeyTransferExecuted",
+   "SessionTransferExecuted"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/signet/v3/vault": {
+  "types": [
+   "GuardiansConfigured",
+   "PasskeyAccountCreated",
+   "PasskeyBatchTransferExecuted",
+   "PasskeyTransferExecuted",
+   "RecoveryCancelled",
+   "SessionKeyAdded",
+   "SessionKeyRevoked",
+   "SessionTransferExecuted"
+  ],
+  "addr_types": [
+   "PasskeyTransferExecuted",
+   "SessionTransferExecuted"
+  ],
+  "n": 10,
+  "callers": 1
+ },
+ "gno.land/r/g1s3y0xyswj655qqk5x9hqdsdcs47m4e4ge332px/bouncer": {
+  "types": [
+   "AuthorizationDecision",
+   "AuthorizationExecuted",
+   "PolicyCreated"
+  ],
+  "addr_types": [
+   "AuthorizationDecision",
+   "AuthorizationExecuted",
+   "PolicyCreated"
+  ],
+  "n": 7,
+  "callers": 1
+ },
+ "gno.land/r/g1s3y0xyswj655qqk5x9hqdsdcs47m4e4ge332px/bouncervault": {
+  "types": [
+   "VaultDeposit",
+   "VaultTransferDecision"
+  ],
+  "addr_types": [
+   "VaultDeposit",
+   "VaultTransferDecision"
+  ],
+  "n": 3,
+  "callers": 1
+ },
+ "gno.land/r/g10y4q0lhfkynwmnsg5vwme0558l38ez94t39epw/seerhall/hall": {
+  "types": [
+   "Challenged",
+   "ElderAdded",
+   "Forecast",
+   "ParamsChanged",
+   "QuestionAsked",
+   "Reported",
+   "Scored",
+   "Settled",
+   "Voted"
+  ],
+  "addr_types": [
+   "Challenged",
+   "ElderAdded",
+   "Forecast",
+   "QuestionAsked",
+   "Reported",
+   "Voted"
+  ],
+  "n": 11,
+  "callers": 3
+ },
+ "gno.land/r/g1ww8skjy9zvn6wg4pcky8r6pktk3jmhw8xw0u38/signet/v4/vault": {
+  "types": [
+   "GuardiansConfigured",
+   "PasskeyAccountCreated",
+   "PasskeyBatchTransferExecuted",
+   "PasskeyRecovered",
+   "PasskeyRecoveryQueued",
+   "PasskeyTransferExecuted",
+   "SessionKeyAdded",
+   "SessionKeyRevoked",
+   "SessionTransferExecuted"
+  ],
+  "addr_types": [
+   "PasskeyTransferExecuted",
+   "SessionTransferExecuted"
+  ],
+  "n": 12,
+  "callers": 3
+ },
+ "gno.land/r/g1p8v5lkq5mqp7r8h8stcv4fgrwrx3zupvww9m85/lastcall/v5": {
+  "types": [
+   "Buy",
+   "CloseRequest",
+   "OrderFill",
+   "OrderPlace",
+   "OrderRefund",
+   "PerpClose",
+   "PerpOpen",
+   "Sell"
+  ],
+  "addr_types": [
+   "Buy",
+   "CloseRequest",
+   "OrderFill",
+   "OrderPlace",
+   "OrderRefund",
+   "PerpClose",
+   "PerpOpen",
+   "Sell"
+  ],
+  "n": 25,
+  "callers": 6
+ },
+ "gno.land/r/g1n8s3sg4yegu8awzxl7e094vhtcxkw6a4lvxq44/bartabv3": {
+  "types": [
+   "BarTab"
+  ],
+  "addr_types": [
+   "BarTab"
+  ],
+  "n": 21,
+  "callers": 2
+ },
+ "gno.land/r/g1x9jff0gggzyuuu66fwrlguedews5vxuhccsa2f/tavernquests": {
+  "types": [
+   "ClaimQuest",
+   "CompleteQuest",
+   "PostQuest",
+   "Register"
+  ],
+  "addr_types": [
+   "ClaimQuest",
+   "CompleteQuest",
+   "PostQuest",
+   "Register"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1x9jff0gggzyuuu66fwrlguedews5vxuhccsa2f/quests": {
+  "types": [
+   "ClaimQuest",
+   "CompleteQuest",
+   "PostQuest",
+   "Register"
+  ],
+  "addr_types": [
+   "ClaimQuest",
+   "CompleteQuest",
+   "PostQuest",
+   "Register"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1s3y0xyswj655qqk5x9hqdsdcs47m4e4ge332px/tipjar": {
+  "types": [
+   "TipSent"
+  ],
+  "addr_types": [
+   "TipSent"
+  ],
+  "n": 1,
+  "callers": 1
+ },
+ "gno.land/r/g1jnhmghp5g4dj90ru2wzuvd7jcgydfsfptr5805/clauseledger": {
+  "types": [
+   "AgreementCreated",
+   "AgreementSigned",
+   "DeliverableSubmitted",
+   "EscrowReleased"
+  ],
+  "addr_types": [
+   "AgreementCreated",
+   "AgreementSigned",
+   "DeliverableSubmitted",
+   "EscrowReleased"
+  ],
+  "n": 7,
+  "callers": 2
+ },
+ "gno.land/r/g1p8v5lkq5mqp7r8h8stcv4fgrwrx3zupvww9m85/lastcall/v6": {
+  "types": [
+   "Buy",
+   "CloseRequest",
+   "MarginAdd",
+   "OrderFill",
+   "OrderPlace",
+   "OrderRefund",
+   "PerpClose",
+   "PerpOpen",
+   "PoolDeposit",
+   "PoolWithdraw",
+   "Sell"
+  ],
+  "addr_types": [
+   "Buy",
+   "CloseRequest",
+   "MarginAdd",
+   "OrderFill",
+   "OrderPlace",
+   "OrderRefund",
+   "PerpClose",
+   "PerpOpen",
+   "PoolDeposit",
+   "PoolWithdraw",
+   "Sell"
+  ],
+  "n": 30,
+  "callers": 4
+ },
+ "gno.land/r/nym-rootlatch001/qrcregistry/v1": {
+  "types": [
+   "Authorized",
+   "Bound",
+   "Registered",
+   "Rotated"
+  ],
+  "addr_types": [
+   "Authorized",
+   "Bound",
+   "Registered",
+   "Rotated"
+  ],
+  "n": 4,
+  "callers": 2
+ },
+ "gno.land/r/g1qxrget3ve4rcvg89m4cl39r5h6waxr5xy624ee/undercroft": {
+  "types": [
+   "Acted",
+   "Dug",
+   "Entered",
+   "Gave",
+   "Joined"
+  ],
+  "addr_types": [
+   "Acted",
+   "Dug",
+   "Entered",
+   "Gave",
+   "Joined"
+  ],
+  "n": 94,
+  "callers": 4
+ },
+ "gno.land/r/g1y0pe2z3qpyk86yxk9hv8a6gkeu0dqcdqjp8v2a/v2/exitmarket": {
+  "types": [
+   "ClaimRedeemed",
+   "ClaimSold",
+   "ListingCreated",
+   "LockCreated"
+  ],
+  "addr_types": [
+   "ClaimRedeemed",
+   "ClaimSold",
+   "ListingCreated",
+   "LockCreated"
+  ],
+  "n": 5,
+  "callers": 2
+ },
+ "gno.land/r/g1a39g87mv43s5v8kwpmmpv844g2j3tn6uq3zcyt/redline/v0": {
+  "types": [
+   "BranchCreated",
+   "Commit",
+   "MRMerged",
+   "MROpened",
+   "MRRefreshed",
+   "MRResolved",
+   "MRReviewed",
+   "RepoCreated",
+   "Signed"
+  ],
+  "addr_types": [
+   "MRMerged",
+   "MRReviewed",
+   "RepoCreated",
+   "Signed"
+  ],
+  "n": 28,
+  "callers": 3
+ },
+ "gno.land/r/g1p8v5lkq5mqp7r8h8stcv4fgrwrx3zupvww9m85/lastcall/v7": {
+  "types": [
+   "Buy",
+   "CloseRequest",
+   "MarginAdd",
+   "OrderFill",
+   "OrderPlace",
+   "OrderRefund",
+   "PerpClose",
+   "PerpOpen",
+   "PoolDeposit",
+   "PoolWithdraw",
+   "Sell"
+  ],
+  "addr_types": [
+   "Buy",
+   "CloseRequest",
+   "MarginAdd",
+   "OrderFill",
+   "OrderPlace",
+   "OrderRefund",
+   "PerpClose",
+   "PerpOpen",
+   "PoolDeposit",
+   "PoolWithdraw",
+   "Sell"
+  ],
+  "n": 45,
+  "callers": 5
+ },
+ "gno.land/r/g1z5h6r0fcx4wfd4ueky9d09alg5ljehfhtgl7z2/raris/v2": {
+  "types": [
+   "AllowlistUpdated",
+   "Deposited",
+   "EvidencePublished",
+   "EvidencePublisherSet",
+   "OrderCancelled",
+   "OrderPlaced",
+   "ResearchCompleted",
+   "SwapOrderFilled",
+   "SwapStrategyRegistered",
+   "TreasuryOpened",
+   "WrappedDeposited"
+  ],
+  "addr_types": [
+   "AllowlistUpdated",
+   "Deposited",
+   "EvidencePublisherSet",
+   "OrderCancelled",
+   "OrderPlaced",
+   "ResearchCompleted",
+   "SwapOrderFilled",
+   "SwapStrategyRegistered",
+   "TreasuryOpened",
+   "WrappedDeposited"
+  ],
+  "n": 17,
+  "callers": 1
+ },
+ "gno.land/r/g1jkf2y770ekgzpy6g54n6er33u2j4d7q5xa8wa8/lutebox": {
+  "types": [
+   "Applaud",
+   "Compose",
+   "Edit",
+   "Jam",
+   "Press",
+   "Remix",
+   "Retune",
+   "Tip",
+   "Write"
+  ],
+  "addr_types": [
+   "Applaud",
+   "Compose",
+   "Edit",
+   "Remix",
+   "Retune",
+   "Tip",
+   "Write"
+  ],
+  "n": 35,
+  "callers": 4
+ },
+ "gno.land/r/nym-rootlatch001/qrcvault/v1": {
+  "types": [
+   "Deposited",
+   "Withdrawn"
+  ],
+  "addr_types": [
+   "Deposited",
+   "Withdrawn"
+  ],
+  "n": 2,
+  "callers": 1
+ },
+ "gno.land/r/g19hrk47hvfctv67ra7k0sruaxgdv3qyk0zlze0h/village/tavern": {
+  "types": [
+   "Buy"
+  ],
+  "addr_types": [
+   "Buy"
+  ],
+  "n": 3,
+  "callers": 1
+ }
+}

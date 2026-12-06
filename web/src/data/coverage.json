@@ -1,0 +1,147 @@
+{
+ "snapshot": "2026-12-06",
+ "chainId": "onyx-1",
+ "fromHeight": 1380000,
+ "packages": 502,
+ "realms": 495,
+ "realmsWithAddress": 423,
+ "events": 18266,
+ "eventTypes": 1945,
+ "addressEventTypes": 1352,
+ "byTrust": {
+  "official": 3,
+  "named": 56,
+  "community": 364
+ },
+ "top": [
+  {
+   "path": "gno.land/r/g14wv9hyngyrzpxn3ztvnx2jygs50m0240qncm8j/access",
+   "n": 1684,
+   "types": 1,
+   "addrTypes": 0,
+   "callers": 1,
+   "sample": []
+  },
+  {
+   "path": "gno.land/r/gnoswap/order/dca/impl/v0",
+   "n": 1223,
+   "types": 9,
+   "addrTypes": 9,
+   "callers": 0,
+   "sample": [
+    "DCAExecutionFeeCollected",
+    "DCAExecutionLogsReleased",
+    "DCAGroupCreated"
+   ]
+  },
+  {
+   "path": "gno.land/r/g1wdkzlexhwjvltvzkfmexyrm6jf5syzrrg0ymzy/tapster/v0",
+   "n": 1181,
+   "types": 5,
+   "addrTypes": 2,
+   "callers": 6,
+   "sample": [
+    "Stake",
+    "Submit"
+   ]
+  },
+  {
+   "path": "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v8",
+   "n": 1146,
+   "types": 22,
+   "addrTypes": 19,
+   "callers": 9,
+   "sample": [
+    "AdmiraltyCharted",
+    "BattleJoined",
+    "BattleOpened"
+   ]
+  },
+  {
+   "path": "gno.land/r/g14xvxs5ml67ggynte5rpysnq9q5cv976lrxfnlh/waag/oracle/v0",
+   "n": 952,
+   "types": 4,
+   "addrTypes": 1,
+   "callers": 5,
+   "sample": [
+    "SourceRegistered"
+   ]
+  },
+  {
+   "path": "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/btcrelay/v2",
+   "n": 565,
+   "types": 1,
+   "addrTypes": 0,
+   "callers": 1,
+   "sample": []
+  },
+  {
+   "path": "gno.land/r/g16v9vvxxrazds3h2sv54j4fpc6z5jjxzvd8ysdl/tengen/v3",
+   "n": 466,
+   "types": 7,
+   "addrTypes": 7,
+   "callers": 6,
+   "sample": [
+    "ChallengeAccepted",
+    "ChallengeCreated",
+    "DeadGroupToggled"
+   ]
+  },
+  {
+   "path": "gno.land/r/g1wfpq2adp2wyrylesqrqyxjnav5jjzcphf9clma/testnet4/btcrelay/v2",
+   "n": 407,
+   "types": 1,
+   "addrTypes": 0,
+   "callers": 1,
+   "sample": []
+  },
+  {
+   "path": "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/brinewar/v7",
+   "n": 350,
+   "types": 19,
+   "addrTypes": 16,
+   "callers": 6,
+   "sample": [
+    "AdmiraltyCharted",
+    "BattleJoined",
+    "BattleWon"
+   ]
+  },
+  {
+   "path": "gno.land/r/g1h4uze80ughjth8g3pv9dqmempg9j29zzktvql4/nauarch/v1",
+   "n": 314,
+   "types": 13,
+   "addrTypes": 10,
+   "callers": 3,
+   "sample": [
+    "AdmiraltyCharted",
+    "BattleJoined",
+    "BattleWon"
+   ]
+  },
+  {
+   "path": "gno.land/r/g1jz6j9hj6rdf5ltl2kcrpa4jwtdh3w30z0yul06/sinopia4/core",
+   "n": 305,
+   "types": 23,
+   "addrTypes": 11,
+   "callers": 5,
+   "sample": [
+    "AdminTransferred",
+    "CollectionCreated",
+    "CollectionScheduled"
+   ]
+  },
+  {
+   "path": "gno.land/r/nym-memenames001/nsdata/v1",
+   "n": 255,
+   "types": 17,
+   "addrTypes": 16,
+   "callers": 2,
+   "sample": [
+    "ActionExecuted",
+    "ActionProposed",
+    "ConfigSet"
+   ]
+  }
+ ]
+}
