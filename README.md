@@ -8,6 +8,7 @@ Built for the Gnome Tavern hackathon. Everything below runs on the Onyx testnet 
 
 | | |
 |---|---|
+| Live app | [crier-six.vercel.app](https://crier-six.vercel.app) (dashboard: [`/app`](https://crier-six.vercel.app/app)) |
 | Realm | [`r/g1ck7n…qjtn/crier/v3`](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/crier/v3) |
 | Package | [`p/g1ck7n…qjtn/crier/notice`](https://onyx.testnets.gno.land/p/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/crier/notice) |
 | Demo realms that import it | [`questboard/v3`](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3), [`circle/v3`](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3) |
