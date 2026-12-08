@@ -95,7 +95,7 @@ export function DismissDemo() {
       <div className="p-4 sm:p-6">
         <div className="mb-3 flex items-center justify-between px-1">
           <p className="text-sm font-medium">
-            Inbox <span className="tnum text-muted">· {items.length - gone.size} unread</span>
+            Inbox <span className="tnum text-muted">· {items.filter((i) => !gone.has(i.id)).length} unread</span>
           </p>
           <button
             type="button"

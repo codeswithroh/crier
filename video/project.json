@@ -1,0 +1,104 @@
+{
+ "title": "Crier",
+ "layout": "pitch",
+ "speed": 1.1,
+ "output": "out/video.mp4",
+ "theme": {
+  "accent": "#cc4119",
+  "head": "Inter",
+  "body": "Inter"
+ },
+ "music": "synth",
+ "end": {
+  "title": "Crier",
+  "tagline": "One inbox for every realm. <b>Clearing it pays you.</b>",
+  "links": [
+   "crier-six.vercel.app",
+   "github.com/codeswithroh/crier"
+  ],
+  "by": ""
+ },
+ "scenes": [
+  {
+   "title": "Hook",
+   "start": "Hi I'm Rohit and",
+   "shots": [
+    {
+     "speaker": true
+    },
+    {
+     "rec": "landing",
+     "t": 8.0,
+     "from": "Today when someone claims"
+    }
+   ]
+  },
+  {
+   "title": "One call",
+   "start": "With Crier the realm",
+   "shots": [
+    {
+     "rec": "code",
+     "t": 6.46
+    },
+    {
+     "rec": "sender",
+     "t": 18.62,
+     "from": "The sender can't fake"
+    },
+    {
+     "rec": "inbox",
+     "t": 62.82,
+     "from": "So every notice carries",
+     "zoom": "c"
+    }
+   ]
+  },
+  {
+   "title": "Read to earn",
+   "start": "Now here's the part",
+   "shots": [
+    {
+     "speaker": true
+    },
+    {
+     "anim": "deposit",
+     "from": "The sender's transaction pays"
+    },
+    {
+     "rec": "demo",
+     "t": 37.98,
+     "from": "I measured it on"
+    },
+    {
+     "title": "SPAM COSTS THE SENDER.",
+     "subtitle": "clearing your inbox pays you",
+     "from": "Spam costs the sender"
+    }
+   ]
+  },
+  {
+   "title": "Zero integration",
+   "start": "And since deployed source",
+   "shots": [
+    {
+     "rec": "activity",
+     "t": 107.75,
+     "zoom": "c"
+    }
+   ]
+  },
+  {
+   "title": "Outro",
+   "start": "Open the link below",
+   "shots": [
+    {
+     "speaker": true
+    }
+   ],
+   "end_card": true
+  }
+ ],
+ "sfx": [],
+ "url": "https://crier-six.vercel.app"
+}
