@@ -1,160 +1,305 @@
+import { useCallback, useEffect, useState } from "react";
 import { Link } from "react-router";
-import { ArrowRight, ArrowUpRight, Coins, FileCode2, Fingerprint, Landmark, MousePointerClick } from "lucide-react";
+import { ArrowRight, ArrowUpRight, MousePointerClick } from "lucide-react";
 import { realmUrl } from "@crier/js";
 import { Brand } from "../../components/Brand.tsx";
+import { KindChip } from "../../components/KindChip.tsx";
 import { Lookup } from "../../components/Lookup.tsx";
-import { net } from "../../lib/chain.ts";
-import coverage from "../../data/coverage.json";
-import { LiveStrip } from "./LiveStrip.tsx";
-import { Snippet } from "./Snippet.tsx";
-import { HeroPreview } from "./HeroPreview.tsx";
+import { DEMO_ADDRESS, net } from "../../lib/chain.ts";
+import { DismissDemo } from "./DismissDemo.tsx";
+import { IsoScene, type SceneNotice } from "./IsoScene.tsx";
+import { Reveal, RiseText, useCountUp, useInView, useSmoothScroll } from "./motion.tsx";
+import { Dots, Eyebrow, HowTabs, Metrics, RealmGrid, Statement, TypedCode } from "./Sections.tsx";
 
-const STEPS = [
-  {
-    n: "01",
-    title: "A realm calls Notify",
-    text: "One cross-realm call when something needs you: a claim to approve, a round to pay.",
-    figure: "1 call",
-  },
-  {
-    n: "02",
-    title: "The VM stamps the sender",
-    text: "Crier reads the caller from cur.Previous(). The deposit for the stored notice is locked from that transaction.",
-    figure: "240 B · 0.024 GNOT",
-  },
-  {
-    n: "03",
-    title: "You dismiss, the chain pays you",
-    text: "Freeing the notice refunds its storage deposit to you. At the minimum fee, 8,000 ugnot, you get back 20,000.",
-    figure: "+0.012 GNOT net",
-  },
-];
+const REPO = "https://github.com/codeswithroh/crier";
 
-const PRIMITIVES = [
-  { icon: Fingerprint, prim: "cur.Previous()", get: "A sender that can't be faked: the realm's package path, set by the VM." },
-  { icon: Coins, prim: "Storage deposit refunds", get: "Spam costs the sender. Clearing your inbox pays you." },
-  { icon: FileCode2, prim: "Source on chain (vm/qfile)", get: `Readable events from realms that never imported Crier. ${coverage.realmsWithAddress} realms on onyx-1 emit events that name an address.` },
-  { icon: Landmark, prim: "Namespaces and r/sys/users", get: "Badges: official, @name, community or wallet, by gnoweb's own rule." },
-  { icon: MousePointerClick, prim: "gnoweb $help forms", get: "Every button works without this site: dismiss, mute, approve." },
-];
-
-export function Landing() {
+function Header() {
+  const [scrolled, setScrolled] = useState(false);
+  useEffect(() => {
+    const on = () => setScrolled(scrollY > 8);
+    on();
+    addEventListener("scroll", on, { passive: true });
+    return () => removeEventListener("scroll", on);
+  }, []);
   return (
-    <div className="min-h-dvh overflow-x-clip">
-      <header className="mx-auto flex max-w-6xl items-center justify-between px-5 py-5">
+    <header className={`sticky top-0 z-40 transition-[background,box-shadow] duration-300 ${scrolled ? "bg-white/85 shadow-[0_1px_0_var(--color-line)] backdrop-blur-md" : "bg-transparent"}`}>
+      <div className="mx-auto flex h-16 max-w-[1320px] items-center justify-between px-5 sm:px-8">
         <Brand ring />
-        <nav className="flex items-center gap-1 text-sm">
-          <a href="#how" className="hidden rounded-lg px-3 py-2 font-medium text-muted hover:text-ink sm:inline">
+        <nav className="flex items-center gap-1 text-[15px]">
+          <a href="#how" className="hidden rounded-lg px-3 py-2 text-ink/80 transition-colors hover:text-ink md:inline">
             How it works
           </a>
-          <a href="#gno" className="hidden rounded-lg px-3 py-2 font-medium text-muted hover:text-ink sm:inline">
-            Why Gno
+          <a href="#try" className="hidden rounded-lg px-3 py-2 text-ink/80 transition-colors hover:text-ink md:inline">
+            Try it
           </a>
-          <Link to="/app" className="ml-2 rounded-xl bg-ink px-3.5 py-2 font-semibold text-white hover:bg-ink/90">
+          <a href="#build" className="hidden rounded-lg px-3 py-2 text-ink/80 transition-colors hover:text-ink md:inline">
+            Integrate
+          </a>
+          <a href={REPO} target="_blank" rel="noreferrer" className="hidden rounded-lg px-3 py-2 text-ink/80 transition-colors hover:text-ink sm:inline">
+            GitHub
+          </a>
+          <Link to="/app" className="btn-dark ml-2 h-10 px-4 text-sm">
             Open app
           </Link>
         </nav>
-      </header>
+      </div>
+    </header>
+  );
+}
 
-      <main>
-        <section className="mx-auto grid max-w-6xl items-center gap-12 px-5 pb-12 pt-8 md:pt-16 lg:grid-cols-[1.1fr_1fr]">
-          <div>
-            <p className="inline-flex items-center gap-2 rounded-full border border-line bg-white px-3 py-1 text-xs font-medium text-muted">
-              <span className="size-1.5 rounded-full bg-bell" /> Notices for Gno.land, on onyx-1
-            </p>
-            <h1 className="mt-5 text-[40px] font-semibold leading-[1.05] tracking-[-0.03em] sm:text-[56px]">
-              Realms on Gno.land can now tell you when it's your turn.
-            </h1>
-            <p className="mt-5 max-w-xl text-[17px] leading-relaxed text-muted">
-              Crier is one inbox every realm can write to. The chain proves who sent each notice, the sender pays to store it, and you get that deposit back
-              when you dismiss it.
-            </p>
-            <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <Link
-                to="/app"
-                className="inline-flex items-center justify-center gap-2 rounded-xl bg-bell px-5 py-3.5 text-[15px] font-semibold text-white shadow-[0_14px_34px_-12px_rgb(204_65_25/0.75)] hover:brightness-105"
-              >
-                Open your inbox <ArrowRight className="size-4" />
-              </Link>
-              <div className="w-full sm:max-w-xs">
-                <Lookup />
-              </div>
-            </div>
-            <p className="mt-2.5 text-xs text-faint">Look up any address or @name. No wallet needed to read.</p>
-          </div>
-          <HeroPreview />
-        </section>
+function Hero() {
+  const [latest, setLatest] = useState<{ n: SceneNotice; key: number } | null>(null);
+  const [refunded, setRefunded] = useState(0);
+  const [received, setReceived] = useState(0);
+  const shownRefund = useCountUp(refunded, true, 900) ?? 0;
 
-        <section className="mx-auto max-w-6xl px-5">
-          <LiveStrip />
-        </section>
+  const onArrive = useCallback((n: SceneNotice) => {
+    setLatest((l) => ({ n, key: (l?.key ?? 0) + 1 }));
+    setReceived((r) => r + 1);
+  }, []);
+  const onClear = useCallback((ugnot: number) => setRefunded((r) => r + ugnot), []);
 
-        <section id="how" className="mx-auto max-w-6xl scroll-mt-6 px-5 pt-20">
-          <div className="grid gap-10 lg:grid-cols-[1.1fr_1fr] lg:items-start">
-            <div>
-              <h2 className="text-[28px] font-semibold tracking-tight sm:text-[34px]">One import, one call.</h2>
-              <p className="mt-3 max-w-md text-muted">
-                Import the realm and call Notify where your state changes. Your realm's path is the sender; you don't pass it and you can't fake it.
-              </p>
-              <div className="mt-6">
-                <Snippet />
-              </div>
-            </div>
-            <ol className="space-y-3">
-              {STEPS.map((s) => (
-                <li key={s.n} className="card flex gap-4 p-5">
-                  <span className="font-mono text-sm font-medium text-bell">{s.n}</span>
-                  <div className="min-w-0 flex-1">
-                    <div className="flex flex-wrap items-baseline justify-between gap-x-3 gap-y-1">
-                      <h3 className="font-semibold">{s.title}</h3>
-                      <span className="tnum rounded-full bg-bg px-2.5 py-0.5 font-mono text-xs font-medium ring-1 ring-line">{s.figure}</span>
-                    </div>
-                    <p className="mt-1.5 text-sm leading-relaxed text-muted">{s.text}</p>
-                  </div>
-                </li>
-              ))}
-              <li className="px-1 text-xs text-faint">Measured on onyx-1, 2026-12-06. Gas price 1 ugnot per 1,000 gas; storage 100 ugnot per byte.</li>
-            </ol>
-          </div>
-        </section>
+  return (
+    <section className="mx-auto max-w-[1320px] px-5 pt-10 sm:px-8 sm:pt-16">
+      <h1 className="max-w-[15ch] text-[clamp(44px,8.2vw,112px)] font-medium leading-[0.98] tracking-[-0.05em]">
+        <RiseText text="Your turn, from any realm on Gno.land" />
+      </h1>
 
-        <section id="gno" className="mx-auto max-w-6xl scroll-mt-6 px-5 pt-20">
-          <h2 className="text-[28px] font-semibold tracking-tight sm:text-[34px]">What only Gno can do</h2>
-          <p className="mt-3 max-w-xl text-muted">Each feature leans on a part of the chain. None of them needs a Crier server.</p>
-          <div className="mt-6 overflow-hidden rounded-[18px] border border-line bg-white shadow-[var(--shadow-card)]">
-            {PRIMITIVES.map((p, i) => (
-              <div key={p.prim} className={`grid gap-1 px-5 py-4 sm:grid-cols-[280px_1fr] sm:items-center sm:gap-6 ${i ? "border-t border-line" : ""}`}>
-                <div className="flex items-center gap-3">
-                  <span className="grid size-8 place-items-center rounded-lg bg-bg ring-1 ring-line">
-                    <p.icon className="size-4" />
-                  </span>
-                  <span className="font-mono text-[13px] font-medium">{p.prim}</span>
-                </div>
-                <p className="pl-11 text-sm text-muted sm:pl-0">{p.get}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
-        <section className="mx-auto max-w-6xl px-5 py-20">
-          <div className="flex flex-col items-start justify-between gap-6 rounded-[24px] bg-ink p-8 text-white sm:flex-row sm:items-center sm:p-10">
-            <div>
-              <h2 className="text-2xl font-semibold tracking-tight">See a real inbox</h2>
-              <p className="mt-1 text-sm text-white/60">Notices from Questboard and Circle, plus every event that names the address.</p>
-            </div>
-            <Link to="/app" className="inline-flex items-center gap-2 rounded-xl bg-bell px-5 py-3 font-semibold text-white hover:brightness-105">
-              Open your inbox <ArrowRight className="size-4" />
+      <div className="relative mt-10 sm:mt-14">
+        {/* Copy card: on top of the scene from md up, above it on phones. */}
+        <div className="hero-card relative z-10 bg-white pb-6 md:absolute md:left-0 md:top-0 md:w-[440px] md:pb-7 md:pr-7">
+          <p className="max-w-sm text-[17px] leading-relaxed text-ink/80">
+            Crier is one inbox every realm can write to. The chain proves who sent each notice, the sender pays to store it, and you get that deposit back
+            when you dismiss it.
+          </p>
+          <div className="mt-6 flex flex-col gap-2.5 sm:flex-row">
+            <Link to="/app" className="btn-dark group h-12 justify-between gap-6 px-4 text-[15px] sm:min-w-[200px]">
+              Open your inbox <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+            </Link>
+            <Link
+              to={`/app/${DEMO_ADDRESS}/inbox`}
+              className="group inline-flex h-12 items-center justify-between gap-6 border border-line-strong bg-white px-4 text-[15px] transition-colors hover:border-ink"
+            >
+              See a demo inbox <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
             </Link>
           </div>
+          <div className="mt-3 max-w-sm">
+            <Lookup />
+          </div>
+        </div>
+
+        <div className="relative h-[360px] overflow-hidden bg-[#faf9f6] sm:h-[460px] md:h-[600px]">
+          <IsoScene onArrive={onArrive} onClear={onClear} />
+
+          <p className="pointer-events-none absolute right-4 top-4 hidden items-center gap-1.5 bg-white/90 px-2.5 py-1.5 font-mono text-[11px] text-muted md:inline-flex">
+            <MousePointerClick className="size-3.5" /> click a realm to send a notice
+          </p>
+
+          {/* Latest notice */}
+          <div className="absolute bottom-3 left-3 z-10 w-[min(360px,calc(100%-24px))] bg-white p-4 shadow-[var(--shadow-pop)] sm:bottom-5 sm:left-5">
+            <div className="flex items-center justify-between font-mono text-[11px] uppercase text-faint">
+              <span>Latest notice</span>
+              <span className="tnum">{received} received</span>
+            </div>
+            {latest ? (
+              <div key={latest.key} className="notice-in mt-3">
+                <div className="flex items-center gap-2">
+                  <KindChip kind={latest.n.kind} />
+                  <span className="truncate font-mono text-[11px] text-muted">from {latest.n.from}</span>
+                </div>
+                <p className="mt-2 text-[15px] font-medium leading-snug">{latest.n.title}</p>
+              </div>
+            ) : (
+              <p className="mt-3 text-[15px] text-muted">Waiting for the first realm…</p>
+            )}
+          </div>
+
+          {/* Refund meter */}
+          <div className="absolute bottom-3 right-3 z-10 hidden bg-ink px-4 py-3 text-white sm:bottom-5 sm:right-5 sm:block">
+            <p className="font-mono text-[11px] uppercase text-white/50">Back to the reader</p>
+            <p className="tnum mt-1 text-2xl font-medium tracking-[-0.03em] text-[#7ee2b1]">+{(shownRefund / 1_000_000).toFixed(4)} GNOT</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+function Build() {
+  const { ref, inView } = useInView<HTMLDivElement>(0.3);
+  return (
+    <div ref={ref} className="grid gap-10 lg:grid-cols-[1fr_1.2fr] lg:items-center">
+      <div>
+        <Eyebrow>Integrate</Eyebrow>
+        <h2 className="mt-5 text-[clamp(32px,4.4vw,56px)] font-medium leading-[1.02] tracking-[-0.04em]">One import, one call.</h2>
+        <p className="mt-5 max-w-md text-[17px] leading-relaxed text-ink/75">
+          Call Notify where your state changes. Your realm's path is the sender: you don't pass it and you can't fake it. Questboard and Circle are two
+          complete examples with tests.
+        </p>
+        <div className="mt-7 flex flex-wrap gap-2.5">
+          <a href={`${REPO}#integrate-in-your-realm`} target="_blank" rel="noreferrer" className="btn-dark group h-11 gap-2 px-4 text-sm">
+            Read the guide <ArrowUpRight className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </a>
+          <a
+            href={realmUrl(net, net.crier)}
+            target="_blank"
+            rel="noreferrer"
+            className="group inline-flex h-11 items-center gap-2 border border-line-strong bg-white px-4 text-sm transition-colors hover:border-ink"
+          >
+            Realm on gnoweb <ArrowUpRight className="size-4" />
+          </a>
+        </div>
+      </div>
+      <div className="overflow-hidden bg-ink shadow-pop">
+        <div className="flex items-center gap-1.5 border-b border-white/10 px-4 py-2.5">
+          <span className="size-2.5 rounded-full bg-white/15" />
+          <span className="size-2.5 rounded-full bg-white/15" />
+          <span className="size-2.5 rounded-full bg-white/15" />
+          <span className="ml-2 font-mono text-[11px] text-white/45">questboard.gno</span>
+        </div>
+        <TypedCode run={inView} />
+      </div>
+    </div>
+  );
+}
+
+const FOOT = [
+  {
+    h: "Product",
+    links: [
+      { t: "Dashboard", to: "/app" },
+      { t: "Demo inbox", to: `/app/${DEMO_ADDRESS}/inbox` },
+      { t: "Network coverage", to: `/app/${DEMO_ADDRESS}/network` },
+    ],
+  },
+  {
+    h: "On chain",
+    links: [
+      { t: "crier/v3 realm", href: realmUrl(net, net.crier) },
+      { t: "notice package", href: realmUrl(net, net.notice) },
+      { t: "Onyx testnet", href: net.gnoweb },
+    ],
+  },
+  {
+    h: "Developer",
+    links: [
+      { t: "GitHub", href: REPO },
+      { t: "MCP server", href: `${REPO}/tree/main/mcp` },
+      { t: "Telegram bridge", href: `${REPO}/tree/main/bridge` },
+    ],
+  },
+];
+
+export function Landing() {
+  useSmoothScroll();
+  return (
+    <div className="landing min-h-dvh overflow-x-clip bg-white">
+      <Header />
+      <main>
+        <Hero />
+
+        <section className="mx-auto max-w-[1320px] px-5 pt-3 sm:px-8">
+          <RealmGrid />
+        </section>
+
+        <Dots className="mt-16 h-14" />
+
+        <section className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 sm:py-28">
+          <Statement />
+        </section>
+
+        <Dots className="h-14" />
+
+        <section id="how" className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 sm:py-24">
+          <Reveal>
+            <Eyebrow>How it works</Eyebrow>
+            <h2 className="mt-5 max-w-3xl text-[clamp(32px,4.4vw,56px)] font-medium leading-[1.02] tracking-[-0.04em]">
+              Built on parts only Gno.land has.
+            </h2>
+          </Reveal>
+          <Reveal delay={120} className="mt-10">
+            <HowTabs />
+          </Reveal>
+        </section>
+
+        <section id="try" className="bg-[#f6f5f2]">
+          <div className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 sm:py-24">
+            <div className="grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
+              <Reveal>
+                <Eyebrow>Try it</Eyebrow>
+                <h2 className="mt-5 text-[clamp(32px,4.4vw,56px)] font-medium leading-[1.02] tracking-[-0.04em]">
+                  Clear your inbox.
+                  <br />
+                  <span className="text-faint">Get paid for it.</span>
+                </h2>
+              </Reveal>
+              <Reveal delay={100}>
+                <p className="max-w-sm text-[15px] leading-relaxed text-ink/70">Dismiss the notices below. Each one returns its storage deposit, minus a 0.0073 GNOT fee.</p>
+              </Reveal>
+            </div>
+            <Reveal delay={150} className="mt-10">
+              <DismissDemo />
+            </Reveal>
+          </div>
+        </section>
+
+        <section className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 sm:py-28">
+          <Reveal>
+            <Eyebrow>Live on onyx-1</Eyebrow>
+          </Reveal>
+          <div className="mt-10">
+            <Metrics />
+          </div>
+        </section>
+
+        <Dots className="h-14" />
+
+        <section id="build" className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 sm:py-28">
+          <Build />
         </section>
       </main>
 
-      <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-5 py-6 text-xs text-muted">
-          <span>Crier · Gnome Tavern hackathon, 2026</span>
-          <a href={realmUrl(net, net.crier)} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 font-mono hover:text-ink">
-            r/…/crier/v3 on gnoweb <ArrowUpRight className="size-3" />
-          </a>
+      <footer className="bg-ink text-white">
+        <div className="mx-auto max-w-[1320px] px-5 pb-10 pt-20 sm:px-8">
+          <div className="grid gap-10 border-b border-white/10 pb-16 lg:grid-cols-[1.2fr_1fr] lg:items-end">
+            <h2 className="text-[clamp(36px,5.6vw,80px)] font-medium leading-[0.98] tracking-[-0.05em]">
+              See who's calling
+              <br />
+              <span className="text-white/40">your address.</span>
+            </h2>
+            <div className="flex flex-col gap-3 lg:items-end">
+              <Link to="/app" className="group inline-flex h-12 items-center justify-between gap-8 bg-bell px-5 text-[15px] font-medium text-white transition-[filter] hover:brightness-110">
+                Open your inbox <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" />
+              </Link>
+              <p className="text-sm text-white/50">Read-only without a wallet. Adena signs the rest.</p>
+            </div>
+          </div>
+          <div className="grid gap-10 py-12 sm:grid-cols-3">
+            {FOOT.map((col) => (
+              <div key={col.h}>
+                <p className="bg-white/10 px-2 py-1 font-mono text-[11px] uppercase text-white/70">{col.h}</p>
+                <ul className="mt-4 space-y-2.5 text-[15px]">
+                  {col.links.map((l) => (
+                    <li key={l.t}>
+                      {"to" in l && l.to ? (
+                        <Link to={l.to} className="text-white/80 transition-colors hover:text-white">
+                          {l.t}
+                        </Link>
+                      ) : (
+                        <a href={(l as { href: string }).href} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 text-white/80 transition-colors hover:text-white">
+                          {l.t} <ArrowUpRight className="size-3.5 opacity-50" />
+                        </a>
+                      )}
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-white/40">
+            <span>Crier · built for the Gnome Tavern hackathon, 2026</span>
+            <span className="font-mono">{net.chainId}</span>
+          </div>
         </div>
       </footer>
     </div>
