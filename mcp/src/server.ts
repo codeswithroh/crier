@@ -4,13 +4,14 @@
 
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
-import { Crier, GnoRpc, Indexer, Names, ONYX, schemaOf, type Network } from "@crier/js";
+import { Crier, GnoRpc, Indexer, Names, networkFor, schemaOf, type Network } from "@crier/js";
 import { z } from "zod";
 import { realpathSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import * as tools from "./tools.ts";
 
-export function liveDeps(net: Network = ONYX): tools.Deps {
+/** CRIER_NETWORK picks the chain: "mainnet" (default) or "onyx". */
+export function liveDeps(net: Network = networkFor(process.env.CRIER_NETWORK)): tools.Deps {
   const rpc = new GnoRpc(net);
   return {
     net,

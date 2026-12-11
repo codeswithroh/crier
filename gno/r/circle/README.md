@@ -1,6 +1,6 @@
 # Circle
 
-A rotating savings circle (an arisan) on Gno.land. Live on onyx-1 at `gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3`: [gnoweb](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3), [Weekend circle](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3:c/1).
+A rotating savings circle (an arisan) on Gno.land. Live at `gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3` on Gno.land mainnet ([gnoweb](https://gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3)) and on onyx-1 ([gnoweb](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3), [Weekend circle](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/circle/v3:c/1)).
 
 - `Create(name, contribution, members)`: 2 to 12 comma-separated g1 addresses in payout order, including you. Round 1 opens at once.
 - `Contribute(id)` with exactly the contribution in ugnot. The last payment of a round sends the whole pot to that round's member and opens the next round.

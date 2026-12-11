@@ -6,7 +6,7 @@
 // Env: TELEGRAM_BOT_TOKEN (not needed for --dry-run), CRIER_DATA_DIR
 // (default bridge/.data), POLL_MS (default 5000).
 
-import { Crier, GnoRpc, isAddress, Names, ONYX } from "@crier/js";
+import { Crier, GnoRpc, isAddress, Names, networkFor } from "@crier/js";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parseArgs } from "node:util";
@@ -44,7 +44,7 @@ if (opt.help) {
   process.exit(0);
 }
 
-const net = ONYX;
+const net = networkFor(process.env.CRIER_NETWORK); // "mainnet" (default) or "onyx"
 const rpc = new GnoRpc(net);
 const crier = new Crier(rpc);
 const names = new Names(rpc);

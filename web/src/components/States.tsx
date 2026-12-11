@@ -1,10 +1,10 @@
 import type { ReactNode } from "react";
 import { RotateCw, ServerCrash, type LucideIcon } from "lucide-react";
-import type { Source } from "../lib/chain.ts";
+import { net, type Source } from "../lib/chain.ts";
 
 const SOURCE: Record<Source, string> = {
-  rpc: "Gno RPC (rpc.onyx.testnets.gno.land)",
-  indexer: "tx-indexer (indexer.onyx.testnets.gno.land)",
+  rpc: `Gno RPC (${new URL(net.rpc).hostname})`,
+  indexer: `tx-indexer (${new URL(net.indexer).hostname})`,
 };
 
 export function ErrorState({ source, error, retry, compact }: { source: Source; error: string; retry: () => void; compact?: boolean }) {

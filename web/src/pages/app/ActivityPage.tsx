@@ -72,7 +72,7 @@ export function ActivityPage() {
             <Big n={imports.size ? never : undefined} label="of them never imported Crier" accent />
           </div>
           <p className="mt-3 text-xs text-muted">
-            Every event on onyx-1 whose attributes contain this address, read from the tx-indexer. Event names come from each realm's deployed source.
+            Every event on {net.chainId} whose attributes contain this address, read from the tx-indexer. Event names come from each realm's deployed source.
           </p>
         </Card>
         <Card>

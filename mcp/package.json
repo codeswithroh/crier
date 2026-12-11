@@ -1,9 +1,12 @@
 {
   "name": "@crier/mcp",
   "version": "0.1.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "description": "MCP server: read your Crier inbox and Gno.land activity from an AI agent.",
   "type": "module",
-  "bin": { "crier-mcp": "./src/server.ts" },
+  "bin": {
+    "crier-mcp": "./src/server.ts"
+  },
   "scripts": {
     "start": "tsx src/server.ts",
     "test": "vitest run",

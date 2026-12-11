@@ -3,7 +3,7 @@ import { ArrowRight, Wallet } from "lucide-react";
 import { shortAddr } from "@crier/js";
 import { Brand, BellMark } from "../../components/Brand.tsx";
 import { Lookup } from "../../components/Lookup.tsx";
-import { DEMO_ADDRESS } from "../../lib/chain.ts";
+import { DEMO_ADDRESS, net } from "../../lib/chain.ts";
 import { prefs } from "../../lib/storage.ts";
 import { useWallet } from "../../lib/wallet.tsx";
 
@@ -23,7 +23,7 @@ export function AppStart() {
         <div className="card p-6 sm:p-8">
           <BellMark className="size-11" ring />
           <h1 className="mt-5 text-2xl font-semibold tracking-tight">Whose inbox?</h1>
-          <p className="mt-1.5 text-sm text-muted">Any address on onyx-1 is readable. Connect Adena to dismiss and mute.</p>
+          <p className="mt-1.5 text-sm text-muted">Any address on {net.name} ({net.chainId}) is readable. Connect Adena to dismiss and mute.</p>
           <div className="mt-6">
             <Lookup size="lg" autoFocus />
           </div>

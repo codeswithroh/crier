@@ -1,6 +1,6 @@
 # Crier: features and build plan
 
-Status as of 2026-12-06. Measurements in `spikes/`.
+Status as of 2026-12-11. Measurements in `spikes/`.
 
 ## Build status
 
@@ -12,6 +12,7 @@ Status as of 2026-12-06. Measurements in `spikes/`.
 | E9 | `README.md` plus a README per package. |
 | O1, O2 | `mcp/` (19 tests) and `bridge/` (36 tests). Review found and fixed 12 bugs, including bot-token leakage in error logs and duplicate delivery after a partial failure. |
 | Release | `crier/v3`, `questboard/v3` and `circle/v3` deployed together on 2026-12-06 with the `cross(cur)` snippet fix and `Unmute` trimming, then reseeded (`spikes/seed-v3-onyx-2026-12-06.log`). v1 and v2 stay on chain as history. |
+| Mainnet | `p/crier/notice`, `crier/v3`, `questboard/v3` and `circle/v3` deployed to `gnoland-1` on 2026-12-11 at the same paths (heights 2212355 to 2212370). `notice` and `crier/v3` are enabled by GPAS and the demo inbox is seeded; `questboard/v3` and `circle/v3` are in GPAS review (`spikes/seed-mainnet-2026-12-11.log`). The web app, MCP server and bridge default to mainnet. |
 
 The test for every feature: it must lean on something only Gno.land has, or it must make one of those things usable. If it would look the same on any chain, it goes to the bottom of the list.
 

@@ -1,9 +1,9 @@
 import { NavLink } from "react-router";
 import { ArrowUpRight } from "lucide-react";
-import { realmUrl } from "@crier/js";
+import { NETWORKS, realmUrl } from "@crier/js";
 import { Brand } from "./Brand.tsx";
 import { NAV } from "../lib/nav.ts";
-import { net } from "../lib/chain.ts";
+import { net, switchNetwork } from "../lib/chain.ts";
 
 export function Sidebar({ base, badges }: { base: string; badges: Record<string, number> }) {
   return (
@@ -38,7 +38,19 @@ export function Sidebar({ base, badges }: { base: string; badges: Record<string,
         ))}
       </nav>
       <div className="mt-auto rounded-2xl border border-line bg-white p-3.5 text-xs">
-        <p className="font-semibold">Onyx testnet</p>
+        <label htmlFor="net-switch" className="sr-only">Network</label>
+        <select
+          id="net-switch"
+          value={net.chainId}
+          onChange={(e) => switchNetwork(e.target.value)}
+          className="-ml-1 w-full cursor-pointer rounded-md bg-transparent px-1 py-0.5 font-semibold outline-none hover:bg-bg focus-visible:ring-2 focus-visible:ring-bell/40"
+        >
+          {NETWORKS.map((n) => (
+            <option key={n.chainId} value={n.chainId}>
+              {n.name}
+            </option>
+          ))}
+        </select>
         <p className="mt-0.5 font-mono text-[11px] text-muted">{net.chainId}</p>
         <a href={realmUrl(net, net.crier)} target="_blank" rel="noreferrer" className="mt-2 inline-flex items-center gap-1 font-medium text-ink hover:text-bell">
           Realm on gnoweb <ArrowUpRight className="size-3" />

@@ -1,6 +1,7 @@
 {
   "name": "@crier/bridge",
   "version": "0.1.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "description": "Delivers Crier notices to Telegram. Binding is a sha256 commitment on chain.",
   "type": "module",
   "scripts": {

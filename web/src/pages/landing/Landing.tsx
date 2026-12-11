@@ -177,7 +177,7 @@ const FOOT = [
     links: [
       { t: "crier/v3 realm", href: realmUrl(net, net.crier) },
       { t: "notice package", href: realmUrl(net, net.notice) },
-      { t: "Onyx testnet", href: net.gnoweb },
+      { t: net.name, href: net.gnoweb },
     ],
   },
   {
@@ -245,7 +245,7 @@ export function Landing() {
 
         <section className="mx-auto max-w-[1320px] px-5 py-20 sm:px-8 sm:py-28">
           <Reveal>
-            <Eyebrow>Live on onyx-1</Eyebrow>
+            <Eyebrow>{`Live on ${net.chainId}`}</Eyebrow>
           </Reveal>
           <div className="mt-10">
             <Metrics />

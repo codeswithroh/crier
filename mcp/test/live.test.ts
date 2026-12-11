@@ -13,7 +13,7 @@ live("onyx-1", () => {
   it("answers every tool from the chain", { timeout: 60_000 }, async () => {
     const client = new Client({ name: "live", version: "0" });
     const [a, b] = InMemoryTransport.createLinkedPair();
-    await Promise.all([createServer(liveDeps()).connect(a), client.connect(b)]);
+    await Promise.all([createServer(liveDeps(ONYX)).connect(a), client.connect(b)]);
     const call = async (name: string, args: Record<string, unknown> = {}) => {
       const r = await client.callTool({ name, arguments: args });
       expect(r.isError, JSON.stringify(r.content)).toBeFalsy();

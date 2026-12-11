@@ -2,7 +2,7 @@
 
 Lets an AI agent (Claude Code, Claude Desktop, Cursor) read a Gno.land inbox and activity feed, and hand you the exact link to act on it.
 
-It is read-only. It queries the onyx-1 RPC and tx-indexer and never holds a key. Anything that changes state (Dismiss, Mute) comes back as a gnoweb action URL and a gnokey command, and the inbox owner signs it.
+It is read-only. It queries the Gno.land mainnet RPC and tx-indexer (or onyx-1 with `CRIER_NETWORK=onyx`) and never holds a key. Anything that changes state (Dismiss, Mute) comes back as a gnoweb action URL and a gnokey command, and the inbox owner signs it.
 
 ## Tools
 

@@ -33,6 +33,31 @@ export const ONYX: Network = {
   gasPricePer1000: 1,
 };
 
+export const MAINNET: Network = {
+  chainId: "gnoland-1",
+  name: "Gno.land mainnet",
+  rpc: "https://rpc.gno.land:443",
+  indexer: "https://indexer.gno.land/graphql/query",
+  indexerWs: "wss://indexer.gno.land/graphql/query",
+  gnoweb: "https://gno.land",
+  crier: `gno.land/r/${DEPLOYER}/crier/v3`,
+  notice: `gno.land/p/${DEPLOYER}/crier/notice`,
+  gasPricePer1000: 1,
+};
+
+/** Every network Crier is deployed on, mainnet first. */
+export const NETWORKS: readonly Network[] = [MAINNET, ONYX];
+
+/**
+ * Pick a network by chain ID or short name ("mainnet", "onyx").
+ * Unknown or empty values fall back to mainnet.
+ */
+export function networkFor(id: string | null | undefined): Network {
+  const k = (id ?? "").trim().toLowerCase();
+  if (k === "onyx" || k === ONYX.chainId) return ONYX;
+  return MAINNET;
+}
+
 /** Storage price, ugnot per byte (vm params, `storage_price`). */
 export const STORAGE_PRICE = 100;
 

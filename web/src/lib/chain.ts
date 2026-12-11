@@ -1,11 +1,42 @@
 // One client per page load. Every read in the app goes through these.
-import { Crier, GnoRpc, Indexer, Names, ONYX } from "@crier/js";
+//
+// The network comes from ?net=onyx|mainnet (remembered in localStorage) and
+// defaults to mainnet. Switching reloads the page so every client is rebuilt.
+import { Crier, GnoRpc, Indexer, Names, networkFor, type Network } from "@crier/js";
 
-export const net = ONYX;
-export const rpc = new GnoRpc(ONYX);
+const KEY = "crier.net";
+
+function pickNetwork(): Network {
+  if (typeof window === "undefined") return networkFor(null);
+  const fromUrl = new URLSearchParams(window.location.search).get("net");
+  if (fromUrl) {
+    const n = networkFor(fromUrl);
+    try {
+      localStorage.setItem(KEY, n.chainId);
+    } catch {
+      /* private mode: the URL still works for this load */
+    }
+    return n;
+  }
+  try {
+    return networkFor(localStorage.getItem(KEY));
+  } catch {
+    return networkFor(null);
+  }
+}
+
+export const net = pickNetwork();
+export const rpc = new GnoRpc(net);
 export const crier = new Crier(rpc);
-export const indexer = new Indexer(ONYX);
+export const indexer = new Indexer(net);
 export const names = new Names(rpc);
+
+/** Reload the current page on another network. */
+export function switchNetwork(chainId: string) {
+  const url = new URL(window.location.href);
+  url.searchParams.set("net", networkFor(chainId).chainId === "onyx-1" ? "onyx" : "mainnet");
+  window.location.assign(url.toString());
+}
 
 export const DEMO_ADDRESS = "g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p";
 

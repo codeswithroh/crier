@@ -1,6 +1,6 @@
 # Questboard
 
-A bounty board on Gno.land that tells people when it is their turn. Live on onyx-1 at `gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3`: [gnoweb](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3), [source](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3$source).
+A bounty board on Gno.land that tells people when it is their turn. Live at `gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3` on Gno.land mainnet ([gnoweb](https://gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3), [source](https://gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3$source)) and on onyx-1 ([gnoweb](https://onyx.testnets.gno.land/r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/questboard/v3)).
 
 - `Post(title)` with `-send 2000000ugnot`: the GNOT sent is the reward, held by the realm.
 - `Claim(id)`: the poster gets a Crier `action` notice whose Open button is the Approve form with `id` and `hunter` filled in.

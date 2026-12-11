@@ -1,0 +1,17 @@
+== Seed the demo reader's inbox
+v3.Notify g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p info Crier is live on mainnet Same realm path as on onyx-1. Dismiss a notice to get its storage deposit back. /r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/crier/v3 (gas-wanted 8099388, fee 8100ugnot)
+  OK!
+  GAS USED:   7012427
+  HEIGHT:     2214498
+  STORAGE DELTA:  4951 bytes
+  STORAGE FEE:    495100ugnot
+  TOTAL TX COST:  503200ugnot
+  TX HASH:    UC6SNJLzL3wjRhbvoBLqTIXGTEMpKAyvosZLSmP522s=
+v3.Notify g12q2afaqm4vleftd4zku4l2dk6scgn7fx3zrd2p info Get notices in Telegram Bind a chat with BindChannel and the bridge forwards every new notice. /r/g1ck7n9fkmt6mqgl9mvkudsc9lplt6jcx3taqjtn/crier/v3$help&func=BindChannel (gas-wanted 9643227, fee 9644ugnot)
+  OK!
+  GAS USED:   8349084
+  HEIGHT:     2214501
+  STORAGE DELTA:  331 bytes
+  STORAGE FEE:    33100ugnot
+  TOTAL TX COST:  42744ugnot
+  TX HASH:    2LPA7MZSVZYPPEAyUKgHFhibWDLLdLOhW6ha5GfUKzQ=
